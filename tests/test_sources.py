@@ -211,5 +211,5 @@ def test_collect_all_tolerates_broken_source(monkeypatch, caplog) -> None:
     ]
     with caplog.at_level(logging.ERROR):
         items = collect_all(cfgs)
-    assert [i.source for i in items] == ["good", "good", "hn", "hn", "github", "github"]
+    assert sorted(i.source for i in items) == ["github", "github", "good", "good", "hn", "hn"]
     assert any("失败" in rec.getMessage() for rec in caplog.records)

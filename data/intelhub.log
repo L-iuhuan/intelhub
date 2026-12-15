@@ -26,3 +26,62 @@
 2026-12-16 00:00:21,050 INFO intelhub.dedup 去重：561 条输入，561 条新条目
 2026-12-16 00:03:17,404 WARNING intelhub.llm [analyze] 第 1 次失败：JSON 解析失败: Unterminated string starting at: line 1 column 2 (char 1)
 2026-12-16 00:06:03,613 WARNING intelhub.llm [analyze] 第 2 次失败：JSON 解析失败: Unterminated string starting at: line 1 column 2 (char 1)
+2026-12-16 00:09:12,468 INFO src.sources.apis eastmoney 采集 20 条
+2026-12-16 00:09:12,472 INFO src.sources.apis sina-roll 采集 20 条
+2026-12-16 00:09:12,519 INFO src.sources.apis thepaper 采集 25 条
+2026-12-16 00:09:13,305 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《<b>三名安全及港口消息人士透露，伊拉克巴士拉石油港附近一艘正在装载燃油的油轮遭到无人机袭击。</b>》，已跳过
+2026-12-16 00:09:13,306 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《英国石油公司交易主管：英国石油公司拥有并运营六艘航运船舶。》，已跳过
+2026-12-16 00:09:13,306 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《今日重点关注的财经数据与事件：2026年12月16日 周三》，已跳过
+2026-12-16 00:09:13,306 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《道指跌破去年年底收盘位，年内表现转跌。》，已跳过
+2026-12-16 00:09:13,306 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《克里姆林宫发言人佩斯科夫表示，有关换囚的协议谈判非常艰难，基辅方面的“回应也很困难”，需要额外数周时间才能敲定名单。》，已跳过
+2026-12-16 00:09:13,306 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《印美将在贸易协定框架下深化经济安全合作》，已跳过
+2026-12-16 00:09:13,307 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普结束讲话。》，已跳过
+2026-12-16 00:09:13,307 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《习近平出席二十国集团领导人第二十一次峰会第二阶段会议》，已跳过
+2026-12-16 00:09:13,307 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：伊朗向我们的航空母舰发射了11枚导弹。 我们全部摧毁了。 这简直让人难以置信。》，已跳过
+2026-12-16 00:09:13,307 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国众议院议长约翰逊：若参议院通过法案，众议院将提前72小时通知复会。》，已跳过
+2026-12-16 00:09:13,307 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：英国现在正在北海开采石油。》，已跳过
+2026-12-16 00:09:13,307 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：我是北海问题专家。》，已跳过
+2026-12-16 00:09:13,308 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：S-400问题已解决。》，已跳过
+2026-12-16 00:09:13,308 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：伊朗没有石油。预计这周就要耗尽了。 谁知道这意味着什么？》，已跳过
+2026-12-16 00:09:13,308 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《伊拉克安全消息人士称，一艘外国油轮在巴士拉港附近遭到无人机袭击。》，已跳过
+2026-12-16 00:09:13,308 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：埃森科特不会允许伊朗拥有核武器。》，已跳过
+2026-12-16 00:09:13,308 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：我认为埃森科特下周会来。》，已跳过
+2026-12-16 00:09:13,308 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：（关于以色列总理埃森科特）我们会和他相处得很好。》，已跳过
+2026-12-16 00:09:13,309 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：（关于会见以色列总理埃森科特）我们关系非常好。》，已跳过
+2026-12-16 00:09:13,309 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：（关于会见以色列总理埃森科特）计划就伊朗问题下一步走向作出决定。》，已跳过
+2026-12-16 00:10:40,776 ERROR src.sources 部分源采集超过 90 秒总闸，未完成源本轮跳过
+2026-12-16 00:10:40,780 INFO intelhub.dedup 去重：551 条输入，551 条新条目
+2026-12-16 00:13:39,681 ERROR intelhub.llm [analyze] JSON 解析失败（max_tokens=32768，响应前 200 字符：'{"items": [{"id": "11dd55c505936700", "title_zh": "2万+大学生涌入CANN开源社区搞开发", "summary_zh": "报道称有超过2万名大学生开发者涌入CANN开源社区参与开发。文章以"调库侠的尽头是手搓算子"为主题，聚焦开发者从直接调用现成库转向亲手编写算子的进阶路径。原摘要信息有限，未披露社区规模增长细节与具体活动安排。", "rele'）
+2026-12-16 00:17:41,752 WARNING intelhub.llm [analyze] 第 2 次调用失败：HTTP 请求失败: ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='open.bigmodel.cn', port=443): Read timed out. (read timeout=240)"))
+2026-12-16 00:20:34,428 INFO src.sources.apis eastmoney 采集 20 条
+2026-12-16 00:20:34,541 INFO src.sources.apis sina-roll 采集 20 条
+2026-12-16 00:20:34,746 INFO src.sources.apis thepaper 采集 25 条
+2026-12-16 00:20:35,730 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《马斯克：感谢欧盟成员国以压倒性多数投票批准特斯拉(TSLA.O)监督版FSD在欧洲落地。》，已跳过
+2026-12-16 00:20:35,731 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《也门政府军：我们在所有战线上对胡塞武装进行了695次打击行动，已消灭313名胡塞武装的领导和成员。》，已跳过
+2026-12-16 00:20:35,731 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《<b>三名安全及港口消息人士透露，伊拉克巴士拉石油港附近一艘正在装载燃油的油轮遭到无人机袭击。</b>》，已跳过
+2026-12-16 00:20:35,731 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《英国石油公司交易主管：英国石油公司拥有并运营六艘航运船舶。》，已跳过
+2026-12-16 00:20:35,731 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《今日重点关注的财经数据与事件：2026年12月16日 周三》，已跳过
+2026-12-16 00:20:35,731 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《道指跌破去年年底收盘位，年内表现转跌。》，已跳过
+2026-12-16 00:20:35,731 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《克里姆林宫发言人佩斯科夫表示，有关换囚的协议谈判非常艰难，基辅方面的“回应也很困难”，需要额外数周时间才能敲定名单。》，已跳过
+2026-12-16 00:20:35,732 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《印美将在贸易协定框架下深化经济安全合作》，已跳过
+2026-12-16 00:20:35,732 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普结束讲话。》，已跳过
+2026-12-16 00:20:35,732 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《习近平出席二十国集团领导人第二十一次峰会第二阶段会议》，已跳过
+2026-12-16 00:20:35,732 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：伊朗向我们的航空母舰发射了11枚导弹。 我们全部摧毁了。 这简直让人难以置信。》，已跳过
+2026-12-16 00:20:35,732 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国众议院议长约翰逊：若参议院通过法案，众议院将提前72小时通知复会。》，已跳过
+2026-12-16 00:20:35,732 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：英国现在正在北海开采石油。》，已跳过
+2026-12-16 00:20:35,732 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：我是北海问题专家。》，已跳过
+2026-12-16 00:20:35,732 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：S-400问题已解决。》，已跳过
+2026-12-16 00:20:35,733 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：伊朗没有石油。预计这周就要耗尽了。 谁知道这意味着什么？》，已跳过
+2026-12-16 00:20:35,733 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《伊拉克安全消息人士称，一艘外国油轮在巴士拉港附近遭到无人机袭击。》，已跳过
+2026-12-16 00:20:35,733 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：埃森科特不会允许伊朗拥有核武器。》，已跳过
+2026-12-16 00:20:35,733 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：我认为埃森科特下周会来。》，已跳过
+2026-12-16 00:20:35,733 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：（关于以色列总理埃森科特）我们会和他相处得很好。》，已跳过
+2026-12-16 00:20:35,733 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：（关于会见以色列总理埃森科特）我们关系非常好。》，已跳过
+2026-12-16 00:20:53,879 ERROR src.sources.rss RSS 源 oschina 抓取失败：('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-12-16 00:22:02,138 ERROR src.sources 部分源采集超过 90 秒总闸，未完成源本轮跳过
+2026-12-16 00:22:02,140 INFO intelhub.dedup 去重：501 条输入，501 条新条目
+2026-12-16 00:22:19,251 ERROR intelhub.llm [analyze] JSON 解析失败（max_tokens=16384，响应前 200 字符：'{"items": [\n  {"id": "11dd55c505936700", "title_zh": "2万+大学生涌入CANN开源社区搞开发", "summary_zh": "超2万名大学生加入CANN开源社区参与开发，文章探讨底层算子开发趋势，称"调库侠的尽头是手搓算子"。发布于时间窗之外（12月14日），本批次按低相关性处理。", "relevance": 0, "importance"'）
+2026-12-16 00:24:31,691 ERROR intelhub.llm [analyze] JSON 解析失败（max_tokens=16384，响应前 200 字符：'{"items": [\n  {"id": "f84f52b49615921c", "title_zh": "满分实测到底证明了什么（以及没证明什么）", "summary_zh": "作者在测试全部通过后本想发推宣称"它能用了"，但重新审视后意识到：满分只说明"这些场景、这个版本、这台机器上没有失败"，并不等于"软件有效"。混淆这两者会让团队交付的是自信而非软件。文章随后讨论实测的真正含义。", '）
+2026-12-16 00:24:51,012 INFO intelhub.push 通道 pushplus 未配置环境变量 PUSHPLUS_TOKEN，跳过
+2026-12-16 00:24:51,012 INFO intelhub.push 通道 dingtalk 未配置环境变量 DINGTALK_WEBHOOK，跳过
+2026-12-16 00:24:51,013 INFO intelhub.push 通道 feishu 未配置环境变量 FEISHU_WEBHOOK，跳过

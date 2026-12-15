@@ -4,7 +4,7 @@ llm:
   base_url: https://open.bigmodel.cn/api/coding/paas/v4
   model: glm-5.3
   api_key_env: ZHIPU_API_KEY      # key 从环境变量或 .env 读取，永不写入本文件
-  max_batch_items: 25
+  max_batch_items: 12
   temperature: 0.3
 
 interests:
@@ -57,11 +57,11 @@ report:
   keep_days: 60
 
 burn:
-  enabled: false
+  enabled: true
   until: "2026-12-16T09:30:00+08:00"
-  interval_minutes: 40
-  deep_dives_per_cycle: 1    # 每循环深度研究主题数
-  items_per_cycle: 80        # 每循环全量分析条数上限
+  interval_minutes: 30
+  deep_dives_per_cycle: 3
+  items_per_cycle: 120
 
 schedule:
   daily_runs: ["07:30", "12:30", "17:30"]   # 北京时间（Actions cron 由部署脚本换算 UTC）

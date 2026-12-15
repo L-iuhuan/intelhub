@@ -1,6 +1,7 @@
 """烧额度循环：按 config.burn 配置循环运行完整管线 + 深度分析，到 until 时间自动停。"""
 
 import logging
+import subprocess
 import time
 from datetime import datetime
 
@@ -8,6 +9,20 @@ from .llm import LLMClient
 from .run_pipeline import _usage_snapshot, build_client, pipeline_cycle
 
 logger = logging.getLogger("intelhub.burn")
+
+_GIT = ["git", "-C", str(__import__("pathlib").Path(__file__).resolve().parent.parent)]
+
+
+def git_sync(push: bool) -> None:
+    """每轮后把 docs 报告与状态镜像提交；push 时先 rebase 拉远端避免覆盖云端运行。"""
+    for args in (["add", "docs/"], ["-c", "user.name=intelhub-bot",
+                                    "-c", "user.email=bot@intelhub.local",
+                                    "commit", "-m", f"docs: burn 周期报告 {time.strftime('%m%d-%H%M')}"]):
+        subprocess.run(_GIT + args, capture_output=True, timeout=60, check=False)
+    if push:
+        subprocess.run(_GIT + ["pull", "--rebase", "--autostash", "origin", "main"],
+                       capture_output=True, timeout=90, check=False)
+        subprocess.run(_GIT + ["push"], capture_output=True, timeout=90, check=False)
 
 
 def _parse_until(until: str) -> float:
@@ -43,12 +58,14 @@ def run_burn(cfg: dict, client: LLMClient | None = None) -> dict:
             logger.info("第 %d 轮完成：采集 %d/新增 %d/精选 %d，本轮累计 prompt=%d completion=%d total=%d",
                         cycles, record["collected"], record["fresh"], record["selected"],
                         p1 - p0, c1 - c0, t1 - t0)
+            git_sync(push=(cycles % 2 == 0))
         except Exception as exc:  # noqa: BLE001 - burn 循环级兜底，单轮失败不终止整夜
             logger.error("burn 单轮失败（继续下一轮）：%r", exc)
         remain = until_ts - time.time()
         if remain <= 0:
             break
         time.sleep(min(interval, remain))
+    git_sync(push=True)
     p1, c1, t1 = _totals(_usage_snapshot())
     summary = {
         "cycles": cycles,

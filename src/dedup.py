@@ -75,9 +75,19 @@ def precluster_by_title(items: list[dict], threshold: float = 0.92) -> dict[str,
 
 
 def llm_cluster(cfg: dict, client: "LLMClient", analyzed: list[dict]) -> dict[str, list[str]]:
-    """LLM 判定同事件分组；返回 {cluster_id: [member_ids]}（仅合法的多成员簇）。"""
+    """LLM 判定同事件分组（40 条一批）；返回 {cluster_id: [member_ids]}（仅合法的多成员簇）。"""
     if len(analyzed) < 2:
         return {}
+    clusters: dict[str, list[str]] = {}
+    for start in range(0, len(analyzed), 40):
+        chunk = analyzed[start:start + 40]
+        clusters.update(_cluster_chunk(cfg, client, chunk, start))
+    return clusters
+
+
+def _cluster_chunk(cfg: dict, client: "LLMClient", chunk: list[dict], base_index: int) -> dict[str, list[str]]:
+    from .llm import LLMError
+
     slim = [
         {
             "id": it["id"],
@@ -86,18 +96,17 @@ def llm_cluster(cfg: dict, client: "LLMClient", analyzed: list[dict]) -> dict[st
             "published": it.get("published", ""),
             "raw_summary": (it.get("raw_summary") or "")[:300],
         }
-        for it in analyzed
+        for it in chunk
     ]
     user = CLUSTER_USER_TEMPLATE.replace("<<ITEM_COUNT>>", str(len(slim))).replace(
         "<<ITEMS_JSON>>", json.dumps(slim, ensure_ascii=False))
-    from .llm import LLMError
-
     try:
-        obj = client.chat_json(CLUSTER_SYSTEM, user, scene="dedup")
+        obj = client.chat_json(CLUSTER_SYSTEM, user, scene="dedup",
+                               max_tokens=8192, thinking="disabled")
     except LLMError as exc:
         logger.warning("LLM 聚类失败，本批全部按独立处理：%r", exc)
         return {}
-    valid_ids = {it["id"] for it in analyzed}
+    valid_ids = {it["id"] for it in chunk}
     seen: set[str] = set()
     clusters: dict[str, list[str]] = {}
     for row in obj.get("clusters") or []:
@@ -107,8 +116,8 @@ def llm_cluster(cfg: dict, client: "LLMClient", analyzed: list[dict]) -> dict[st
         members = [m for m in members if m in valid_ids and m not in seen]
         if len(members) < 2:
             continue
-        cid = str(row.get("cluster_id") or f"c{len(clusters) + 1}")
-        clusters[cid] = members
+        cid = f"b{base_index // 40}-{row.get('cluster_id') or len(clusters) + 1}"
+        clusters[str(cid)] = members
         seen.update(members)
     return clusters
 

@@ -47,6 +47,7 @@ SYSTEM_PROMPT = """你是个人情报中心的资深内容编辑，负责对一�
 6. 超出本批次时间窗或无发布日期的条目一律按 relevance=0 处理。
 7. 稳定性约束：同一批次内相同事件的不同条目必须给出一致的 relevance/importance（数值差 ≤10）。
 8. 输出为严格 JSON，禁止输出任何 JSON 之外的文字、注释或 markdown 代码围栏。
+9. 所有字符串值内部禁止出现英文双引号字符 "（会破坏 JSON 结构）；需要引用原文时使用中文引号「」或""，英文缩略语正常书写。
 
 ## 输出格式（严格 JSON，items 数组顺序与输入一致，逐条对应，不得增删条目）
 
@@ -187,7 +188,8 @@ def analyze_items(cfg: dict, client: LLMClient, items: list[dict]) -> list[dict]
 def _call_batch(cfg: dict, client: LLMClient, batch: list[dict]) -> list[dict]:
     window = "近 24 小时内发布（以 published 为准）"
     try:
-        obj = client.chat_json(SYSTEM_PROMPT, build_batch_user(cfg, batch, window), scene="analyze")
+        obj = client.chat_json(SYSTEM_PROMPT, build_batch_user(cfg, batch, window),
+                               scene="analyze", max_tokens=16384, thinking="disabled")
     except Exception as exc:  # noqa: BLE001 - 批次级兜底，失败批次不拖垮整期
         logger.error("批次分析失败（%d 条）：%r，减半重试", len(batch), exc)
         if len(batch) > 8:

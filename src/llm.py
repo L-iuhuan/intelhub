@@ -72,24 +72,26 @@ class LLMClient:
         self.api_key = api_key
         self.temperature = temperature
 
-    def chat_text(self, system: str, user: str, scene: str, max_tokens: int = 32768) -> str:
+    def chat_text(self, system: str, user: str, scene: str, max_tokens: int = 32768,
+                  thinking: str = "enabled") -> str:
         """一次对话拿纯文本（深度报告用），同样带用量记账与升档重试。"""
-        max_tokens_try = max_tokens
+        current_tokens = max_tokens
         for round_i in range(3):
             if round_i:
                 time.sleep(2 ** round_i)
+                current_tokens = min(current_tokens * 2, 65536)
             try:
-                text = self._chat_once(system, user, max_tokens_try, scene)
+                text = self._chat_once(system, user, current_tokens, scene, thinking)
             except LLMError as exc:
                 logger.warning("[%s] 文本调用第 %d 次失败：%s", scene, round_i + 1, exc)
                 continue
             if text:
                 return text
-            max_tokens_try = min(max_tokens_try * 2, 65536)
-            logger.warning("[%s] content 为空，升档 max_tokens=%d", scene, max_tokens_try)
+            logger.warning("[%s] content 为空，升档 max_tokens=%d", scene, current_tokens)
         raise LLMError(f"场景 {scene} 文本输出连续失败")
 
-    def chat_json(self, system: str, user: str, scene: str, max_tokens: int = 32768) -> dict:
+    def chat_json(self, system: str, user: str, scene: str, max_tokens: int = 32768,
+                  thinking: str = "enabled") -> dict:
         """一次对话拿 JSON dict。失败重试 3 次（指数退避 + max_tokens 逐次升档翻倍）。"""
         current_tokens = max_tokens
         last_err: Exception | None = None
@@ -98,7 +100,7 @@ class LLMClient:
                 time.sleep(2 ** round_i)
                 current_tokens = min(current_tokens * 2, 65536)
             try:
-                text = self._chat_once(system, user, current_tokens, scene)
+                text = self._chat_once(system, user, current_tokens, scene, thinking)
                 if not text:
                     logger.warning("[%s] content 为空，升档 max_tokens=%d 重试", scene, current_tokens)
                     continue
@@ -114,7 +116,8 @@ class LLMClient:
                 logger.warning("[%s] 第 %d 次调用失败：%s", scene, round_i + 1, exc)
         raise LLMError(f"场景 {scene} 连续失败: {last_err!r}")
 
-    def _chat_once(self, system: str, user: str, max_tokens: int, scene: str) -> str:
+    def _chat_once(self, system: str, user: str, max_tokens: int, scene: str,
+                   thinking: str = "enabled") -> str:
         payload = {
             "model": self.model,
             "messages": [
@@ -123,6 +126,7 @@ class LLMClient:
             ],
             "temperature": self.temperature,
             "max_tokens": max_tokens,
+            "thinking": {"type": thinking},
         }
         headers = {"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"}
         try:
