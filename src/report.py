@@ -9,6 +9,15 @@ _TEMPLATE_DIR = Path(__file__).resolve().parent / "templates"
 _PER_SOURCE_LIMIT = 3
 _TS_RE = re.compile(r"^\d{8}-\d{4}$")
 _NAME_RE = re.compile(r"^report-(\d{8}-\d{4})\.html$")
+_DEEP_RE = re.compile(r"^deep-([\w-]+)-(\d{8}-\d{4})\.html$")
+_TOPIC_ZH = {
+    "ai-agent": "AI/Agent",
+    "semiconductor": "半导体/科技产业",
+    "finance-macro": "财经/宏观",
+    "data-processing": "数据处理",
+    "finance-bp": "财务分析/BP",
+    "social-policy": "社会/政策",
+}
 _NOVELTY_ZH = {"high": "新颖", "medium": "中等", "low": "常规"}
 
 _env = Environment(
@@ -121,20 +130,31 @@ def _norm_reports(reports: list[dict]) -> list[dict]:
 
 
 def _scan_reports(out_dir: Path, known_files: set[str]) -> list[dict]:
-    """扫描 out_dir 下已有 report-*.html 文件名（不解析 HTML 内容）。"""
+    """扫描 out_dir 下已有 report-*.html 与 deep-*.html 文件名（不解析 HTML 内容）。"""
     entries: list[dict] = []
-    for path in sorted(out_dir.glob("report-*.html"), reverse=True):
-        matched = _NAME_RE.match(path.name)
-        if matched is None or path.name in known_files:
+    for path in sorted(out_dir.glob("*.html"), reverse=True):
+        report_match = _NAME_RE.match(path.name)
+        if report_match is not None and path.name not in known_files:
+            entries.append(
+                {
+                    "file": path.name,
+                    "time": _display_time(report_match.group(1)),
+                    "count": None,
+                    "cats_disp": "",
+                }
+            )
             continue
-        entries.append(
-            {
-                "file": path.name,
-                "time": _display_time(matched.group(1)),
-                "count": None,
-                "cats_disp": "",
-            }
-        )
+        deep_match = _DEEP_RE.match(path.name)
+        if deep_match is not None and path.name not in known_files:
+            topic_label = _TOPIC_ZH.get(deep_match.group(1), deep_match.group(1))
+            entries.append(
+                {
+                    "file": path.name,
+                    "time": f"深度分析 · {topic_label} · {_display_time(deep_match.group(2))}",
+                    "count": None,
+                    "cats_disp": "深度",
+                }
+            )
     return entries
 
 
