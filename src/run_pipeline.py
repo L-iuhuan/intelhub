@@ -139,7 +139,6 @@ def pipeline_cycle(cfg: dict, client: LLMClient, deep_count: int = 0) -> dict:
     run_ts = time.strftime("%Y%m%d-%H%M")
     usage_summary = _usage_snapshot()
     report_file = render_report(ranked, run_ts, str(ROOT / "docs"), usage_summary)
-    render_index([], str(ROOT / "docs"))
     push_digest(cfg, ranked, report_file)
     deep_results: list[dict] = []
     topics = cfg.get("interests", {}).get("topics", [])
@@ -173,6 +172,7 @@ def pipeline_cycle(cfg: dict, client: LLMClient, deep_count: int = 0) -> dict:
     for d in deep_results:
         if d.get("ok"):
             _write_deep_page(d)
+    render_index([], str(ROOT / "docs"))
     return record
 
 
