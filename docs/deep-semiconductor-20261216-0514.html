@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>深度分析 · 半导体/科技产业 · 20261216-0514</title>
+<style>body{max-width:720px;margin:0 auto;padding:16px;font-family:system-ui,'Microsoft YaHei',sans-serif;line-height:1.7;color:#111827;background:#f8f9fa}h1{font-size:1.2em}a{color:#4f46e5}</style>
+</head><body><h1>深度分析 · 半导体/科技产业 · 20261216-0514</h1><p><a href="index.html">← 返回列表</a></p><h1>半导体/科技产业情报分析（2026-12-16 期）</h1>
+<p>​</p>
+<h2>核心结论</h2>
+<p>​</p>
+<p>1. <strong>三条素材共同指向一个主线：英伟达的&quot;卖方溢价&quot;正在从两端同时松动。</strong> 一端是商务端——英伟达被曝向亚马逊提供长达一年的芯片付款账期，这是典型的供应商融资（vendor financing）信号；另一端是生态端——社区项目 AMDA 以 10MB 纯 Rust 运行时直接在 AMD GPU 上跑未经修改的 CUDA 二进制，冲击&quot;CUDA 锁定&quot;这一英伟达最核心的护城河叙事。两条独立线索出现在同一新闻周期，值得警惕的正是这种共振。</p>
+<p>​</p>
+<p>2. <strong>英伟达放宽账期的最合理解读不是&quot;维护客户关系&quot;，而是需求侧承压叠加竞争防御。</strong> 亚马逊恰是超大规模云厂商中自研 ASIC（Trainium 路线）最激进的一家（此为分析推断，素材未明示），给账期等于把库存与资金成本留给自己、换取订单粘性。金额与背景素材未覆盖，判断置信度中等。</p>
+<p>​</p>
+<p>3. <strong>AMDA 短期工程可信度有限，但战略意义大于工具本身。</strong> 单人维护、GitHub 仅 15 stars、基准数据全部自报（如 MI300X 上 llama.cpp 达 1.28× 于 ROCm），且 NVIDIA EULA 有过迫使 ZLUDA 撤下的先例，法律风险真实存在。但它证明&quot;clean-room CUDA 兼容层&quot;路线已被反复尝试（ZLUDA、SCALE、BarraCUDA），CUDA 切换成本议题正在被系统性侵蚀。</p>
+<p>​</p>
+<p>4. <strong>中国侧出现多点自研落地信号：</strong> C919 空地互联版交付东航（确定性事件）；东财页面侧栏同时出现&quot;昇腾发货破百万：未来5年10倍&quot;&quot;DeepSeek 拟 2500 亿美元估值冲刺科创板&quot;（仅标题级信息，素材正文未覆盖，置信度低，但方向与算力自主化一致）。</p>
+<p>​</p>
+<h2>事件全景</h2>
+<p>​</p>
+<p><strong>① 英伟达→亚马逊：一年账期（评分 65，来源：财联社/东方财富）</strong></p>
+<p>​</p>
+<p>报道极简：英伟达给予亚马逊一整年时间支付芯片款项。无金额、无背景、无业务影响说明。属单源快讯。关键增量在于&quot;账期&quot;这个形态本身——英伟达历史上以要求预付/押金著称（此为背景常识，非本素材内容），主动放宽至 12 个月意味着其愿意承担应收账款与现金流风险来锁定订单。同类语境下，此前业界讨论过英伟达对 OpenAI 等客户&quot;投资换订单&quot;的循环融资结构（素材未覆盖，仅作分析参照）。</p>
+<p>​</p>
+<p><strong>② AMDA：零 ROCm 跑 CUDA 二进制（评分 60，来源：Hacker News/GitHub）</strong></p>
+<p>​</p>
+<p>技术要点密度很高：</p>
+<p>​</p>
+<li><strong>体量与依赖</strong>：核心运行时 10.04 MiB，std-only 纯 Rust，直接对话 Linux `/dev/kfd`（HSA AQL 队列）与 xGMI/PCIe P2P，宣称替代 10–25 GB 的 HIP→CLR→ROCr 全栈；</li>
+<li><strong>覆盖面</strong>：CUDA 12/13.5、cuBLAS、cuBLASLt、NCCL、NVML shim；硬件覆盖 CDNA（gfx908/90a/942，MI300X/MI325X，含 gfx950）与 RDNA2/3/3.5/4（gfx1030 至 gfx1201，含 128GB Strix Halo），&quot;无 GPU 白名单&quot;；</li>
+<li><strong>性能声明</strong>：同卡对比 stock ROCm，Qwen2.5-0.5B decode 1,007.3 tok/s（1.28×）、pp128 20,214 tok/s（1.25×）；Qwen2.5-7B pp512 1.19×/decode 1.12×，&quot;100% greedy 一致性、5/5 压测零 dmesg fault&quot;；GEMM 上 MI325X BF16 834.1 TF/s（1.01×）、FP8 1,488.5 TF/s（0.99×），MI300X 上 248.2–798.6 TF/s；GQA FlashAttention-2 达 264.9 TF/s，零精度失败；</li>
+<li><strong>工程形态</strong>：42 个多 SKU LZ4 AOT HSACO 共 4,286.7 KiB；纯 Rust Tier 0 ISA JIT 冷启动 54–220µs（宣称比 LLVM 快 100×–468×）；`amda cc` 前端可用 Clang 18–22 直接编译 .cu；</li>
+<li><strong>社区现状</strong>：15 stars、0 forks、38 commits、2 个 issue，HN 仅 21 分；Apache-2.0 开源核心 + 商业企业版的双层结构，文档明确包含对 ZLUDA/SCALE/BarraCUDA 的竞品分析和&quot;clean-room EULA 姿态&quot;——作者清楚法律红线在哪。</li>
+<p>​</p>
+<p><strong>③ C919 空地互联版交付（评分 44，来源：澎湃）</strong></p>
+<p>​</p>
+<p>12 月 11 日，东航从商飞接收首架具备空地互联功能的 C919，近期投入商业航班，乘客可免费上网。技术路线（ATG 地空宽带 vs 卫星通信）、芯片供应商、航线规模素材均未覆盖。属于国产航空电子/通信链路的商业化节点事件，对半导体主线为弱关联信号。</p>
+<p>​</p>
+<h2>趋势与关联</h2>
+<p>​</p>
+<p><strong>趋势一：算力商务条款正在&quot;买方化&quot;。</strong> 英伟达给账期 = 用资产负债表换市场份额。历史上电信设备商（朗讯、北电）在 2000 年前后的供应商融资最终以坏账收场。当前语境下，超大规模客户手握三条替代路径——自研 ASIC、AMD MI 系列、（中国客户）昇腾——卖方被迫在价格之外的维度（账期、捆绑投资、技术支持）竞争。同一页面侧栏&quot;存储芯片板块走强&quot;与&quot;美股三大指数转跌、道指跌超 1%&quot;并存，显示 AI 硬件板块高位分化，资金开始挑剔现金流质量。</p>
+<p>​</p>
+<p><strong>趋势二：CUDA 护城河受到三线围攻。</strong> 第一线是 AMD 官方 HIP/ROCm（重但全）；第二线就是 ZLUDA/SCALE/AMDA 这类第三方 clean-room shim（轻但覆盖有限）；第三线是 Triton/MLIR 等编译抽象层绕开 CUDA 源码依赖。AMDA 的激进之处在于&quot;二进制级兼容 + 10MB + 零依赖&quot;，如果性能声明部分属实，意味着<strong>已编译的存量 CUDA 资产（全部存量 AI 软件）理论上可以零迁移成本跑在 MI300X/MI325X 上</strong>——这直接改写 TCO 对比表的分母。而其支持 Strix Halo（gfx1151，128GB）暗示瞄准的不只是数据中心，还包括端侧/工作站推理市场。</p>
+<p>​</p>
+<p><strong>趋势三：跨条目的隐性叙事——&quot;替代供给&quot;多点共振。</strong> 英伟达账期松动（防御 ASIC 替代）、AMDA（软件层替代）、昇腾破百万（硬件层替代，侧栏信息）、C919 空地互联（系统级国产替代的又一商业化样板）、DeepSeek 估值传闻（资本层替代）。单看每条都只是弱信号，叠加起来指向同一个方向：<strong>全球算力市场的单极结构在商务、软件、硬件、资本四个层面同步出现裂缝。</strong></p>
+<p>​</p>
+<h2>对我们的影响</h2>
+<p>​</p>
+<li><strong>采购/算力预算侧</strong>：账期正在成为可谈判维度。如果英伟达对亚马逊给了 12 个月，我方在 GPU 采购谈判中应主动试探同类条款；同时 MI300X/MI325X 的谈判筹码因 CUDA 兼容层项目（哪怕不成熟）的存在而被动增强。</li>
+<li><strong>技术选型侧</strong>：CUDA 锁定不再是&quot;不可逆押注&quot;。建议技术团队将 AMDA/SCALE 列入观察清单做小规模 PoC（重点是验证其自报的 llama.cpp 与 GEMM 数字），但<strong>生产环境迁移决策不应基于当前单人项目</strong>；更稳妥的对冲是推动自有推理栈走 Triton 等中间层。</li>
+<li><strong>投资侧</strong>：跟踪英伟达应收账款/DSO 的季度变化是判断&quot;账期武器化&quot;规模的最硬指标；对 AMD 而言，生态兼容层的每一分进展都是免费期权——官方无需投入即受益。</li>
+<li><strong>中国业务侧</strong>：若侧栏&quot;昇腾发货破百万、未来 5 年 10 倍&quot;方向为真，国产算力供应链（HBM、先进封装）的量价逻辑需要重估；C919 空地互联若规模化，机载通信模组/基带芯片存在增量机会，但供应商信息素材未覆盖，暂只能作为线索。</li>
+<p>​</p>
+<h2>风险与变数</h2>
+<p>​</p>
+<p>1. <strong>单源与自报数据风险</strong>：英伟达-亚马逊条目无金额、无官方确认，可能是常规大单条款被过度解读；AMDA 全部基准为作者自报（标注于 DevCloud MI300X 上测得），15 stars 的项目历史上大概率无声消亡，其 1.28× 加速声明在独立复现前应视为营销数字。</p>
+<p>2. <strong>法律风险</strong>：NVIDIA 用户协议历史上限制 CUDA 二进制在非 NVIDIA 硬件上运行，ZLUDA 曾因此撤库。AMDA 虽强调 clean-room 与 EULA 姿态，但企业版商业化后极可能触发法务对抗——一旦被诉，项目与其代表的路线都会被寒蝉效应波及。</p>
+<p>3. <strong>场景覆盖缺口</strong>：AMDA 展示的全部是推理（llama.cpp）与 GEMM 基准，<strong>训练场景（多卡 NCCL 大规模通信稳定性、长周期容错）完全未验证</strong>，而训练才是数据中心采购的利润主体。</p>
+<p>4. <strong>循环融资风险</strong>：若英伟达账期放宽成为对多家客户的普遍做法，其报表应收账款将膨胀，&quot;收入增长→给客户融资→客户买更多&quot;的链条在 AI 资本开支退潮时会集中暴露坏账。</p>
+<p>5. <strong>信息噪音</strong>：昇腾、DeepSeek、Anthropic（&quot;创上市以来新高&quot;暗示其已上市，侧面印证 2026 年 AI 资本市场成熟度）均为页面侧栏标题，无正文支撑，引用时必须降权标注。</p>
+<p>​</p>
+<h2>值得继续跟踪</h2>
+<p>​</p>
+<p>1. <strong>英伟达下一份季报的应收账款/DSO/客户集中度披露</strong>——是否出现账期放宽的报表证据；微软、Meta、谷歌、OpenAI 是否也获得类似条款（若蔓延，则&quot;防御性融资&quot;判断成立）。</p>
+<p>2. <strong>AMDA 的独立复现与法律进展</strong>——第三方（如 Phoronix、社区评测者）能否复现 llama.cpp 1.1–1.28× 加速；NVIDIA 是否发出 EULA/法律动作；AMD 官方对社区 CUDA shim 的态度（收编、默许或切割）。</p>
+<p>3. <strong>AMD ROCm 路线图对轻量化运行时的回应</strong>——若 AMD 自身推出二进制兼容或大幅瘦身 ROCm，第三方项目价值将被吸收；关注 ROCm 与 HIP 后续版本体积与安装复杂度变化。</p>
+<p>4. <strong>昇腾&quot;百万发货→5 年 10 倍&quot;的验证</strong>——实际产能瓶颈（HBM 供给、先进封装）与下游真实装机量，而非发货口径；DeepSeek 2500 亿美元科创板 IPO 的申报进展。</p>
+<p>5. <strong>C919 空地互联的技术路径与规模化节奏</strong>——采用 ATG 还是卫星链路、模组/芯片供应商是谁、后续交付架数与航线覆盖，以判断机载互联是否成为国产通信芯片的稳定需求来源。</p></body></html>
