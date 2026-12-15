@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-16 05:49</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-16 05:49 · 共 26 条 · 6 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">4 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/">英伟达加入挑战Jev行列，发布首个开放权重决策模型</a>    <span class="score score-high">84</span>
+  </div>
+<p class="summary">尽管外界仍在讨论英伟达CEO的失势风波，公司员工仍在持续发布产品，其中包括英伟达首个决策模型。该模型为开放权重模型，英伟达由此成为最新一家挑战Jev的公司。</p><p class="why">英伟达发布首个开放权重决策模型，是AI开源模型领域的重大动态。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">英伟达</span><span class="chip">开源模型</span><span class="chip">决策模型</span><span class="chip">开放权重</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/gitguardian/revoke-first-kill-leaked-secrets-at-ai-attack-speed-1494">吊销优先：以AI攻击速度处置泄露的密钥</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">微软报告攻击者利用ARTEX从GitHub搜索到窃取Azure Key Vault数据仅需五分钟，而GitGuardian告警后约90%的有效泄露密钥一周后仍处于活跃状态。工具支持60余种可吊销密钥类型，可通过控制台、API或MCP调用从事故中一键吊销，覆盖AWS IAM、Azure、Google与IBM等密钥。</p><p class="why">AI时代密钥安全处置涉及MCP与AI服务凭据，与Agent生态安全直接相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">密钥泄露</span><span class="chip">MCP</span><span class="chip">安全</span><span class="chip">GitGuardian</span><span class="chip">Azure</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.health100.com/phr_privacy_policy">CVS强制处方应用被曝用健康数据训练AI并投放广告</a>    <span class="score score-mid">52</span>
+  </div>
+<p class="summary">Hacker News热帖讨论CVS的强制处方应用：根据其隐私政策，该应用基于用户健康信息训练AI并用于广告销售，引发关于健康隐私与AI滥用的讨论，获75分21条评论。</p><p class="why">涉及健康数据被用于AI训练的隐私争议，与AI应用落地的伦理问题相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">CVS</span><span class="chip">健康隐私</span><span class="chip">AI训练数据</span><span class="chip">广告</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/balastrong/how-do-i-keep-learning-when-ai-writes-the-code-2i9j">当AI帮我写代码时，我该如何持续学习？</a>    <span class="score score-mid">44</span>
+  </div>
+<p class="summary">作者用几条提示词就让AI重新设计了自己的网站并更新依赖，随后发现上一支视频还是三月份发布的。他反思：可以让AI代做四个月的内容，但那就背离了自己当初做视频的初衷。文章探讨AI代写代码时代下开发者如何保持学习的意义。</p><p class="why">涉及AI辅助编程对开发者学习方式的影响，与AI主题部分相关，观点性随笔。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">AI编程</span><span class="chip">开发者成长</span><span class="chip">个人反思</span><span class="chip chip-src">devto</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">11 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956188334.html">美联储“三号人物”暗示明年或再加息点名AI热潮成通胀推手</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">纽约联储主席威廉姆斯12月15日表示，尽管他有信心美国通胀将继续逐步回落，但美联储明年可能仍需进一步加息，并点名AI热潮成为通胀推手。</p><p class="why">美联储高官释放加息信号并将AI热潮列为通胀推手，宏观与AI交叉的重要信号</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">美联储</span><span class="chip">威廉姆斯</span><span class="chip">加息</span><span class="chip">AI热潮</span><span class="chip">通胀</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956193524.html">英国接棒成为二十国集团新一任轮值主席国</a>    <span class="score score-mid">63</span>
+  </div>
+<p class="summary">当地时间12月15日下午，二十国集团领导人第二十一次峰会在美国迈阿密闭幕。英国正式接棒成为二十国集团新一任轮值主席国。</p><p class="why">G20主席国更替属国际宏观格局级动态，值得了解</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">G20</span><span class="chip">英国</span><span class="chip">轮值主席国</span><span class="chip">迈阿密峰会</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html">联合健康发布喜忧参半的2027年指引并削减成本</a>    <span class="score score-mid">53</span>
+  </div>
+<p class="summary">联合健康在周三投资者日之前发布了2027年业绩指引。指引表现喜忧参半，同时公司宣布削减成本。该股为美股医疗保健板块权重股，其指引对市场情绪有参考价值。</p><p class="why">美股大盘权重公司的年度指引，对关注美股行情的用户有参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">UnitedHealth</span><span class="chip">2027指引</span><span class="chip">美股</span><span class="chip">医疗保健</span><span class="chip">成本削减</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956194830.html">富时A50期指连续夜盘收跌0.56%报12540点</a>    <span class="score score-mid">51</span>
+  </div>
+<p class="summary">富时A50指数期货连续合约夜盘收跌0.56%，报12540点。该数据反映隔夜外围市场对A股开盘的情绪预期。</p><p class="why">A50期指走势是A股开盘前的重要情绪指标，与行情画像直接相关</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">富时A50</span><span class="chip">期指</span><span class="chip">夜盘</span><span class="chip">行情</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehive1296217.shtml">英伟达股价自高位腰斩 黄仁勋风波抹去近3万亿美元市值</a>    <span class="score score-vlow">10</span>
+  </div>
+<p class="summary">英伟达抛售潮周二进一步加剧，公司市值较10月触及的纪录高位回调一半。股价当天下跌3.6%至119.18美元，较10月6日收盘高点回落50%，抹去约2.9万亿美元市值。</p><p class="why">无有效发布日期，按窗外条目处理，低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">英伟达</span><span class="chip">股价</span><span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehiuz9342852.shtml">美国债市：普京言论引发美股下跌 短期国债守住涨幅</a>    <span class="score score-vlow">10</span>
+  </div>
+<p class="summary">美国国债周二收盘涨跌互现，收益率曲线趋陡。俄罗斯总统普京有关俄乌战争的言论引发美股和油价下跌，推动多数期限国债收益率触及日内低点，2至5年期收益率领跌。</p><p class="why">无有效发布日期，按窗外条目处理，低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">美债</span><span class="chip">收益率</span><span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehive1287433.shtml">12月16日热门中概股多数下跌 阿里百度跌超2% 小鹏跌超3% 蔚来跌超6%</a>    <span class="score score-vlow">10</span>
+  </div>
+<p class="summary">12月16日热门中概股多数下跌，纳斯达克中国金龙指数（HXC）跌1.20%。上涨个股按市值排序：拼多多涨1.59%，中华电信涨0.95%，贝壳涨0.19%，腾讯音乐涨1.57%等。</p><p class="why">无有效发布日期，按窗外条目处理，低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">中概股</span><span class="chip">金龙指数</span><span class="chip chip-src">sina-roll</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（4 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956194051.html">Millennium据悉将组建新团队拓展能源实货交易业务</a>    <span class="score score-mid">47</span>
+  </div>
+<p class="summary">据市场消息，对冲基金Millennium将组建新团队，拓展能源实货交易业务。摘要未披露团队规模与业务细节。</p><p class="why">头部对冲基金进军能源实货交易，属于宏观金融领域可关注的动向</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Millennium</span><span class="chip">能源交易</span><span class="chip">对冲基金</span><span class="chip">实货交易</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956188269.html">标普500指数短暂触及盘中低点下跌1%</a>    <span class="score score-mid">47</span>
+  </div>
+<p class="summary">标普500指数短暂触及盘中低点，跌幅达1%。该条目为美股行情的简要播报，未提供更多背景信息。</p><p class="why">美股盘中波动与用户关注的美股行情直接相关，但信息量较薄</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">标普500</span><span class="chip">美股</span><span class="chip">行情</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956196981.html">墨西哥总统辛鲍姆表示目前仍继续与美国进行贸易谈判</a>    <span class="score score-mid">44</span>
+  </div>
+<p class="summary">墨西哥总统辛鲍姆表示，墨西哥目前仍继续与美国进行贸易谈判。摘要未披露谈判的具体议题与进展细节。</p><p class="why">美墨贸易谈判动态与宏观贸易政策相关，具有一定参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">墨西哥</span><span class="chip">美国</span><span class="chip">贸易谈判</span><span class="chip">辛鲍姆</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956199537.html">美国至12月11日当周API原油库存减少143.2万桶 预期增加45.3万桶</a>    <span class="score score-low">34</span>
+  </div>
+<p class="summary">美国至12月11日当周API原油库存减少143.2万桶，市场预期为增加45.3万桶，前值为增加223.1万桶。库存数据与预期方向相反，降幅超出市场预期。</p><p class="why">仅与宏观主题沾边的常规库存数据，与用户画像核心方向关联较弱，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">原油库存</span><span class="chip">API</span><span class="chip">宏观数据</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34707927">习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">原摘要为空，无法获取具体内容。仅从标题可知习近平在G20峰会第三阶段会议就“创新”议题发表讲话并附全文。</p><p class="why">G20峰会重要讲话全文，涉及创新议题，摘要缺失仅依标题判断</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">G20</span><span class="chip">习近平</span><span class="chip">创新</span><span class="chip">峰会讲话</span><span class="chip chip-src">thepaper</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/nlqueries/nl2sql-tools-with-both-cli-and-python-apis-how-to-choose-1ni0">同时提供CLI与Python API的NL2SQL工具：如何选择</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">许多自然语言转SQL工作流从终端问答起步，逐渐变成cron任务，再被嵌入内部仪表盘成为Python服务中的函数调用。作者指出问题往往出现在最后一步：终端里可以看到生成的SQL、校验结果和可读错误，而迁移到服务中后这些可观测性悄然丧失。</p><p class="why">NL2SQL结合数据工程实践，同时触及数据处理与AI应用落地场景。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">NL2SQL</span><span class="chip">Python</span><span class="chip">数据工程</span><span class="chip">CLI</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/m__mdy__m/i-wrote-a-book-data-and-the-physical-world-from-meaning-to-realization-3ajn">我写了一本书：数据与物理世界——从意义到实现</a>    <span class="score score-mid">46</span>
+  </div>
+<p class="summary">作者久未更新DEV.to后分享了一个软件项目之外的作品：一本名为《数据与物理世界：从意义到实现》的书。书中探讨数据如何从抽象意义走向物理实现这一根本问题，作者长期投入写作，此次为该书的正式介绍。</p><p class="why">主题与数据处理沾边，但为个人作品宣传，参考价值有限。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">数据</span><span class="chip">出书</span><span class="chip">随笔</span><span class="chip chip-src">devto</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market">康奈尔研发的原子级探测器现已上市</a>    <span class="score score-mid">42</span>
+  </div>
+<p class="summary">康奈尔大学研发的能够观测原子的探测器现已推向市场。该报道链接指向康奈尔新闻网站，属于科学仪器商用化进展，在Hacker News获13分2条评论。</p><p class="why">原子级探测技术商用化，对先进制程与材料表征领域有边缘参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">康奈尔</span><span class="chip">原子级探测器</span><span class="chip">科学仪器</span><span class="chip">商用化</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">7 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html">H&amp;R Block 就免费报税误导达成和解，将支付500万美元退款</a>    <span class="score score-low">36</span>
+  </div>
+<p class="summary">H&amp;R Block 在多州和解协议中同意支付500万美元退款，原因是其将符合免费报税条件的客户引导离开免费报税服务。该事件涉及消费者权益与税务服务合规问题。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">H&amp;R Block</span><span class="chip">免费报税</span><span class="chip">和解</span><span class="chip">消费者权益</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956190531.html">以色列总理召开新政府首次安全内阁会议</a>    <span class="score score-low">35</span>
+  </div>
+<p class="summary">当地时间15日，以色列总理埃森科特主持召开新政府首次安全内阁会议，讨论加沙地带、黎巴嫩、叙利亚和伊朗等方向局势。以总理办公室否认政府已批准加沙地带相关计划。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">以色列</span><span class="chip">安全内阁</span><span class="chip">加沙</span><span class="chip">中东局势</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/">计算模2的幂的逆元</a>    <span class="score score-low">32</span>
+  </div>
+<p class="summary">一篇技术博客文章，讨论如何计算模2的幂意义下的乘法逆元，属于底层算法与数学计算主题，与AI/Agent技术动态的核心方向关联较弱。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">算法</span><span class="chip">模逆元</span><span class="chip">数学博客</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://news.ycombinator.com/item?id=50910683">Ask HN：Hacker News是不是变慢了？</a>    <span class="score score-low">28</span>
+  </div>
+<p class="summary">发帖者称HN多年来是自己测试网络连接的参照，但最近几天导航出现明显延迟，不确定是自身网络还是HN本身的问题，并担心在AI时代大量工具和爬虫过度抓取HN资源会影响站点体验。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">Hacker News</span><span class="chip">网站性能</span><span class="chip">爬虫</span><span class="chip">Ask HN</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html">科学家为何无法重现斯特拉迪瓦里小提琴的声音</a>    <span class="score score-low">22</span>
+  </div>
+<p class="summary">Hacker News讨论帖，得分39：探讨科学家至今无法重现斯特拉迪瓦里小提琴音色的原因，属于声学与乐器工艺的科学普及话题。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">斯特拉迪瓦里</span><span class="chip">小提琴</span><span class="chip">声学</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214100.shtml">纽约时报广场跨年活动进入最后筹备阶段</a>    <span class="score score-low">20</span>
+  </div>
+<p class="summary">纽约时报广场跨年活动正进入最后的筹备阶段。该条目仅有标题，无摘要内容，具体筹备细节无法判断。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">跨年活动</span><span class="chip">纽约</span><span class="chip">时报广场</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings">开发者为何不应拼接翻译后的字符串</a>    <span class="score score-vlow">17</span>
+  </div>
+<p class="summary">Hacker News讨论帖，得分15，发布于2026-12-11，讨论软件开发中拼接翻译字符串导致的本地化问题，属于软件工程最佳实践话题。</p><p class="why">超出本批次时间窗，按规则不纳入</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">软件开发</span><span class="chip">国际化</span><span class="chip">字符串处理</span><span class="chip chip-src">hn</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
