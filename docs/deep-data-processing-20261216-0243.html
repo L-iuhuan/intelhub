@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>深度分析 · 数据处理 · 20261216-0243</title>
+<style>body{max-width:720px;margin:0 auto;padding:16px;font-family:system-ui,'Microsoft YaHei',sans-serif;line-height:1.7;color:#111827;background:#f8f9fa}h1{font-size:1.2em}a{color:#4f46e5}</style>
+</head><body><h1>深度分析 · 数据处理 · 20261216-0243</h1><p><a href="index.html">← 返回列表</a></p><h1>Kyber：把实时查询塞回 Postgres 内核——白皮书阶段的新路线评估</h1>
+<p>​</p>
+<p>*（信源说明：本主题仅 1 条素材——Kyber 白皮书发布 + Hacker News 帖（HN 赞数 14，聚合综合分 57.4，二者属不同计分体系）。无第二信源可交叉验证；RSS 摘要自称“未含技术细节”，但原文节选实际含完整架构说明，本文以原文为准。所有未标注“外部背景”的数字与事实均出自素材。）*</p>
+<p>​</p>
+<h2>核心结论</h2>
+<p>​</p>
+<p>1. <strong>Kyber 开辟了“实时查询”的第三条路线</strong>：以 C 扩展（MIT 许可）常驻未经修改的 Postgres，作者 Colin McDonnell，目标版本 PG 14–19，白皮书标注 2026 年 12 月发布。素材明确指出的两条既有路线是“轮询 + 手工 LISTEN/NOTIFY 触发器”和“把表复制到 Postgres 规划器与 RLS 之外的外置同步/IVM 服务器”；Kyber 主张以零 sidecar、进程内 WAL 解码取而代之。</p>
+<p>2. <strong>核心技术差异点是“运行时读集捕获”</strong>：通过 `ExecutorStart_hook` 记录每个查询实际读取的索引区间与返回行键，覆盖静态 SQL 解析/EXPLAIN 的盲区（RLS 内隐藏扫描、SQL/PLpgSQL 函数内扫描、嵌套循环中途探测内表、LIMIT 提前终止）。若主张成立，失效判断精度从表级推进到“区间 + 行键”级。</p>
+<p>3. <strong>安全模型是实质性卖点</strong>：订阅在“每个订阅者自己的角色和 RLS 策略”下执行并投递行级 diff——直接修补了外置复制类方案“绕开行级安全”的结构性短板，对多租户 SaaS 价值明确。</p>
+<p>4. <strong>边界清晰、野心有限</strong>：单订阅默认上限 10 万行 / 8 MB JSON（超出需 LIMIT 或 keyset 游标分页，每页独立 live query）；明确定位为自托管 PG 14+ 上的服务端应用查询订阅层，明确不做离线浏览器存储、无界 CDC 日志、多表分析型流式 join。</p>
+<p>5. <strong>成熟度极低，宜观察不宜采用</strong>：仅白皮书自述，无基准数据、无生产案例、无第三方评测（素材均未覆盖）；HN 仅 14 赞，社区热度低。建议纳入技术雷达“评估”档，而非立项。</p>
+<p>​</p>
+<h2>事件全景</h2>
+<p>​</p>
+<li><strong>定位</strong>：把任意确定性 SELECT（含 join、聚合、CTE、窗口函数）变成 live query，投递 `added / changed / removed` 行级编辑事件。</li>
+<li><strong>架构</strong>：每个活跃数据库一个后台 worker；客户端经普通 PG 连接调用 `kyber.subscribe()`，请求写入动态共享内存队列——不触碰 heap 表、<strong>零 WAL 写入</strong>；worker 在 `ExecutorStart_hook` 下执行查询，观察者捕获扫描区间与返回行键；事务提交后 worker <strong>进程内解码 WAL</strong>（临时逻辑复制槽），以“哈希 + 区间树 + 键”匹配已注册读集，跳过无关提交；仅被触碰的查询被重估（全量重跑或按键增量探测），与上次行哈希做 diff，最小行编辑经共享内存推回等待 `kyber.next()` 的客户端。</li>
+<li><strong>一致性语义</strong>：状态式而非日志式——同一批次/合并窗口内的多个提交合并为一次状态迁移，订阅者只见“前状态→最新状态”，不见中间提交；每次投递要么是 REPEATABLE READ 快照下的完整结果，要么是该快照下按键探测构建、并被全量运行“持续审计”的增量；同批重跑共享同一快照；读己之写由 `live.awaitTxId(txid)` / `live.sync()` 实现；worker 重启、槽失效、慢客户端逐出后自动全量重同步。</li>
+<li><strong>失效判定依据（读集内容）</strong>：扫描区间与谓词（值经类型 send 函数二进制编码，配算子 OID 与排序规则）、返回行键（默认主键的 replica identity）、依赖关系（视图、分区父表、组合类型关系，涵盖 ALTER TABLE/挂载分区/替换视图/ALTER TYPE 等模式变更）；顶层 LIMIT 直接位于有序 B-tree 索引扫描之上（无 OFFSET）时，区间可进一步收紧至最后返回行的“水位线”。</li>
+<li><strong>客户端生态</strong>：`kybersql` 是 postgres.js 的直接替换（drop-in），`watch()` 按行键订阅；任何 PG 驱动亦可直接走 SQL 协议。目标形态是后端持有订阅、经 WebSocket/SSE/RPC 向客户端扇出。</li>
+<p>​</p>
+<h2>趋势与关联</h2>
+<p>​</p>
+<li><strong>“Postgres 吞并中间件”的又一案例</strong>：把 CDC 消费、失效判定、diff 计算全部收进数据库进程，砍掉外置 sync/IVM 服务器——与近年 PG 扩展生态“替代独立组件”的方向一致（此为行业背景判断，素材未涉及）。</li>
+<li><strong>失效精度演进谱系</strong>：触发器（表级粗失效）→ WAL 逻辑解码（行级但无查询感知）→ Kyber 的“查询感知读集匹配”（区间 + 行键）。与外部语境中的 Materialize 类 IVM、pg_ivm 思路同向，但落点在内核而非旁路系统（竞品对照为分析师补充，非素材内容）。</li>
+<li><strong>状态式合并语义与 CDC 主动分野</strong>：素材明确“不是无界 CDC 日志”，等于把审计型消费者（需要每个事件）让给 Debezium 类工具，自己只服务“只关心最新状态”的 UI/订阅场景——这是定位聪明之处，也划定了市场天花板。</li>
+<li><strong>针对性运维设计</strong>：零 WAL 订阅通道 + 临时逻辑槽 + 自动重同步，是对“逻辑复制槽膨胀、worker 重启”等已知痛点的回应；代价是故障恢复需全量重算，订阅规模大时恢复风暴风险需验证。</li>
+<li><strong>作者背景</strong>：Colin McDonnell 在 PG 社区有 pg_uuidv7 等开源作品（外部背景，素材未覆盖）；单人主导的深度内核扩展项目，巴士因子是长期变量。</li>
+<p>​</p>
+<h2>对我们的影响</h2>
+<p>​</p>
+<li><strong>若实时层现靠轮询/自研 NOTIFY</strong>：Kyber 的“RLS 下执行 + 行级 diff + postgres.js 直接替换”几乎是对症下药，迁移摩擦理论最低；但前提是自托管 PG 14+——云托管 PG（RDS 等）通常不允许自定义后台 worker 的 C 扩展（外部常识，素材未覆盖云兼容性），这可能直接否决我们的部署路径。</li>
+<li><strong>若已有 Debezium/Kafka 或 Materialize 投入</strong>：不构成替代——素材明示不做无界 CDC、不做分析型流 join；Kyber 更适合定位为“应用层实时视图”的轻量选项，与现有流式链路分层共存，避免重复建设。</li>
+<li><strong>对数据处理战略（兴趣权重 0.6）</strong>：建议动作是“登记 + 小范围 PoC”，不是“选型”。可在一个内部工具（行数远低于 10 万行上限）上验证投递延迟与一致性语义，为未来实时看板/协作类需求储备方案。</li>
+<li><strong>架构含义</strong>：后端持订阅、向客户端扇出的形态与经典三层架构兼容，无需把数据库凭据或连接暴露给浏览器端——较“客户端直连同步”类方案（外部背景：ElectricSQL 风格）更贴合我们的安全边界。</li>
+<p>​</p>
+<h2>风险与变数</h2>
+<p>​</p>
+<li><strong>白皮书自述、单一信源</strong>：无任何吞吐/延迟/开销数字（素材未覆盖），失效匹配的 CPU 成本、`ExecutorStart_hook` 对普通查询的附带开销、大规模订阅扇出能力全部未知——“纸上强、落地弱”概率不低。</li>
+<li><strong>深度内核侵入</strong>：ExecutorStart 钩子 + 进程内逻辑解码 + 动态共享内存 + 后台 worker，维护面横跨 PG 14–19 四个大版本；PG 大版本升级的破坏性变更风险与单作者 MIT 项目的持续维护能力是主要结构性风险。</li>
+<li><strong>一致性取舍需业务确认</strong>：合并窗口丢弃中间提交，适合 UI、不适合对账/审计；读己之写在长事务、大批量提交下的行为素材只给结论（不阻塞在无关慢查询后）无细节。</li>
+<li><strong>槽与恢复行为未量化</strong>：worker 宕机期间 WAL 保留行为、慢订阅者逐出后的全量重同步风暴、多库多 worker 的资源占用，均无数据。</li>
+<li><strong>时间标注存疑</strong>：发布时间 2026 年 12 月、目标 PG 19——超出当前主流生产版本（PG 17/18 为主，外部版本节奏常识），实际可用版本范围与采用窗口需核实；另 HN 仅 14 赞，与白皮书的技术完成度形成反差，可能意味着传播早期或小众定位。</li>
+<p>​</p>
+<h2>值得继续跟踪</h2>
+<p>​</p>
+<p>1. <strong>独立基准数据</strong>：订阅数 × 写入 TPS × p99 投递延迟，以及 hook 对非订阅查询的额外开销——是否出现与轮询、外置 IVM 的同场景对比测试？</p>
+<p>2. <strong>采用与托管信号</strong>：GitHub 仓库的 issue/commit 活跃度、HN 后续讨论走向，以及 Supabase/Neon 等托管 PG 平台是否表态支持（决定“仅自托管”约束是否松动）。</p>
+<p>3. <strong>竞品路线响应</strong>：Materialize、pg_ivm、Supabase Realtime 等是否会跟进“运行时读集失效”思路，或出现 live query 语义/协议的标准化苗头？</p>
+<p>4. <strong>安全与审计</strong>：RLS 在后台 worker 执行路径下的实测验证结果、进程内逻辑解码的权限边界审查，以及首个 CVE 的出现时间与响应速度。</p>
+<p>5. <strong>驱动生态扩展</strong>：SQL 协议级 `subscribe()/next()` 在 Python/Go/Java 等驱动中的落地进度（当前官方示例仅覆盖 kybersql/JS），直接影响可纳入的技术栈范围。</p></body></html>
