@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>深度分析 · 数据处理 · 20261216-0440</title>
+<style>body{max-width:720px;margin:0 auto;padding:16px;font-family:system-ui,'Microsoft YaHei',sans-serif;line-height:1.7;color:#111827;background:#f8f9fa}h1{font-size:1.2em}a{color:#4f46e5}</style>
+</head><body><h1>深度分析 · 数据处理 · 20261216-0440</h1><p><a href="index.html">← 返回列表</a></p><h1>Kyber：库内响应式引擎与 Postgres 实时查询情报分析</h1>
+<p>​</p>
+<h2>核心结论</h2>
+<p>​</p>
+<li><strong>Kyber 是一个把“响应式/实时查询”下沉进 Postgres 内核的 C 扩展</strong>（MIT 许可，目标 Postgres 14–19），可将任意<strong>确定性 SELECT</strong>——含 joins、聚合、CTE、窗口函数——转为 live query。技术路线三件套：`ExecutorStart_hook` 运行期捕获每个查询实际读取的索引范围与行键、进程内解码 WAL（临时逻辑复制槽）过滤无关提交、经动态共享内存以行级 diff 推送，全程不设 sidecar、订阅“零 WAL 写入”。</li>
+<li><strong>差异化在安全与语义内聚</strong>：订阅在订阅者自身角色与 RLS 策略下执行，不绕开 Postgres 优化器与行级安全——这是与“把表复制到外部同步/IVM 服务器”路线的关键分野，直击多租户 SaaS 的合规痛点。</li>
+<li><strong>对数据处理团队的定位判断</strong>：这是“数据库内增量失效传播”方向的标志性新作品，但<strong>性能与容量数据全缺（素材未覆盖）</strong>，HN 热度 34 分（综合分 45.5）属中等验证规模，<strong>现阶段宜作技术雷达关注项，不宜直接上生产</strong>。</li>
+<li><strong>边界明确、冲击有限</strong>：官方声明它不是 offline-first 浏览器存储、不是无界 CDC 日志、不是多表分析 join 的流引擎——对既有 Kafka/Debezium/Flink 数据栈是<strong>互补而非替代</strong>，更靠近“应用层实时读路径”。</li>
+<p>​</p>
+<h2>事件全景</h2>
+<p>​</p>
+<p>本批次仅 1 条素材：HN 讨论帖（score 34），指向 Kyber 白皮书（kybersql.com/whitepaper）。<strong>无跨源印证，冲突比对不适用。</strong></p>
+<p>​</p>
+<p><strong>产品事实卡</strong></p>
+<p>​</p>
+<p>| 维度 | 事实（均出自白皮书原文） |</p>
+<p>|---|---|</p>
+<p>| 作者/日期 | Colin McDonnell；白皮书标注 2026 年 12 月发布 |</p>
+<p>| 形态 | 未经修改的 Postgres 内的 C 扩展，无 sidecar |</p>
+<p>| 支持范围 | 任意确定性 SELECT：joins、aggregates、CTEs、window functions |</p>
+<p>| 订阅上限（默认） | 100,000 行 / 8 MB JSON 输出；超出需 LIMIT 或 keyset 游标分页，每页独立 live query |</p>
+<p>| 驱动 | 任意 PG 驱动可直连 SQL 协议；官方 kybersql 为 postgres.js 的 drop-in，事件类型 added/changed/removed |</p>
+<p>| 资源模型 | 每个活跃数据库一个后台 worker；请求走 DSM 队列，不写堆表、不写 WAL |</p>
+<p>​</p>
+<p><strong>订阅生命周期</strong>：客户端经普通连接调用 `kyber.subscribe()`，请求写入动态共享内存队列；后台 worker 在 `ExecutorStart_hook` 下执行查询，观察器捕获扫描范围与返回行键构成 read set，初始结果经 DSM 推回等待 `kyber.next()` 的客户端 backend。事务提交后，worker 进程内解码 WAL，将变更行与注册读集匹配，<strong>仅命中查询被重算</strong>（整体重跑，或仅对变更键走 delta 路径），与先前行哈希 diff 后以最小行编辑交付。</p>
+<p>​</p>
+<p><strong>语义与一致性</strong>：状态语义而非提交日志——同一批处理窗口内多个提交合并为一次状态跃迁；每个交付状态要么是 REPEATABLE READ 快照下的完整结果，要么是同快照下按键探测的 delta，且<strong>持续对照全量运行审计</strong>；读己之写由 `live.awaitTxId(txid)` / `live.sync()` 保证；worker 重启、slot 失效、慢客户端驱逐后自动全量 resync。</p>
+<p>​</p>
+<p><strong>索引追踪的核心论证</strong>：白皮书指出静态 SQL 解析与 EXPLAIN 无法捕获运行期真实读取——RLS 策略内隐藏的扫描、SQL/PLpgSQL 函数体、嵌套循环 join 中途发现键的内表探测、LIMIT 提前终止时实际返回的行。Kyber 记录每个扫描节点，read set 含：扫描范围与谓词（类型 send 函数二进制编码 + 操作符 OID + collation）、返回行键（默认主键/relica identity）、依赖关系（视图、分区父表、组合类型及 ALTER 类 schema 变更）。失效判定基于一条公理式陈述：“一个提交只有使某次扫描返回不同行，才可能改变查询结果。”</p>
+<p>​</p>
+<h2>趋势与关联</h2>
+<p>​</p>
+<li><strong>痛点定义清晰（素材原文）</strong>：维持 Postgres 查询实时，现有路径要么轮询 + 手写 LISTEN/NOTIFY 触发器，要么把表复制到库外同步/IVM 服务器——后者脱离 planner 与 RLS。Kyber 折射的趋势是<strong>实时性从应用层下沉至数据库内核</strong>，与增量视图维护（IVM）、反应式数据层的行业方向同向。</li>
+<li>三条可识别的技术趋势信号：① <strong>扩展形态优先于 fork/sidecar</strong>（&quot;unmodified Postgres + C extension&quot;），降低采用与运维摩擦；② <strong>“零 WAL 写入”订阅</strong>——不写堆表、不产生额外 WAL，对写放大敏感的 OLTP 库是关键卖点；③ <strong>安全模型内聚</strong>（订阅走订阅者角色与 RLS），回应外部同步引擎绕过 RLS 的长期合规争议。</li>
+<li><strong>竞品与生态格局素材未覆盖</strong>：与 Supabase Realtime、ElectricSQL、Materialize（IVM）等同类方案的横向对比（性能、托管可用性、迁移成本）需独立调研，本报告不采信任何未经核实的对比结论。注意 HN 34 分说明社区讨论已有一定深度，但远未到大众验证阶段。</li>
+<p>​</p>
+<h2>对我们的影响</h2>
+<p>​</p>
+<li><strong>实时读路径可去轮询化</strong>：凡当前靠定时轮询或手写触发器支撑实时看板、协作列表、多租户数据推送的 Postgres 应用，理论上可收敛为一条 SELECT + `subscribe()`，删掉应用层失效逻辑。Node/TS 栈（kybersql 为 postgres.js drop-in）试点成本最低；其他语言走标准 SQL 协议，属二等支持。</li>
+<li><strong>对数据管道无替代威胁</strong>：Kyber 自我定位明确排除无界 CDC 与多表分析流 join，我们 Kafka/Debezium/Flink 类<strong>分析写路径不受影响</strong>；它解决的是“应用服务器持有订阅并向客户端扇出（WebSocket/SSE/RPC）”这一<strong>读路径</strong>问题。</li>
+<li><strong>架构参考价值可能大于即采价值</strong>：即便暂不上生产，其“运行期读集追踪（而非静态解析）+ WAL 匹配 + 状态级合并 + delta 对照全量审计”的设计，对自研缓存失效层、增量同步、live API 订阅层均有直接借鉴意义。特别是“<strong>EXPLAIN 不够、必须 hook 运行期扫描</strong>”这一论断，对任何做查询失效判断的自研系统都成立。</li>
+<li><strong>采用前提清单</strong>：Postgres 14+、可安装 C 扩展、结果集在 100k 行/8MB 内或可接受分页架构；（推论）实例需支持进程内逻辑解码，具体配置要求素材未覆盖，实施前须验证。</li>
+<p>​</p>
+<h2>风险与变数</h2>
+<p>​</p>
+<li><strong>性能数据全缺（素材未覆盖）</strong>：订阅并发上限、WAL 解码 CPU 开销、写密集负载下的重算放大、大事务行为、推送 p95 延迟均无数字，无法做容量规划与 TCO 对比。</li>
+<li><strong>C 扩展进程内风险</strong>：`ExecutorStart_hook` 等钩子与其他同样挂 hook 的扩展（pg_stat_statements、TimescaleDB、Citus 类）的交互兼容性素材未覆盖；扩展崩溃会影响整个数据库进程，这是库内路线的固有代价。</li>
+<li><strong>逻辑复制槽管理</strong>：临时槽的创建/销毁开销、与 Debezium 等既有 pgoutput 消费者的共存约束，素材未覆盖——若我方已用逻辑复制，需先验证。</li>
+<li><strong>“确定性”边界模糊</strong>：含 now()/random() 等非确定性函数的 SELECT 支持情况与报错行为素材未覆盖。</li>
+<li><strong>治理与成熟度</strong>：单一署名作者（其背景与背后团队素材未覆盖）、白皮书标注 2026 年 12 月才发布，生产案例、商业支持、路线图素材均未覆盖；HN 34 分的验证规模有限。</li>
+<li><strong>分页 live query 的页间一致性</strong>（页面边界行增删时的语义）与慢客户端驱逐策略细节，素材仅部分覆盖。</li>
+<p>​</p>
+<h2>值得继续跟踪</h2>
+<p>​</p>
+<p>1. <strong>官方 benchmark 与容量模型</strong>：每 worker 并发订阅数、WAL 解码吞吐、写密集下重算放大系数、推送延迟分位数何时发布？这是从“关注”升级到“试点”的硬前提。</p>
+<p>2. <strong>逻辑复制共存实践</strong>：与 Debezium/自建 pgoutput 消费者的槽共存约束、wal_level 配置要求是否文档化并经社区实测？</p>
+<p>3. <strong>hook 冲突矩阵</strong>：与 pg_stat_statements、Citus、TimescaleDB 等同样使用 executor hook 扩展的兼容性测试结论是否出现？</p>
+<p>4. <strong>生产采用信号</strong>：首批上生产的公司案例、故障模式（worker 重启/slot 失效后全量 resync 的实际频率与代价）、是否出现云厂商托管集成？</p>
+<p>5. <strong>竞品定位对照</strong>：相对 Supabase Realtime / ElectricSQL / Materialize 的差异化与迁移成本（素材未覆盖领域，建议立项独立调研后再定试点方向）。</p></body></html>

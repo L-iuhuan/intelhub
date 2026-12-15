@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>深度分析 · AI/Agent 技术动态 · 20261216-0434</title>
+<style>body{max-width:720px;margin:0 auto;padding:16px;font-family:system-ui,'Microsoft YaHei',sans-serif;line-height:1.7;color:#111827;background:#f8f9fa}h1{font-size:1.2em}a{color:#4f46e5}</style>
+</head><body><h1>深度分析 · AI/Agent 技术动态 · 20261216-0434</h1><p><a href="index.html">← 返回列表</a></p><h1>AI/Agent 技术动态深度分析（截至 2026-12-16）</h1>
+<p>​</p>
+<h2>核心结论</h2>
+<p>​</p>
+<p>1. <strong>Agent 竞争进入“行动层”，且多条通道同一周内集中落地</strong>：Perplexity 在 Agent API 中开放浏览器能力；OpenAI 在统一后的 ChatGPT 中内置浏览器网页操作，并推出 Skydive（Mac 屏幕级操控）与 dot 邮件收发。浏览器、屏幕、文件、邮件四条“动作通道”同时商品化，Agent 从“问答”转向“代办”已成头部厂商共识路线。</p>
+<p>2. <strong>OpenAI 正在收敛产品面并重构计量口径</strong>：Chat/Work 标签合并、ChatGPT 与 Codex 共享使用额度（Instant 纯文本不限量），表面是 UX 简化，实质是算力预算池统一与计价方式再设计。重度 Codex 使用团队的额度模型需立即重算。</p>
+<p>3. <strong>&quot;harness&quot;（模型外机制）成为新的优化资产</strong>：HarnessKG（AAAI-27 接收）证明外部知识超图记忆可被演化优化，且<strong>原样迁移到第二个冻结模型仍提升准确率</strong>——差异化资产正从模型权重向模型外知识层转移，直接削弱单一供应商锁定。</p>
+<p>4. <strong>AI 科研能力信号抬升但未经核实</strong>：OpenAI 于 2026-12-14 发布预印本宣称证明 Beal 猜想，无同行评议信息（素材未覆盖），属“高影响力、未验证”信号，引用需谨慎。</p>
+<p>5. <strong>工程摩擦是当前社区情绪焦点</strong>：本批 HN 讨论分最高的三条全部关于落地成本与信任，而非模型能力——Go 与 LLM 时代（195 分）、官方 SDK 致 Go 二进制膨胀 75MB（110 分）、vibecoding 内部工具（91 分）。</p>
+<p>​</p>
+<h2>事件全景</h2>
+<p>​</p>
+<p><strong>一、OpenAI 密集产品发布（官方 release notes，12-11 至 12-15）</strong></p>
+<li><strong>12-14｜Chat/Work 合并</strong>：移除双标签统一入口；复杂任务自动从 Instant 升档至更高推理；中档及以上推理可创建/编辑云端文件、调用内置浏览器执行网页操作。<strong>ChatGPT 与 Codex 共享同一使用额度</strong>，Instant 纯文本不限量。Plus/Pro/Business 全端推出，Enterprise 以 beta 灰度、管理员可控角色；Codex 在桌面端保持独立体验。此变更 HN 讨论 105 分。</li>
+<li><strong>12-15｜dot 开放邮件能力</strong>（Plus 起）：可为 dot 认领邮箱地址、从收件箱派发任务、转发线程或 CC dot 参与对话；Plus/Pro/Business 可让 dot 代表自己向外发件（自有地址发送、读取回复、比对报价）。安全设计：仅所有者可下指令、默认 CC 用户；Enterprise 默认关闭、管理员可开启，且 dot 只接收来自所有者的邮件。</li>
+<li><strong>Skydive（Mac computer-use）</strong>：可见屏幕、定位控件、代用户修改文档（如改图表类型）。面向 EEA/英国/瑞士<strong>以外</strong>的 Pro 用户，及全球 Business Premium 席位。</li>
+<li><strong>12-11｜GPT-6.3 Astra</strong>：主打编程、视觉设计、分析提升；支持上传视频（含屏幕录制）理解；可替换已保存的 GPT-6.2 Astra 选择。</li>
+<li>周边：Read Aloud 语音更新，Legacy 版 2027-01-05 退役。</li>
+<p>​</p>
+<p><strong>二、竞对与市场动态</strong></p>
+<li><strong>Perplexity</strong>：Agent API 引入浏览器（HN 74 分），API 细节与定价素材未覆盖。</li>
+<li><strong>微软</strong>（2026-12-16，财联社）：Copilot 周活破 <strong>8000 万</strong>，但<strong>口径含部分免费用户</strong>，可比性打折。东方财富侧栏另有低置信度环境信号：Anthropic 上市后创新高、DeepSeek 拟 2500 亿美元估值冲刺科创板、昇腾发货破百万——AI 资本面热度高。</li>
+<li><strong>Beal 猜想</strong>：OpenAI 预印本（2026-12-14，GitHub PDF，标题指向“三阶素数”路线；HN 61 分）。所用模型与证明细节素材未覆盖。</li>
+<p>​</p>
+<p><strong>三、研究前沿</strong></p>
+<li><strong>HarnessKG</strong>（arXiv 2612.19018，12-11 提交，AAAI-27 扩展版）：将外部记忆结构化为知识超图，用演化循环（候选记忆变异 → 模型在验证集自评 → 有实证增益才保留）使<strong>记忆本身成为被搜索优化的对象</strong>。在医疗/化学/法律基准上全面超过无记忆冻结基线，取得检索类方法各基准最高准确率、共享协议下 harness 优化类最高平均准确率；超图不变迁移至第二个冻结模型仍提升平均准确率。HN 讨论 35 分，热度与研究重要性明显不匹配。</li>
+<p>​</p>
+<p><strong>四、工程与生态</strong></p>
+<li>Go 引入 Anthropic + OpenAI SDK 后二进制膨胀 <strong>75MB</strong>（HN 110 分）。</li>
+<li>go.dev 官方博客《LLM 时代的 Go 贡献》（HN 195 分，本批最高）。</li>
+<li>Ask HN：同事 vibecoding 的内部工具是否实际在用（91 分）——AI 生成代码的信任与治理问题。</li>
+<li>devto 两篇落地科普：RAG/embedding/向量库/微调选型（烘焙店约 300 页自有知识注入案例）；Google AlloyDB Express + SCaNN 整合 QBAT、过滤向量检索与语义召回，宣称<strong>从本地 PostgreSQL 迁移零代码改动</strong>，配 &quot;Gemini 4 Carbon&quot;。</li>
+<p>​</p>
+<h2>趋势与关联</h2>
+<p>​</p>
+<p>1. <strong>“浏览器是 Agent 的手”</strong>：Perplexity 将其基础设施化（API 售卖），OpenAI 将其体验化（产品内嵌），同周出现非巧合——网页操作是通用性最强的行动原语，预计 6 个月内成为 Agent 平台标配；Skydive 与 dot 邮件则把行动边界推向 OS 层与人际通信层。</p>
+<p>2. <strong>产品整合背后的经济学</strong>：额度共享把分散配额收拢为单一预算池，便于成本归集，也为按“行动量”而非纯 token 计价铺路；Instant 文本不限量是留住轻用户的免费层护栏；Codex 独立但共享额度，表明编码被视为同一预算下的高价值场景。微软“含免费用户”的 80M 口径与 OpenAI“Instant 不限量”同属把指标向己方有利方向叙事——<strong>行业缺乏统一的付费口径与行动完成率标准，横向对比暂不可行</strong>（OpenAI 用户数素材未覆盖）。</p>
+<p>3. <strong>知识层资产化与降锁定</strong>：HarnessKG 的跨模型迁移、dot 的持久个人上下文、企业 RAG 架构指向同一判断——模型外知识/记忆层可审计、可复用、可跨模型，正在成为比模型选择更重要的长期资产。</p>
+<p>4. <strong>开发者生态暗线</strong>：模型能力越强，SDK 体积、语言适配、AI 生成代码治理等工程债越显性，社区注意力已从“模型发布”转向“落地成本”。</p>
+<p>​</p>
+<h2>对我们的影响</h2>
+<p>​</p>
+<p>1. <strong>Build/Buy 决策点已到</strong>：若 Agent 路线图需要网页操作，Perplexity Agent API 提供即买即用选项（定价未披露），OpenAI 内置浏览器则绑定其生态。建议两周内完成评估，重点验证登录态保持、封禁率与合规责任划分。</p>
+<p>2. <strong>成本模型需重算</strong>：团队同时使用 ChatGPT 与 Codex 时，额度合并意味着高峰互抢，需评估 Plus/Pro/Business 档位是否够用，并以 Instant 无限文本作为低价值任务兜底通道（可在 Settings→Usage 实测消耗）。</p>
+<p>3. <strong>知识层投入 ROI 证据增强</strong>：HarnessKG 在医疗/法律类高精度场景的收益 + 跨模型迁移特性，支持把领域知识库（RAG/向量检索）作为<strong>模型无关资产</strong>优先投入，而非某家模型的配套。</p>
+<p>4. <strong>数据栈升级窗口</strong>：若现有 RAG 跑在 Postgres 上，AlloyDB Express 的“零代码迁移 + 过滤向量检索/语义召回”值得一次 POC（注意“零改动”为官方宣称，需实测）。</p>
+<p>5. <strong>内部工具治理</strong>：vibecoding 工具已进入同事间流通，建议设立最低质量门槛（测试覆盖、负责人登记），防止影子工具蔓延。</p>
+<p>​</p>
+<h2>风险与变数</h2>
+<p>​</p>
+<p>1. <strong>Beal 猜想为未验证声明</strong>：预印本发布仅两天、无评审信息，若被推翻，“AI 证明重大数学猜想”叙事将回摆。</p>
+<p>2. <strong>Copilot 80M 口径含免费用户</strong>：对外引用或对标时不可直接使用；需等待可比口径（OpenAI 用户数据素材未覆盖）。</p>
+<p>3. <strong>computer-use 的监管红线</strong>：Skydive 明确排除 EEA/英/瑞士，暗示屏幕级 Agent 在强隐私监管区落地受阻（官方原因素材未覆盖，推断与数据保护相关）。若产品含此功能，欧盟路径需提前法务评估。</p>
+<p>4. <strong>dot 邮件的社会工程面</strong>：AI 代表用户发信并读回复，一旦被诱导，损害外溢至第三方收件人；OpenAI 的“仅所有者可指令 + 默认 CC”是缓解而非根治。</p>
+<p>5. <strong>SDK 膨胀的连锁成本</strong>：75MB 级增重传导至镜像、分发、边缘部署，并放大供应链审计面。</p>
+<p>6. <strong>信息缺口</strong>：Perplexity 浏览器 API 定价/稳定性、OpenAI 共享额度具体数值与计量单位、HarnessKG 是否开源代码，均素材未覆盖，相关决策需补采数据。</p>
+<p>​</p>
+<h2>值得继续跟踪</h2>
+<p>​</p>
+<p>1. Perplexity Agent API 浏览器能力的<strong>定价、并发与反封禁策略、责任条款</strong>，以及与 OpenAI 内置浏览器的能力差（登录态、长会话、支付操作谁先支持）。</p>
+<p>2. Beal 猜想证明的<strong>评审与形式化验证进展</strong>：是否提交期刊、有无 Lean 形式化、数学社区复核意见。</p>
+<p>3. OpenAI <strong>共享额度的计量方式与具体数值</strong>，及重度 Codex 团队的实际挤占程度（Settings→Usage 实测数据）。</p>
+<p>4. HarnessKG 的<strong>代码/数据开源与生产级复现成本</strong>——若超图记忆可复用，知识层“模型无关资产”策略可加速落地。</p>
+<p>5. Skydive <strong>欧盟受阻的真实原因及后续扩展计划</strong>——这将定义 computer-use Agent 在强监管市场的准入路径，直接影响相关产品出海排期。</p></body></html>

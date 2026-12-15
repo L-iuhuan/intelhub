@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-16 04:32</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-16 04:32 · 共 36 条 · 6 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">13 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api">Perplexity：Agent API 中的浏览器</a>    <span class="score score-high">80</span>
+  </div>
+<p class="summary">Hacker News 讨论帖，score 74，讨论地址见原始链接。标题显示 Perplexity 在其 Agent API 中引入浏览器能力（The Browser in the Agent API），疑似让 Agent 可通过浏览器访问与操作网页。摘要仅含热度分与链接，未提供 API 细节。</p><p class="why">头部 AI 公司为 Agent 增加浏览器操作能力，直接命中 Agent 技术核心方向。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Perplexity</span><span class="chip">Agent API</span><span class="chip">浏览器</span><span class="chip">Computer Use</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/gde/a-visual-guide-to-query-aware-filtered-vector-search-semantic-recall-on-alloydb-express-scann-f4p">查询感知过滤向量搜索与语义召回的可视化指南（AlloyDB Express 与 SCaNN）</a>    <span class="score score-mid">68</span>
+  </div>
+<p class="summary">文章将谷歌研究的三项成果QBAT、过滤向量搜索与语义召回整合到一个可缩放至零的AlloyDB Express加Gemini 4 Carbon架构中，并强调从本地PostgreSQL迁移无需改动任何代码，配以可视化方式讲解过滤向量搜索的原理。</p><p class="why">涉及向量检索与LLM架构的工程实践，与AI Agent及数据处理画像均相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">过滤向量搜索</span><span class="chip">AlloyDB</span><span class="chip">SCaNN</span><span class="chip">PostgreSQL</span><span class="chip">Gemini</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/rodgerslabs/giving-ai-your-own-knowledge-embeddings-vector-databases-rag-and-fine-tuning-explained-e6d">把自有知识交给AI：Embedding、向量数据库、RAG与微调详解</a>    <span class="score score-mid">64</span>
+  </div>
+<p class="summary">文章以一家在线烘焙店的大模型客服助手为例：模型权重早已冻结、从未读过店铺自有页面，而答案就藏在菜单、食谱、过敏原清单等约三百个常更新的页面里。文章围绕如何把自有知识注入大模型，讲解Embedding、向量数据库、RAG与微调等方案。</p><p class="why">直接命中AI/Agent画像核心方向，系统讲解RAG与向量检索技术栈。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">RAG</span><span class="chip">Embedding</span><span class="chip">向量数据库</span><span class="chip">微调</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://news.ycombinator.com/item?id=50908326">Ask HN：你在使用同事用 AI 快速生成的工具吗？</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">Hacker News 社区讨论帖，探讨同事用 AI 辅助编程（vibecoding）生成的工具在实际工作中的使用情况与体验。帖子热度较高（得分 91），但摘要未提供具体讨论内容。</p><p class="why">涉及 AI 生成代码与工具在实际团队的落地讨论，与 AI/Agent 主题相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI编程</span><span class="chip">vibecoding</span><span class="chip">Hacker News</span><span class="chip">工具</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://jo3-l.dev/posts/chonky-sdk/">Anthropic与OpenAI的SDK让我的Go二进制体积暴增75MB</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">开发者发现引入Anthropic与OpenAI的SDK后，Go二进制文件体积膨胀了75MB。该帖在Hacker News获得110分讨论，涉及大模型SDK的工程成本问题。摘要信息有限，未说明具体膨胀原因。</p><p class="why">直接涉及大模型SDK的工程实践问题，与LLM开发动态相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Anthropic</span><span class="chip">OpenAI</span><span class="chip">Go语言</span><span class="chip">LLM SDK</span><span class="chip">二进制体积</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/">更可爱的机器人能让物理AI更快进入家庭吗？</a>    <span class="score score-mid">42</span>
+  </div>
+<p class="summary">初创公司Tuesday Labs押注于一种可爱且具亲和力的机器人形象，认为它比类似终结者的冷硬外观更快被家庭用户接受，从而加速物理AI在消费级市场的普及。</p><p class="why">属AI主题但偏向机器人产品形态与市场策略，仅部分命中画像。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">机器人</span><span class="chip">物理AI</span><span class="chip">Tuesday Labs</span><span class="chip">消费硬件</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（7 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://go.dev/blog/llm-era">LLM时代的Go语言贡献</a>    <span class="score score-mid">56</span>
+  </div>
+<p class="summary">文章讨论LLM时代Go语言的贡献情况，在Hacker News获得195分讨论热度。摘要仅含热度分数与讨论页链接，未提供关于贡献趋势或数据的具体内容，无法进一步分析。</p><p class="why">探讨LLM对编程语言生态的影响，与AI/Agent主题部分相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">LLM</span><span class="chip">Go语言</span><span class="chip">开源贡献</span><span class="chip">编程语言生态</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Lyria 4：音乐生成走向联合制作</a>    <span class="score score-mid">52</span>
+  </div>
+<p class="summary">Hacker News 讨论帖，score 20，讨论地址见原始链接。标题涉及名为 Lyria 4 的音乐生成模型/产品，称其将音乐生成演进为联合制作（co-production）模式。摘要仅含热度分与链接，未提供技术细节、发布方或功能说明。</p><p class="why">属生成式 AI 应用进展，与 ai-agent 画像相关但非核心方向，且讨论热度低，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">音乐生成</span><span class="chip">Lyria 4</span><span class="chip">生成式AI</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://blog.comma.ai/openpilot1.0/">OpenPilot 1.0 发布</a>    <span class="score score-mid">52</span>
+  </div>
+<p class="summary">OpenPilot 1.0 正式发布，在Hacker News获得184分讨论热度。摘要仅含热度分数与讨论页链接，未提供新版本的功能特性或改动细节，无法进一步判断。</p><p class="why">开源项目重大版本发布，信息有限，仅作AI相关动态备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">OpenPilot</span><span class="chip">开源</span><span class="chip">自动驾驶</span><span class="chip">版本发布</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/rfgplk/fibmalloc">Fibmalloc：新的最快通用内存分配器</a>    <span class="score score-mid">48</span>
+  </div>
+<p class="summary">Fibmalloc自称是新的最快通用内存分配器，在Hacker News获得91分讨论。摘要仅含热度与讨论链接，未提供性能数据或实现原理，无法验证其性能声明。</p><p class="why">底层性能工具进展与AI基础设施间接相关，可作技术备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">内存分配器</span><span class="chip">性能优化</span><span class="chip">系统编程</span><span class="chip">Fibmalloc</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://jonathannen.com/principles-of-loop-engineering/">循环工程原则</a>    <span class="score score-mid">46</span>
+  </div>
+<p class="summary">Hacker News 热帖（得分 459，本批次最高热度），标题指向「循环工程（Loop Engineering）」相关原则的讨论或文章。摘要未提供具体内容，无法确认与 AI Agent 循环机制的关系。</p><p class="why">高热度讨论，若涉及 Agent 循环设计则与 AI 主题相关，但摘要信息不足以确认。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Loop Engineering</span><span class="chip">Hacker News</span><span class="chip">工程原则</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://pqc.step.toys/">使用 ML-DSA 签名的公共 ACME CA —— Smallstep</a>    <span class="score score-mid">44</span>
+  </div>
+<p class="summary">Hacker News 讨论帖，score 18，讨论地址见原始链接。标题显示 Smallstep 推出一个使用 ML-DSA（后量子密码签名算法）签名的公共 ACME 证书颁发机构。摘要仅含热度分与链接，未提供部署细节与兼容性说明。</p><p class="why">与 AI 画像仅弱相关，属密码学/基础设施进展，对技术安全趋势有参考价值，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">后量子密码</span><span class="chip">ML-DSA</span><span class="chip">ACME</span><span class="chip">Smallstep</span><span class="chip">TLS</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/">这个权重无法带来快乐</a>    <span class="score score-low">32</span>
+  </div>
+<p class="summary">Hacker News 帖子，标题「This Weight Does Not Spark Joy」，疑似涉及机器学习模型权重的趣味性讨论。帖子得分 88，摘要未提供具体内容。</p><p class="why">标题疑似涉及模型权重话题，但摘要信息不足，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">模型权重</span><span class="chip">机器学习</span><span class="chip">Hacker News</span><span class="chip chip-src">hn</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956181788.html">美联储威廉姆斯：联储行动及市场预期已明显收紧金融环境</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">美联储威廉姆斯表示，美联储的行动及市场对其预期已明显收紧金融环境；在将通胀降至目标水平方面美联储并未落后于形势；上周促使美联储加息的数据非常明确；银行监管工作与货币政策工作完全分离。</p><p class="why">美联储高官对货币政策与加息逻辑的最新表态，直接影响宏观与市场预期。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">美联储</span><span class="chip">威廉姆斯</span><span class="chip">加息</span><span class="chip">金融环境</span><span class="chip">通胀</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html">油价下跌如何减轻美联储压力并利好股市</a>    <span class="score score-mid">52</span>
+  </div>
+<p class="summary">文章探讨油价回落如何缓解美联储的政策压力并有助于股市表现。此为Investing Club每个工作日发布的Homestretch收市前操作更新，提供临近收盘时段的可执行观点。</p><p class="why">涉及油价、美联储与股市的宏观关联分析，与财经/宏观主题部分相关</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">油价</span><span class="chip">美联储</span><span class="chip">美股</span><span class="chip">宏观</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html">AI交易现裂痕之际，苹果期权出现罕见异动，一种应对策略</a>    <span class="score score-mid">50</span>
+  </div>
+<p class="summary">CNBC文章讨论随着AI交易出现裂痕，苹果期权的隐含波动率与实际波动率相比标普500出现不同寻常的表现。Julia Spina分析了一月到期铁鹰组合（iron condor）的收益结构与风险。</p><p class="why">涉及美股行情与期权策略，但核心是具体交易建议而非宏观议题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">苹果期权</span><span class="chip">隐含波动率</span><span class="chip">铁鹰组合</span><span class="chip">美股</span><span class="chip">AI交易</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform">Superheat展示AI服务器原型：用两块RTX 4090推理发热为家庭制热水</a>    <span class="score score-mid">67</span>
+  </div>
+<p class="summary">Superheat推出名为I2C的家用设备原型，利用两块RTX 4090显卡进行AI推理时产生的废热来帮助为家庭制取热水，实现算力与家庭热水供应的结合。</p><p class="why">将AI推理算力与消费电子、GPU硬件结合的新颖方案，契合半导体与AI兴趣</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">RTX 4090</span><span class="chip">AI推理</span><span class="chip">废热利用</span><span class="chip">Superheat</span><span class="chip">消费电子</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">5 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956180472.html">特朗普称美国将参加英国主办的二十国集团峰会</a>    <span class="score score-mid">51</span>
+  </div>
+<p class="summary">特朗普表示美国将参加由英国主办的二十国集团峰会。摘要未进一步说明峰会时间、议程或美方参会层级等细节。</p><p class="why">涉及G20峰会与国际政策动向，与宏观政策主题部分相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">特朗普</span><span class="chip">G20</span><span class="chip">国际外交</span><span class="chip">英美关系</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956183483.html">意大利威尼斯上调游客住宿税，最高涨至每晚9.5欧元</a>    <span class="score score-mid">41</span>
+  </div>
+<p class="summary">威尼斯市议会12月15日批准修改住宿税规定，将高端住宿设施的住宿税上限由每人每晚5欧元提高至9.5欧元，涨幅达90%。新规按住宿设施类型和等级实行差别化收费，并对部分岛屿及陆地区域的季节性住宿设施适当减税。</p><p class="why">涉及海外地方民生与旅游税政策，与画像中低权重的政策主题部分相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">威尼斯</span><span class="chip">住宿税</span><span class="chip">旅游政策</span><span class="chip">意大利</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34707686">内蒙古新发现长城遗迹20处</a>    <span class="score score-low">32</span>
+  </div>
+<p class="summary">内蒙古新发现长城遗迹20处。该条目仅提供标题，摘要为空，无更多细节可判断发现的具体位置、年代与研究价值。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">考古</span><span class="chip">长城遗迹</span><span class="chip">内蒙古</span><span class="chip chip-src">thepaper</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956183275.html">巴基斯坦俾路支省发生恐怖袭击，造成多人死亡</a>    <span class="score score-low">31</span>
+  </div>
+<p class="summary">巴基斯坦三军新闻局12月15日发表声明称，俾路支省瓜达尔地区帕斯尼当天发生恐怖袭击，造成10名平民和1名士兵死亡，另有3名平民和4名军人受伤。</p><p class="why">低相关性，仅备查，属国际社会新闻但与画像主题无实质关联。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">巴基斯坦</span><span class="chip">恐怖袭击</span><span class="chip">俾路支省</span><span class="chip">国际安全</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（1 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956181330.html">乌克兰首都基辅传出连续爆炸声</a>    <span class="score score-low">30</span>
+  </div>
+<p class="summary">当地时间15日，乌克兰首都基辅市拉响防空警报，同时市内部分地区传出连续爆炸声。摘要未披露爆炸造成的具体伤亡与损失情况。</p><p class="why">低相关性，仅备查，属国际突发事件但与画像主题无实质关联。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">乌克兰</span><span class="chip">基辅</span><span class="chip">爆炸</span><span class="chip">国际局势</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://kybersql.com/whitepaper">Kyber：面向 Postgres 实时查询的开源库内响应式引擎</a>    <span class="score score-mid">46</span>
+  </div>
+<p class="summary">Hacker News 讨论帖，score 34，讨论地址见原始链接。标题介绍名为 Kyber 的开源项目，是一个在数据库内实现的响应式引擎，支持 Postgres 中的实时查询（live queries）。摘要仅含热度分与链接，未提供架构与性能数据。</p><p class="why">与数据工程/数据库技术沾边，可作 data-processing 主题的常规开源动态备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Postgres</span><span class="chip">实时查询</span><span class="chip">响应式引擎</span><span class="chip">开源</span><span class="chip chip-src">hn</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">13 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/lostfnm/hotd0g">研究者因苹果未回应而公开iOS零日漏洞</a>    <span class="score score-mid">40</span>
+  </div>
+<p class="summary">一名安全研究员在向苹果报告后未获回应，遂公开披露一个iOS零日漏洞。该内容在Hacker News获得1195分热度并引发大量讨论。摘要信息有限，无更多技术细节。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">iOS安全</span><span class="chip">零日漏洞</span><span class="chip">苹果</span><span class="chip">Hacker News</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html">边境巡逻队员被控谋杀明尼阿波利斯的Alex Pretti</a>    <span class="score score-low">27</span>
+  </div>
+<p class="summary">一名边境巡逻队员因枪杀Alex Pretti被控谋杀。Pretti与Renee Good的死亡发生在特朗普政府明尼苏达州移民执法行动期间，涉及联邦执法人员开枪事件。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">美国社会新闻</span><span class="chip">边境执法</span><span class="chip">谋杀指控</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html">Principal的401(k)账户在中断后恢复上线，登录后应检查什么</a>    <span class="score score-low">27</span>
+  </div>
+<p class="summary">Principal表示401(k)账户在约12天中断后已恢复访问。专家建议用户登录后检查工资缴款、提款、转账及待处理请求等事项是否正常。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">401(k)</span><span class="chip">系统故障</span><span class="chip">Principal</span><span class="chip">退休账户</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/tenderlove/zruby">ZRuby：用 Zig 实现的 Ruby 解释器</a>    <span class="score score-low">26</span>
+  </div>
+<p class="summary">Hacker News 帖子介绍 ZRuby 项目，即用 Zig 语言实现的 Ruby 实现。帖子得分 133，摘要未提供更多技术细节或实现进展信息。</p><p class="why">低相关性，编程语言实现与画像主题无实质关联，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">ZRuby</span><span class="chip">Zig</span><span class="chip">Ruby</span><span class="chip">编程语言</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkehcpa7195207.shtml">拉夫罗夫证实美国拒绝接收装载俄罗斯柴油的油轮</a>    <span class="score score-low">25</span>
+  </div>
+<p class="summary">俄罗斯外长拉夫罗夫在迈阿密新闻发布会上证实，美国拒绝接收装载俄罗斯柴油的油轮，这批柴油是依据两国领导人达成的协议出口的。</p><p class="why">发布日期超出本批次时间窗，按规则不计入相关评估。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">俄罗斯</span><span class="chip">美国</span><span class="chip">油轮</span><span class="chip">能源贸易</span><span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4">「智慧」：据信最年长野生鸟类现身夏威夷群岛</a>    <span class="score score-low">25</span>
+  </div>
+<p class="summary">Hacker News 讨论帖，score 153，讨论地址见原始链接。标题称一只被认为是在世最年长野生鸟类（名为 Wisdom）在夏威夷岛屿被目击。摘要仅含热度分与链接，未提供鸟类种类、年龄等细节。</p><p class="why">低相关性且发布时间超出本批次时间窗（2026-12-12），按规则 relevance 置 0。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">野生动物</span><span class="chip">夏威夷</span><span class="chip chip-src">hn</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（7 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://news.ycombinator.com/item?id=50905886">Show HN：Dedalus Machines——把 E 放回 EC2</a>    <span class="score score-low">22</span>
+  </div>
+<p class="summary">Hacker News Show 帖，介绍名为 Dedalus Machines 的项目，口号是「把 E（弹性）放回 EC2」。帖子得分 11，摘要未提供更多产品细节。</p><p class="why">低相关性，云计算小项目展示与画像主题关联弱，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">EC2</span><span class="chip">云计算</span><span class="chip">Show HN</span><span class="chip">Dedalus Machines</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://docs.fly.io/sprites/sprites-2/overview">Sprites 2</a>    <span class="score score-low">21</span>
+  </div>
+<p class="summary">Hacker News 帖子标题为「Sprites 2」，帖子得分 71。摘要未提供任何内容说明，无法判断具体主题或技术方向。</p><p class="why">低相关性，摘要信息不足且主题不明，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Sprites</span><span class="chip">Hacker News</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://rewind.haveibeenpwned.com/">Pwned Rewind</a>    <span class="score score-low">21</span>
+  </div>
+<p class="summary">Hacker News 帖子，标题为「Pwned Rewind」，疑似涉及数据泄露或安全事件年度回顾类内容。帖子得分仅 4，摘要未提供任何具体信息。</p><p class="why">低相关性，摘要信息不足且主题不明，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">安全</span><span class="chip">Pwned</span><span class="chip">回顾</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/">我在高斯素数中发现了一只鸟，距离原点 16,658,629,816,256,936,467</a>    <span class="score score-vlow">18</span>
+  </div>
+<p class="summary">Hacker News 帖子，作者称在高斯素数分布图案中发现了鸟形图案，距原点约 1.66×10^19。属于数学趣味发现类内容，帖子得分 26。</p><p class="why">超出本批次时间窗，按规则 relevance 置 0；且主题与画像无关，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">高斯素数</span><span class="chip">数学</span><span class="chip">趣味发现</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://threedollarqrcode.com/qr-print-lab/">Show HN：QR Torture Lab —— 112 项模拟二维码压力测试</a>    <span class="score score-vlow">17</span>
+  </div>
+<p class="summary">Hacker News Show HN 帖，score 38，讨论地址见原始链接。标题称该项目提供 112 项模拟 QR 码压力测试（含损伤、遮挡等场景）。摘要仅含热度分与链接，未提供实现方式与使用说明。</p><p class="why">低相关性且发布时间超出本批次时间窗（2026-12-12），按规则 relevance 置 0。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">二维码</span><span class="chip">开发者工具</span><span class="chip">Show HN</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.twardoch.com/download/polishhowto/index.html">波兰语变音符号：如何输入？</a>    <span class="score score-vlow">17</span>
+  </div>
+<p class="summary">Hacker News 讨论帖，score 117，讨论地址见原始链接。标题为关于波兰语变音符号（Diacritics）输入方法的技术讨论，热度较高。摘要仅含热度分与链接，未提供具体输入方案内容。</p><p class="why">低相关性且发布时间超出本批次时间窗（2026-12-14），按规则 relevance 置 0。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">波兰语</span><span class="chip">输入法</span><span class="chip">文本编码</span><span class="chip chip-src">hn</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.admin.ch/en/newnsb/zxLuwCDmpUy5">「圣诞场景」：量子物理点亮的圣诞树</a>    <span class="score score-vlow">17</span>
+  </div>
+<p class="summary">Hacker News 讨论帖，score 66，讨论地址见原始链接。标题介绍一个名为 Christmascene 的展示项目，用量子物理现象点亮圣诞树，趣味科普性质。摘要仅含热度分与链接，未提供实现细节。</p><p class="why">低相关性且发布时间超出本批次时间窗（2026-12-12），按规则 relevance 置 0。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">量子物理</span><span class="chip">圣诞</span><span class="chip">科普项目</span><span class="chip chip-src">hn</span>  </div>
+</article>
+  </details>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>深度分析 · 半导体/科技产业 · 20261216-0436</title>
+<style>body{max-width:720px;margin:0 auto;padding:16px;font-family:system-ui,'Microsoft YaHei',sans-serif;line-height:1.7;color:#111827;background:#f8f9fa}h1{font-size:1.2em}a{color:#4f46e5}</style>
+</head><body><h1>深度分析 · 半导体/科技产业 · 20261216-0436</h1><p><a href="index.html">← 返回列表</a></p><h2>核心结论</h2>
+<p>​</p>
+<p>1. <strong>AI交易内部正在分化，而非整体退潮。</strong> 英伟达12月16日跌超3%、跌破120美元创年内新低，但同日存储芯片板块走强、Anthropic创上市以来新高、昇腾发货破百万、DeepSeek拟2500亿美元估值冲刺科创板——素材未说明英伟达下跌原因，但“算力龙头新低＋应用层/存储/中国生态走强”的组合，指向资金在AI产业链内部轮动，而非撤离AI。</p>
+<p>2. <strong>Superheat的I2C原型是推理经济学的活体实验。</strong> 两块RTX 4090做推理、废热制家庭热水、用户月付799美元并靠出售token抵扣——该模式成立的前提是推理token需求足够刚性且持续。它把“推理货币化是否成立”变成一笔可观测的账，是边缘推理与“算力即公用事业”方向的先行信号。</p>
+<p>3. <strong>微软在实验渠道重构Windows进程安全模型。</strong> NtBasic（29个系统调用的最小权限沙箱＋broker中介文件访问）与TrustedApp（疑似关联VBS），是面向“运行不可信代码”时代的OS级防御工程，对端侧AI代理与安全产业有架构级含义。</p>
+<p>4. <strong>三条线索的共同底色：AI产业约束从“建产能”转向“单位经济性＋能源＋安全”。</strong> 废热再利用、家庭级推理、最小权限执行，都是这一转向的具体形态。</p>
+<p>​</p>
+<h2>事件全景</h2>
+<p>​</p>
+<li><strong>英伟达（2026-12-16，东方财富）</strong>：跌超3%，跌破120美元/股，创年内新低；同日美股三大指数转跌、道指跌超1%。同页资讯还显示：存储芯片板块走强、Anthropic创上市以来新高、昇腾发货破百万（并有“未来5年10倍”的表述）、DeepSeek拟以2500亿美元估值冲刺科创板、国行Apple智能正式上线、中央经济工作会议召开。<strong>素材未提供英伟达下跌的具体归因，也未提供年内累计跌幅。</strong></li>
+<li><strong>Superheat I2C（Tom&#x27;s Hardware）</strong>：家用设备原型，内置两块RTX 4090进行AI推理，废热用于家庭热水；订阅制799美元/月，通过公司软件平台出售token抵扣费用。素材未给出发布时间、设备售价、量产计划及token收入的实际水平，目前明确为原型阶段。</li>
+<li><strong>Windows NtBasic/TrustedApp（安全研究博客，2026-12-15）</strong>：Windows 11 Insider Preview 29716.1001（2026-12-04发布，Experimental/Future Platforms渠道）的System32\BasicProcess下出现ben.dll（&quot;Basic Environment&quot;）与bpdll.dll；内核符号显示新服务表KiBasicServiceTable共29项（编号0–28，NtBp前缀）。Basic线程无法按文件名打开文件，只能由更可信的broker进程打开后以受限句柄传递（可读不可写等）。TrustedApp疑似与基于虚拟化的安全（VBS）相关，作者未能运行真正的TrustedApp，且明确标注相关信息“仍属临时性”。该功能于11月6日由@XenoPanther发现，Yarden Shafir、vx-underground、TeamH4C等跟进；作者尝试逃逸Basic沙箱未成功。三条素材互不重叠报道同一事件，无直接信息冲突，冲突点主要体现为市场信号的分化（见下）。</li>
+<p>​</p>
+<h2>趋势与关联</h2>
+<p>​</p>
+<p>1. <strong>英伟达股价与Superheat模式是同一问题的两面。</strong> Superheat向家庭收取799美元/月并把成本转嫁给token买家，本质是把推理需求定价化；英伟达年内新低则反映资本市场对AI投入回报的重新定价（此为推断，素材未给出归因）。若推理token需求走弱，Superheat的抵扣模式与英伟达的数据中心叙事将同时承压；反之，若类似模式放量，边缘侧推理将成为数据中心之外的增量算力来源。</p>
+<p>2. <strong>热管理正在成为AI硬件的差异化维度。</strong> I2C把GPU废热变成热水，是数据中心余热回收的家庭版缩影；“每度电的二次产出”可能进入算力部署的评估框架。另外，选型用RTX 4090这类消费级显卡做推理，隐含对较旧一代/闲置算力的套利（推断，素材未说明选型原因）；若家庭推理设备放量，将影响消费级GPU的残值与渠道结构。</p>
+<p>3. <strong>中国本土生态与存储的强势信号值得单列。</strong> 昇腾百万级发货叠加“未来5年10倍”表述，指向国产AI算力产能爬坡预期（具体产能、客户与“10倍”的口径素材均未覆盖）；DeepSeek以2500亿美元估值冲刺科创板若成行，将重写本土模型层的融资定价。存储走强与算力龙头走弱的错位，可能反映AI存储（如HBM）需求与GPU估值周期的错位（推断，素材未给原因）。</p>
+<p>4. <strong>NtBasic与AI代理时代的需求同构。</strong> broker中介＋29个syscall的极小攻击面，是把最小权限下沉到内核服务表层面，社区以Chromium沙箱作类比——浏览器正是当前承载不可信代码最多的载体。下一步若AI代理在端侧执行生成代码，此类进程隔离将成为标配；TrustedApp与VBS结合则指向敏感计算保护路径（素材未展开具体硬件依赖）。</p>
+<p>​</p>
+<h2>对我们的影响</h2>
+<p>​</p>
+<li><strong>投资配置</strong>：英伟达单日新低不构成买卖依据（无归因、且伴随大盘走弱），但板块内“存储强、应用强、龙头弱”的分化提示应重检半导体组合结构，避免单押算力龙头；存储与国产链的敞口需要独立评估。</li>
+<li><strong>商业模式参考</strong>：若评估边缘推理/算力即服务/余热利用方向，Superheat提供了可对标的价格锚——799美元/月＋token分成的双层结构；硬件、能源结算、token交易平台三层均需本地化重构。</li>
+<li><strong>中国生态</strong>：昇腾放量与DeepSeek IPO进程对国产链供应商是订单弹性信号，对采购方是国产替代节奏信号；DeepSeek估值口径（2500亿美元）的落地细节值得作为本土AI资产定价基准跟踪。</li>
+<li><strong>安全与企业IT</strong>：若NtBasic进入正式版本，Basic进程的syscall遥测面收窄至29项，EDR检测策略需重写（新盲区与新检测点并存）；应用开发商需适配broker式文件访问；TrustedApp＋VBS可能成为端侧AI与敏感数据的合规底座。</li>
+<p>​</p>
+<h2>风险与变数</h2>
+<p>​</p>
+<li><strong>Superheat仅原型</strong>：token收入能否覆盖799美元/月的订阅、平台token定价与需求波动、家庭环境可靠性、电费与监管——素材均未覆盖；模式对推理需求的依赖使其在需求下行时脆弱。</li>
+<li><strong>英伟达信号噪音</strong>：单日下跌与道指跌超1%同步，可能是宏观因素而非个股基本面（素材未覆盖原因）；不宜从一根K线外推产业趋势。</li>
+<li><strong>Windows功能不确定性</strong>：处于Experimental/Future Platforms渠道，作者明言TrustedApp信息“临时性”，微软官方口径、正式发布时间、API稳定性均未确认，名字与形态都可能变。</li>
+<li><strong>跨条目关联为分析性推断</strong>：三条素材之间无直接因果或互相引用，尤其“AI代理驱动沙箱需求”属合理猜测，素材未证实。</li>
+<p>​</p>
+<h2>值得继续跟踪</h2>
+<p>​</p>
+<p>1. <strong>英伟达下跌归因</strong>：是估值重置还是基本面变化（财报、数据中心订单、出口管制、竞争）？120美元下方的支撑逻辑是什么？——素材未覆盖，需补齐后再做仓位决策。</p>
+<p>2. <strong>Superheat I2C经济账</strong>：token月均收入与799美元的抵扣比例、设备售价、量产时间表；判断“家庭推理服务器”是否为可持续品类。</p>
+<p>3. <strong>昇腾与DeepSeek落地</strong>：“未来5年10倍”的产能与客户路径；DeepSeek科创板IPO进展及2500亿美元估值的定价依据。</p>
+<p>4. <strong>NtBasic/TrustedApp演进</strong>：是否进入稳定渠道；Chromium等大型软件是否迁移至Basic Process；与VBS/硬件安全特性的绑定深度。</p>
+<p>5. <strong>存储板块走强的驱动</strong>：是否为HBM/DRAM价格周期所致，及其与AI资本开支的传导时滞——用于验证“产业链内轮动”的判断。</p></body></html>
