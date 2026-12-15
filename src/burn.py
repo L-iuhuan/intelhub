@@ -14,10 +14,15 @@ _GIT = ["git", "-C", str(__import__("pathlib").Path(__file__).resolve().parent.p
 
 
 def git_sync(push: bool) -> None:
-    """每轮后把 docs 报告与状态镜像提交；push 时先 rebase 拉远端避免覆盖云端运行。"""
-    for args in (["add", "docs/"], ["-c", "user.name=intelhub-bot",
-                                    "-c", "user.email=bot@intelhub.local",
-                                    "commit", "-m", f"docs: burn 周期报告 {time.strftime('%m%d-%H%M')}"]):
+    """每轮后把 docs 报告与状态镜像提交；推送自迭代产物（tuning/审计）跨运行时生效。
+
+    push 时先 rebase 拉远端避免覆盖云端运行。data 下仅这两个文件被强制跟踪：
+    低频小文件，且 editor 不会在 burn 循环内并发写。
+    """
+    for args in (["add", "docs/"], ["add", "-f", "data/tuning.yaml", "data/editor_audit.jsonl"],
+                 ["-c", "user.name=intelhub-bot",
+                  "-c", "user.email=bot@intelhub.local",
+                  "commit", "-m", f"docs: burn 周期报告 {time.strftime('%m%d-%H%M')}"]):
         subprocess.run(_GIT + args, capture_output=True, timeout=60, check=False)
     if push:
         subprocess.run(_GIT + ["pull", "--rebase", "--autostash", "origin", "main"],
