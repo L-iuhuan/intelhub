@@ -1,0 +1,40 @@
+# intelhub 基础配置（人可读可改；editor 自动调优写入 data/tuning.yaml 覆盖本文件）
+
+llm:
+  base_url: https://open.bigmodel.cn/api/coding/paas/v4
+  model: glm-5.3
+  api_key_env: ZHIPU_API_KEY      # key 从环境变量或 .env 读取，永不写入本文件
+  max_batch_items: 25
+  temperature: 0.3
+
+interests:
+  top_n: 12
+  topics:
+    - {id: ai-agent, name: "AI/Agent 技术动态", weight: 1.0, keywords: [LLM, Agent, MCP, 开源模型, AGI, 大模型]}
+    - {id: semiconductor, name: "半导体/科技产业", weight: 0.9, keywords: [半导体, 芯片, 晶圆, 先进制程, 存储, PCB, 供应链, 消费电子]}
+    - {id: finance-macro, name: "财经/宏观", weight: 0.8, keywords: [宏观, 政策, 利率, A股, 美股, 央行, 行情, 国债]}
+    - {id: data-processing, name: "数据处理", weight: 0.6, keywords: [数据工程, ETL, 数仓, BI, DuckDB, Polars]}
+    - {id: finance-bp, name: "财务分析/财务BP", weight: 0.6, keywords: [财务分析, 财务BP, 预算, 经营分析, 毛利]}
+    - {id: social-policy, name: "社会新闻/国家政策", weight: 0.5, keywords: [国家政策, 法规, 民生, 社会]}
+
+sources: []   # 由 docs/research/sources-catalog.md 调研结论回填
+
+push:
+  pushplus_token_env: PUSHPLUS_TOKEN
+  dingtalk_webhook_env: DINGTALK_WEBHOOK
+  feishu_webhook_env: FEISHU_WEBHOOK
+  top_n_in_push: 6
+
+report:
+  out_dir: docs
+  keep_days: 60
+
+burn:
+  enabled: false
+  until: "2026-12-16T09:30:00+08:00"
+  interval_minutes: 40
+  deep_dives_per_cycle: 1    # 每循环深度研究主题数
+  items_per_cycle: 80        # 每循环全量分析条数上限
+
+schedule:
+  daily_runs: ["07:30", "12:30", "17:30"]   # 北京时间（Actions cron 由部署脚本换算 UTC）

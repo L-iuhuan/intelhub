@@ -1,0 +1,50 @@
+name: 每日情报digest
+
+on:
+  schedule:
+    - cron: "30 23 * * *"   # 北京 07:30
+    - cron: "30 4 * * *"    # 北京 12:30
+    - cron: "30 9 * * *"    # 北京 17:30
+  workflow_dispatch:
+
+concurrency:
+  group: intel-digest
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+      - name: 拉取云端状态
+        run: git pull --rebase --autostash origin main || true
+      - name: 运行情报管线
+        env:
+          ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+        run: python run.py run
+      - name: 提交报告与状态
+        run: |
+          git config user.name "intelhub-bot"
+          git config user.email "bot@intelhub.local"
+          git add docs/
+          if git diff --cached --quiet; then
+            echo "无变更，跳过提交"
+          else
+            git commit -m "docs: 自动情报报告 $(date -u +%Y%m%d-%H%M)"
+            git push
+          fi

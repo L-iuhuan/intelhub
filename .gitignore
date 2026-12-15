@@ -1,0 +1,12 @@
+# 环境与本地状态
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/state.json
+data/usage.json
+data/push_log.txt
+data/editor_audit.jsonl
+data/tuning.yaml
+.pytest_cache/
