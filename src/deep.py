@@ -22,7 +22,7 @@ DEEP_TEMPLATE = """## 分析主题
 {materials}
 
 ## 要求
-- 2000-3500 字，结论先行，数字与事实必须来自素材，不确定就明说"素材未覆盖"。
+- 3000-5000 字，结论先行，数字与事实必须来自素材，不确定就明说"素材未覆盖"。
 - 跨条目找关联：同一事件的不同报道要合并陈述，冲突信息要指出。
 - 最后"值得继续跟踪"给 3-5 个具体问题。
 """
@@ -52,11 +52,11 @@ def run_deep_dive(cfg: dict, client: LLMClient, topic: dict, analyzed: list[dict
     if not analyzed:
         return {"topic": topic["id"], "ok": False, "reason": "本期无条目"}
     top = sorted(analyzed, key=lambda x: float(x.get("score", 0)), reverse=True)
-    materials = build_materials(top[:10], {it["url"] for it in top[:4]})
+    materials = build_materials(top[:14], {it["url"] for it in top[:6]})
     user = DEEP_TEMPLATE.format(
         topic_name=topic.get("name", topic["id"]),
         weight=topic.get("weight", 1.0),
-        n=min(len(top), 10),
+        n=min(len(top), 14),
         materials=materials,
     )
     md = client.chat_text(DEEP_SYSTEM, user, scene=f"deep:{topic['id']}")

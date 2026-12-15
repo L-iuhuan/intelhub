@@ -60,8 +60,8 @@ burn:
   enabled: true
   until: "2026-12-16T09:30:00+08:00"
   interval_minutes: 30
-  deep_dives_per_cycle: 3
-  items_per_cycle: 120
+  deep_dives_per_cycle: 4
+  items_per_cycle: 150
 
 schedule:
   daily_runs: ["07:30", "12:30", "17:30"]   # 北京时间（Actions cron 由部署脚本换算 UTC）
