@@ -17,7 +17,34 @@ interests:
     - {id: finance-bp, name: "财务分析/财务BP", weight: 0.6, keywords: [财务分析, 财务BP, 预算, 经营分析, 毛利]}
     - {id: social-policy, name: "社会新闻/国家政策", weight: 0.5, keywords: [国家政策, 法规, 民生, 社会]}
 
-sources: []   # 由 docs/research/sources-catalog.md 调研结论回填
+sources:
+  # ai-agent（AI/Agent 技术动态）
+  - {slug: hn, name: "Hacker News", topic: ai-agent, type: hn, limit: 30}
+  - {slug: hnrss, name: "HN Front Page", topic: ai-agent, type: rss, url: "https://hnrss.org/frontpage"}
+  - {slug: techcrunch, name: "TechCrunch", topic: ai-agent, type: rss, url: "https://techcrunch.com/feed/"}
+  - {slug: arstechnica, name: "Ars Technica", topic: ai-agent, type: rss, url: "https://feeds.arstechnica.com/arstechnica/index"}
+  - {slug: qbitai, name: "量子位", topic: ai-agent, type: rss, url: "https://www.qbitai.com/feed"}
+  - {slug: leiphone, name: "雷锋网", topic: ai-agent, type: rss, url: "https://www.leiphone.com/feed"}
+  - {slug: devto, name: "DEV Community", topic: ai-agent, type: rss, url: "https://dev.to/feed"}
+  - {slug: github, name: "GitHub Trending", topic: ai-agent, type: github, limit: 25}
+  # semiconductor（半导体/科技产业）
+  - {slug: ithome, name: "IT之家", topic: semiconductor, type: rss, url: "https://www.ithome.com/rss/"}
+  - {slug: eetimes, name: "EE Times", topic: semiconductor, type: rss, url: "https://www.eetimes.com/feed/"}
+  - {slug: tomshardware, name: "Tom's Hardware", topic: semiconductor, type: rss, url: "https://www.tomshardware.com/feeds/all"}
+  # finance-macro（财经/宏观）
+  - {slug: cnbc, name: "CNBC Top News", topic: finance-macro, type: rss, url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"}
+  - {slug: eastmoney, name: "东方财富快讯", topic: finance-macro, type: eastmoney, limit: 20}
+  - {slug: sina-roll, name: "新浪滚动财经", topic: finance-macro, type: sina, limit: 20}
+  - {slug: jin10, name: "金十数据", topic: finance-macro, type: rss, url: "https://rsshub.rssforever.com/jin10"}
+  # social-policy（社会新闻/国家政策）
+  - {slug: people, name: "人民网时政", topic: social-policy, type: rss, url: "http://www.people.com.cn/rss/politics.xml"}
+  - {slug: thepaper, name: "澎湃新闻", topic: social-policy, type: thepaper, limit: 25}
+  - {slug: chinanews, name: "中新网滚动", topic: social-policy, type: rss, url: "https://www.chinanews.com.cn/rss/scroll-news.xml"}
+  # data-processing（数据处理）
+  - {slug: oschina, name: "OSCHINA 资讯", topic: data-processing, type: rss, url: "https://www.oschina.net/news/rss"}
+  - {slug: infoq, name: "InfoQ 中国", topic: data-processing, type: rss, url: "https://www.infoq.cn/feed"}
+  - {slug: ruanyifeng, name: "阮一峰周刊", topic: data-processing, type: rss, url: "https://www.ruanyifeng.com/blog/atom.xml"}
+  - {slug: towardsdatascience, name: "Towards Data Science", topic: data-processing, type: rss, url: "https://towardsdatascience.com/feed"}
 
 push:
   pushplus_token_env: PUSHPLUS_TOKEN

@@ -1,0 +1,28 @@
+2026-12-15 23:59:45,666 INFO src.sources.apis sina-roll 采集 20 条
+2026-12-15 23:59:45,777 INFO src.sources.apis eastmoney 采集 0 条
+2026-12-15 23:59:45,983 INFO src.sources.apis thepaper 采集 25 条
+2026-12-15 23:59:47,642 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《道指跌破去年年底收盘位，年内表现转跌。》，已跳过
+2026-12-15 23:59:47,644 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《克里姆林宫发言人佩斯科夫表示，有关换囚的协议谈判非常艰难，基辅方面的“回应也很困难”，需要额外数周时间才能敲定名单。》，已跳过
+2026-12-15 23:59:47,644 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《印美将在贸易协定框架下深化经济安全合作》，已跳过
+2026-12-15 23:59:47,645 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普结束讲话。》，已跳过
+2026-12-15 23:59:47,645 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《习近平出席二十国集团领导人第二十一次峰会第二阶段会议》，已跳过
+2026-12-15 23:59:47,645 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：伊朗向我们的航空母舰发射了11枚导弹。 我们全部摧毁了。 这简直让人难以置信。》，已跳过
+2026-12-15 23:59:47,645 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国众议院议长约翰逊：若参议院通过法案，众议院将提前72小时通知复会。》，已跳过
+2026-12-15 23:59:47,646 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：英国现在正在北海开采石油。》，已跳过
+2026-12-15 23:59:47,646 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：我是北海问题专家。》，已跳过
+2026-12-15 23:59:47,646 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：S-400问题已解决。》，已跳过
+2026-12-15 23:59:47,646 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：伊朗没有石油。预计这周就要耗尽了。 谁知道这意味着什么？》，已跳过
+2026-12-15 23:59:47,646 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《伊拉克安全消息人士称，一艘外国油轮在巴士拉港附近遭到无人机袭击。》，已跳过
+2026-12-15 23:59:47,646 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：埃森科特不会允许伊朗拥有核武器。》，已跳过
+2026-12-15 23:59:47,646 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：我认为埃森科特下周会来。》，已跳过
+2026-12-15 23:59:47,646 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：（关于以色列总理埃森科特）我们会和他相处得很好。》，已跳过
+2026-12-15 23:59:47,647 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：（关于会见以色列总理埃森科特）我们关系非常好。》，已跳过
+2026-12-15 23:59:47,647 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：（关于会见以色列总理埃森科特）计划就伊朗问题下一步走向作出决定。》，已跳过
+2026-12-15 23:59:47,647 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《巴西、加拿大将致力于建立框架，以便未来允许南方共同市场其他成员国加入该协议。》，已跳过
+2026-12-15 23:59:47,647 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《加拿大和巴西宣布启动双边贸易协定谈判。协议将寻求扩大市场准入，促进贸易和投资流动，为企业创造新机遇。》，已跳过
+2026-12-15 23:59:47,647 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：俄罗斯总统普京和泽连斯基应该坐下来谈，可能只需10分钟。俄罗斯和乌克兰必须作出一些让步。》，已跳过
+2026-12-15 23:59:47,647 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《英国石油公司预计在杠杆率达到目标后，将以每年至少20亿美元的最低规模重启股票回购。》，已跳过
+2026-12-16 00:00:21,048 INFO src.sources 本轮采集完成：22 个源，共 561 条
+2026-12-16 00:00:21,050 INFO intelhub.dedup 去重：561 条输入，561 条新条目
+2026-12-16 00:03:17,404 WARNING intelhub.llm [analyze] 第 1 次失败：JSON 解析失败: Unterminated string starting at: line 1 column 2 (char 1)
+2026-12-16 00:06:03,613 WARNING intelhub.llm [analyze] 第 2 次失败：JSON 解析失败: Unterminated string starting at: line 1 column 2 (char 1)

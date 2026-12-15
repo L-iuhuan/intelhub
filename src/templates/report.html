@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · {{ display_time }}</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 {{ display_time }} · 共 {{ total }} 条 · {{ buckets|length }} 个主题</p>
+</header>
+<main>
+{% macro card(it) %}
+<article class="card">
+  <div class="card-head">
+    {%- if it.url -%}
+    <a class="title" href="{{ it.url }}">{{ it.title_zh }}</a>
+    {%- else -%}
+    <span class="title">{{ it.title_zh }}</span>
+    {%- endif %}
+    <span class="score score-{{ it.score_class }}">{{ "%.0f"|format(it.score) }}</span>
+  </div>
+  {% if it.summary_zh %}<p class="summary">{{ it.summary_zh }}</p>{% endif %}
+  {% if it.why_relevant %}<p class="why">{{ it.why_relevant }}</p>{% endif %}
+  <div class="chips">
+    <span class="chip chip-nov-{{ it.novelty }}">{{ it.novelty_zh }}</span>
+    {% for t in it.tags %}<span class="chip">{{ t }}</span>{% endfor %}
+    {% if it.source %}<span class="chip chip-src">{{ it.source }}</span>{% endif %}
+  </div>
+</article>
+{% endmacro %}
+{% for b in buckets %}
+<section class="topic">
+  <h2>{{ b.category }}<span class="count">{{ b.main|length + b.overflow|length }} 条</span></h2>
+  {% for it in b.main %}{{ card(it) }}{% endfor %}
+  {% if b.overflow %}
+  <details class="more-fold">
+    <summary>更多（{{ b.overflow|length }} 条，单源限流折叠）</summary>
+    {% for it in b.overflow %}{{ card(it) }}{% endfor %}
+  </details>
+  {% endif %}
+</section>
+{% endfor %}
+</main>
+<footer>
+{% if usage %}
+  <p class="usage">本期 token 用量：输入 {{ usage.get("prompt", 0) }} · 输出 {{ usage.get("completion", 0) }} · 合计 {{ usage.get("total", 0) }}</p>
+{% endif %}
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>

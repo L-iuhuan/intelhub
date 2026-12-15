@@ -1,6 +1,9 @@
-"""LLM 批量分析：Item → AnalyzedItem（中文摘要/三维评分/主题归类/同事件聚类）。
+"""LLM 批量分析：Item → AnalyzedItem（中文摘要/三维评分/主题归类）。
 
-评分公式（代码侧计算，保证确定性可测）：score = 0.5*relevance + 0.3*importance + 0.2*novelty。
+设计依据 docs/research/curation-design.md（模板 A）：
+- LLM 只出 relevance/importance/novelty_score 三个 0-100 分项（带语义分段锚压分飘）
+- score 与 novelty 枚举由代码合成（权重可被 tuning.yaml 覆盖）
+- 同批同事件条目评分一致性约束写进 prompt
 """
 
 import json
@@ -10,105 +13,156 @@ from .llm import LLMClient
 
 logger = logging.getLogger("intelhub.analyze")
 
-_TOPIC_WEIGHT_NOTE = "按兴趣画像与常识判断，评分给到整数。"
+SYSTEM_PROMPT = """你是个人情报中心的资深内容编辑，负责对一批采集到的资讯条目做批量分析与评分。你只依据条目给出的标题与摘要判断，严禁编造摘要中不存在的事实；无法判断时给保守分值并如实标注。
 
-SYSTEM_PROMPT = (
-    "你是一名资深情报分析师，为一位常驻中国的科技行业从业者（关注 AI/Agent、半导体产业、"
-    "财经宏观、数据与财务分析）筛选每日信息。输出必须是严格 JSON，不写任何解释性文字。"
-)
+## 评分维度（各 0-100 整数，语义分段锚）
 
-OUTPUT_SPEC = (
-    '对每条输出对象，字段与语义：\n'
-    '- "id": 原样返回输入 id\n'
-    '- "title_zh": 中文标题（英文内容必须翻译成中文，≤40 字）\n'
-    '- "summary_zh": 中文摘要，80-150 字，信息密度优先\n'
-    '- "relevance": 0-100 整数，与兴趣画像的相关度\n'
-    '- "importance": 0-100 整数，事件对行业/市场的实际影响\n'
-    '- "novelty": 0-100 整数，信息新颖度（老调重弹给低分）\n'
-    '- "category": 从主题 id 列表选最贴切的一个\n'
-    '- "tags": ≤3 个短标签\n'
-    '- "why_relevant": 一句话说明为什么值得看\n'
-    '- "cluster_key": 若若干条明显是同一事件，给相同的短英文 slug；独立事件给 "u-" 加序号\n'
-    f"评分要求：{_TOPIC_WEIGHT_NOTE}\n"
-    '最终输出：{"items": [ ... ]}\n'
-)
+### 相关性 relevance（与用户兴趣画像的匹配度）
+- 90-100：直接命中画像核心主题，且命中多个关键词或明显语义同构
+- 70-89：明确属于某个画像主题，但非其核心方向
+- 40-69：沾边画像中低权重主题，或仅部分内容相关
+- 20-39：主题邻近但与画像任何主题都不实质相关
+- 0-19：与画像完全无关
 
-BATCH_TEMPLATE = """## 兴趣画像
-{interests_json}
+### 重要性 importance（对主题受众的实际影响面）
+- 90-100：行业级/格局级事件：重大发布、并购、政策、突破性成果
+- 70-89：头部公司/头部项目的重大动作，或领域内公认的重要进展
+- 40-69：有一定参考价值的常规进展、融资、版本更新
+- 20-39：小团队/边缘产品的例行更新
+- 0-19：琐碎动态、营销软文、水文
 
-## 主题 id 列表
-{topic_ids}
+### 新颖度 novelty_score（相对常识与近期同主题报道）
+- 90-100：全新方法/全新数据/首次披露，刷新认知
+- 70-89：已知方向上的显著新进展或首次规模化落地
+- 40-69：已知方向的一般性推进
+- 20-39：常规跟进报道、观点复述
+- 0-19：重复报道、例行版本发布、旧闻
 
-## 待分析条目（{n} 条）
-{items_json}
+## 硬性规则
+1. 只依据给到的标题+摘要评分；摘要信息不足以支撑某维度判断时，该维度给 50 并不得编造依据。
+2. 英文内容必须译成中文标题（title_zh）；summary_zh 为 80-150 字中文摘要，忠实于原摘要，不得添加推测。
+3. category 从画像主题 id 列表中选；若采集器预分类的 topic 明显错误必须纠正；确实不属于任何主题时用 "misc"。
+4. tags 给 2-5 个中文短语，可包含原文关键实体名（保留英文原名）。
+5. why_relevant 用一句中文说清"为什么值得看"；与画像无关的条目写"低相关性，仅备查"。
+6. 超出本批次时间窗或无发布日期的条目一律按 relevance=0 处理。
+7. 稳定性约束：同一批次内相同事件的不同条目必须给出一致的 relevance/importance（数值差 ≤10）。
+8. 输出为严格 JSON，禁止输出任何 JSON 之外的文字、注释或 markdown 代码围栏。
 
-## 任务
-{output_spec}
-"""
+## 输出格式（严格 JSON，items 数组顺序与输入一致，逐条对应，不得增删条目）
+
+{"items": [
+  {"id": "输入条目 id 原样回传",
+   "title_zh": "中文标题",
+   "summary_zh": "80-150字中文摘要",
+   "relevance": 0,
+   "importance": 0,
+   "novelty_score": 0,
+   "category": "画像主题 id 或 misc",
+   "tags": ["标签"],
+   "why_relevant": "一句话理由"}
+]}"""
+
+USER_TEMPLATE = """## 用户兴趣画像（topics）
+
+<<TOPICS_TABLE>>
+
+## 本期时间窗与参数
+
+时间窗：<<WINDOW_DESC>>（窗外或无日期条目按 relevance=0）
+评分基准日期：<<RUN_DATE>>
+
+## 待分析条目（共 <<ITEM_COUNT>> 条，按序输出）
+
+<<ITEMS_JSON>>
+
+请按 system 约定的 JSON 格式输出全部 <<ITEM_COUNT>> 条的分析结果。"""
 
 
-def _interests_brief(cfg: dict) -> str:
-    topics = cfg.get("interests", {}).get("topics", [])
-    rows = [
-        {"id": t["id"], "name": t.get("name", ""), "weight": t.get("weight", 1.0), "keywords": t.get("keywords", [])}
-        for t in topics
-    ]
-    return json.dumps(rows, ensure_ascii=False)
+def _topics_table(cfg: dict) -> str:
+    rows = ["| id | name | weight | keywords |", "|---|---|---|---|"]
+    for t in cfg.get("interests", {}).get("topics", []):
+        rows.append(f"| {t['id']} | {t.get('name', '')} | {t.get('weight', 1.0)} | {'、'.join(t.get('keywords', []))} |")
+    return "\n".join(rows)
 
 
-def build_batch_user(cfg: dict, items: list[dict]) -> str:
+def build_batch_user(cfg: dict, items: list[dict], window_desc: str) -> str:
+    import time as _time
+
     slim = [
         {
             "id": it["id"],
             "title": it["title"][:120],
-            "summary": (it.get("raw_summary") or "")[:800],
             "source": it["source"],
             "topic": it.get("topic", ""),
+            "published": it.get("published", ""),
+            "raw_summary": (it.get("raw_summary") or "")[:500],
         }
         for it in items
     ]
-    return BATCH_TEMPLATE.format(
-        interests_json=_interests_brief(cfg),
-        topic_ids=",".join(t["id"] for t in cfg.get("interests", {}).get("topics", [])),
-        n=len(slim),
-        items_json=json.dumps(slim, ensure_ascii=False),
-        output_spec=OUTPUT_SPEC,
-    )
+    text = USER_TEMPLATE
+    text = text.replace("<<TOPICS_TABLE>>", _topics_table(cfg))
+    text = text.replace("<<WINDOW_DESC>>", window_desc)
+    text = text.replace("<<RUN_DATE>>", _time.strftime("%Y-%m-%d"))
+    text = text.replace("<<ITEM_COUNT>>", str(len(slim)))
+    text = text.replace("<<ITEMS_JSON>>", json.dumps(slim, ensure_ascii=False))
+    if "<<" in text:
+        raise ValueError("批量分析提示词存在未填充占位符")
+    return text
 
 
-def compute_score(relevance: int, importance: int, novelty: int) -> float:
-    return round(0.5 * relevance + 0.3 * importance + 0.2 * novelty, 1)
+def compute_score(cfg: dict, relevance: int, importance: int, novelty: int) -> float:
+    weights = cfg.get("interests", {}).get("scoring_weights", [0.5, 0.3, 0.2])
+    w_r, w_i, w_n = (weights + [0.5, 0.3, 0.2])[:3]
+    return round(w_r * relevance + w_i * importance + w_n * novelty, 1)
 
 
-def _coerce(row: dict) -> dict:
-    try:
-        rel = int(row.get("relevance", 0))
-        imp = int(row.get("importance", 0))
-        nov = int(row.get("novelty", 0))
-    except (TypeError, ValueError):
-        rel = imp = nov = 0
+def novelty_level(score: int) -> str:
+    if score >= 70:
+        return "high"
+    if score >= 40:
+        return "medium"
+    return "low"
+
+
+def _int_or_50(v: object) -> int:
+    if isinstance(v, bool):
+        return 50
+    if isinstance(v, (int, float)):
+        n = int(v)
+    elif isinstance(v, str):
+        try:
+            n = int(v.strip())
+        except ValueError:
+            return 50
+    else:
+        return 50
+    return n if 0 <= n <= 100 else 50
+
+
+def _coerce(cfg: dict, row: dict, fallback: dict) -> dict:
+    rel = _int_or_50(row.get("relevance"))
+    imp = _int_or_50(row.get("importance"))
+    nov = _int_or_50(row.get("novelty_score"))
     return {
-        "id": str(row.get("id", "")),
-        "url": row.get("url", ""),
-        "source": row.get("source", ""),
-        "title_zh": str(row.get("title_zh", ""))[:80],
+        "id": fallback["id"],
+        "url": fallback["url"],
+        "source": fallback["source"],
+        "title": fallback["title"],
+        "title_zh": str(row.get("title_zh") or fallback["title"])[:80],
         "summary_zh": str(row.get("summary_zh", "")),
         "relevance": rel,
         "importance": imp,
-        "novelty": nov,
-        "score": compute_score(rel, imp, nov),
-        "category": str(row.get("category", "")),
-        "tags": [str(x) for x in (row.get("tags") or [])][:3],
+        "novelty_score": nov,
+        "score": compute_score(cfg, rel, imp, nov),
+        "category": str(row.get("category") or fallback.get("topic") or "misc"),
+        "tags": [str(x) for x in (row.get("tags") or [])][:5],
         "why_relevant": str(row.get("why_relevant", "")),
-        "cluster_key": str(row.get("cluster_key", "")),
-        "novelty_level": "high" if nov >= 70 else ("medium" if nov >= 40 else "low"),
-        "title": row.get("title", ""),
-        "url_final": row.get("url", ""),
+        "novelty": novelty_level(nov),
     }
 
 
 def analyze_items(cfg: dict, client: LLMClient, items: list[dict]) -> list[dict]:
-    """批量分析：按 max_batch_items 分批，逐批调用；失败批次降级为半批重试一次后跳过。"""
+    """批量分析：按 max_batch_items 分批；失败批次减半重试一次后跳过（契约 §3）。"""
     if not items:
         return []
     batch_size = int(cfg.get("llm", {}).get("max_batch_items", 25))
@@ -116,25 +170,26 @@ def analyze_items(cfg: dict, client: LLMClient, items: list[dict]) -> list[dict]
     for start in range(0, len(items), batch_size):
         batch = items[start:start + batch_size]
         rows = _call_batch(cfg, client, batch)
-        by_id = {r["id"]: r for r in rows}
+        by_id: dict[str, dict] = {}
+        for row in rows:
+            if isinstance(row, dict) and row.get("id"):
+                by_id[str(row["id"])] = row
         for it in batch:
             row = by_id.get(it["id"])
             if row is None:
-                logger.warning("条目 %s 未出现在分析结果中，跳过", it["id"])
-                continue
-            merged = _coerce(row)
-            merged["url"] = it["url"]
-            merged["source"] = it["source"]
-            merged["title"] = it["title"]
-            results.append(merged)
+                logger.warning("条目 %s 未出现在分析结果中，降级 score=50", it["id"])
+                row = {"relevance": 50, "importance": 50, "novelty_score": 50,
+                       "title_zh": it["title"], "category": it.get("topic", "misc")}
+            results.append(_coerce(cfg, row, it))
     return results
 
 
 def _call_batch(cfg: dict, client: LLMClient, batch: list[dict]) -> list[dict]:
+    window = "近 24 小时内发布（以 published 为准）"
     try:
-        obj = client.chat_json(SYSTEM_PROMPT, build_batch_user(cfg, batch), scene="analyze")
+        obj = client.chat_json(SYSTEM_PROMPT, build_batch_user(cfg, batch, window), scene="analyze")
     except Exception as exc:  # noqa: BLE001 - 批次级兜底，失败批次不拖垮整期
-        logger.error("批次分析失败（%d 条）：%r，半批重试", len(batch), exc)
+        logger.error("批次分析失败（%d 条）：%r，减半重试", len(batch), exc)
         if len(batch) > 8:
             half = len(batch) // 2
             return _call_batch(cfg, client, batch[:half]) + _call_batch(cfg, client, batch[half:])
@@ -143,4 +198,4 @@ def _call_batch(cfg: dict, client: LLMClient, batch: list[dict]) -> list[dict]:
     if not isinstance(rows, list):
         logger.error("分析结果缺少 items 数组")
         return []
-    return rows
+    return [r for r in rows if isinstance(r, dict)]

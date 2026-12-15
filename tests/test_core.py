@@ -42,11 +42,11 @@ class TestFilterSeen:
 
 
 class TestClusterRepresentatives:
-    def test_keeps_best_score(self) -> None:
+    def test_keeps_best_representative(self) -> None:
         analyzed = [
-            {"id": "a", "cluster_key": "ev1", "score": 50},
-            {"id": "b", "cluster_key": "ev1", "score": 80},
-            {"id": "c", "cluster_key": "", "score": 30},
+            {"id": "a", "cluster_key": "ev1", "importance": 50, "relevance": 60, "published": "2026-12-14"},
+            {"id": "b", "cluster_key": "ev1", "importance": 80, "relevance": 40, "published": "2026-12-15"},
+            {"id": "c", "cluster_key": "", "importance": 30, "relevance": 30, "published": "2026-12-15"},
         ]
         reps = pick_cluster_representatives(analyzed)
         ids = {r["id"] for r in reps}
@@ -58,14 +58,21 @@ class TestClusterRepresentatives:
 
 
 class TestComputeScore:
+    def _cfg(self) -> dict:
+        return {"interests": {}}
+
     def test_formula(self) -> None:
-        assert compute_score(100, 100, 100) == 100.0
-        assert compute_score(0, 0, 0) == 0.0
+        assert compute_score(self._cfg(), 100, 100, 100) == 100.0
+        assert compute_score(self._cfg(), 0, 0, 0) == 0.0
 
     def test_weighting(self) -> None:
-        assert compute_score(100, 0, 0) == 50.0
-        assert compute_score(0, 100, 0) == 30.0
-        assert compute_score(0, 0, 100) == 20.0
+        assert compute_score(self._cfg(), 100, 0, 0) == 50.0
+        assert compute_score(self._cfg(), 0, 100, 0) == 30.0
+        assert compute_score(self._cfg(), 0, 0, 100) == 20.0
+
+    def test_weight_override(self) -> None:
+        cfg = {"interests": {"scoring_weights": [0.2, 0.3, 0.5]}}
+        assert compute_score(cfg, 0, 0, 100) == 50.0
 
 
 class TestExtractJson:

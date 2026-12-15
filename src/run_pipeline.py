@@ -8,7 +8,10 @@ from pathlib import Path
 from .analyze import analyze_items
 from .config import ROOT, load_config, resolve_api_key, sources_enabled
 from .dedup import (
+    apply_title_preclusters,
+    assign_cluster_keys,
     filter_seen,
+    llm_cluster,
     load_state,
     mark_seen,
     pick_cluster_representatives,
@@ -47,29 +50,40 @@ def merged_state() -> dict:
 
 
 def rank_selected(cfg: dict, analyzed: list[dict]) -> list[dict]:
-    """按主题配额精选：配额 ∝ 权重（每主题至少 1 条），单源 ≤3，其余进"更多"区。"""
+    """蛇形分桶取位（主题多样性）+ 同源限流 ≤3 + 顺延补位，其余进"更多"区。"""
     topics = cfg.get("interests", {}).get("topics", [])
     top_n = int(cfg.get("interests", {}).get("top_n", 12))
-    total_w = sum(t.get("weight", 1.0) for t in topics) or 1.0
-    quota = {t["id"]: max(1, round(top_n * t.get("weight", 1.0) / total_w)) for t in topics}
-    src_count: dict[str, int] = {}
+    ordered = sorted(topics, key=lambda t: (-float(t.get("weight", 1.0)), t["id"]))
     buckets: dict[str, list[dict]] = {}
     for it in sorted(analyzed, key=lambda x: float(x.get("score", 0)), reverse=True):
-        buckets.setdefault(it.get("category") or "other", []).append(it)
+        cat = it.get("category") or "misc"
+        if cat not in {t["id"] for t in topics}:
+            cat = "misc"
+        buckets.setdefault(cat, []).append(it)
+    pool = [t["id"] for t in ordered if t["id"] in buckets] + (["misc"] if "misc" in buckets else [])
     selected: list[dict] = []
-    for tid, items in buckets.items():
-        for it in items:
+    src_count: dict[str, int] = {}
+    round_idx = 0
+    while len(selected) < top_n and pool:
+        order = pool if round_idx % 2 == 0 else list(reversed(pool))
+        progressed = False
+        for tid in order:
             if len(selected) >= top_n:
                 break
-            src = str(it.get("source", ""))
-            if src_count.get(src, 0) >= 3:
-                continue
-            if quota.get(tid, 0) <= 0:
-                continue
-            quota[tid] = quota.get(tid, 0) - 1
-            src_count[src] = src_count.get(src, 0) + 1
-            selected.append(it)
-    rest = [it for it in analyzed if it not in selected]
+            items = buckets.get(tid) or []
+            while items:
+                cand = items.pop(0)
+                src = str(cand.get("source", ""))
+                if src_count.get(src, 0) >= 3:
+                    continue
+                src_count[src] = src_count.get(src, 0) + 1
+                selected.append(cand)
+                progressed = True
+                break
+        if not progressed:
+            break
+        round_idx += 1
+    rest = [it for its in buckets.values() for it in its if it not in selected]
     rest.sort(key=lambda x: float(x.get("score", 0)), reverse=True)
     return selected + rest[: top_n * 2]
 
@@ -100,16 +114,23 @@ def push_digest(cfg: dict, selected: list[dict], report_file: str) -> tuple[str,
 
 def pipeline_cycle(cfg: dict, client: LLMClient, deep_count: int = 0) -> dict:
     """完整运行一轮，返回运行记录。deep_count>0 时追加深度分析。"""
-    started = time.time()
+    from dataclasses import asdict
+
     from .sources import collect_all
 
-    items = collect_all(sources_enabled(cfg))
+    started = time.time()
+    items = [asdict(x) for x in collect_all(sources_enabled(cfg))]
     state = merged_state()
     fresh = filter_seen(items, state)
     cap = int(cfg.get("burn", {}).get("items_per_cycle", 150))
     fresh = fresh[:cap]
     analyzed = analyze_items(cfg, client, fresh)
-    analyzed = pick_cluster_representatives(analyzed)
+    apply_title_preclusters(analyzed)
+    fresh_keys = [it for it in analyzed if str(it.get("cluster_key", "")).startswith("t-")]
+    lone = [it for it in analyzed if not str(it.get("cluster_key", "")).startswith("t-")]
+    clusters = llm_cluster(cfg, client, lone)
+    assign_cluster_keys(lone, clusters)
+    analyzed = pick_cluster_representatives(fresh_keys + lone)
     for it in analyzed:
         it["raw_summary"] = next((x.get("raw_summary", "") for x in fresh if x["id"] == it["id"]), "")
     ranked = rank_selected(cfg, analyzed)
@@ -135,11 +156,14 @@ def pipeline_cycle(cfg: dict, client: LLMClient, deep_count: int = 0) -> dict:
         "collected": len(items),
         "fresh": len(fresh),
         "analyzed": len(analyzed),
-        "selected": len(ranked),
+        "selected": len(ranked[:top_n_of(cfg)]),
+        "clusters_merged": max(0, len(fresh) - len(analyzed)),
         "report": report_file,
         "deep": [d.get("topic") for d in deep_results if d.get("ok")],
         "seconds": round(time.time() - started, 1),
         "usage": _usage_snapshot(),
+        "by_topic": _topic_stats(analyzed, ranked, cfg),
+        "by_source": _source_stats(analyzed, ranked, cfg),
         "top": [
             {"t": it.get("title_zh", ""), "s": it.get("score"), "src": it.get("source")}
             for it in ranked[: top_n_of(cfg)]
@@ -154,6 +178,32 @@ def pipeline_cycle(cfg: dict, client: LLMClient, deep_count: int = 0) -> dict:
 
 def top_n_of(cfg: dict) -> int:
     return int(cfg.get("interests", {}).get("top_n", 12))
+
+
+def _topic_stats(analyzed: list[dict], ranked: list[dict], cfg: dict) -> dict:
+    selected_ids = {it["id"] for it in ranked[:top_n_of(cfg)]}
+    stats: dict[str, dict] = {}
+    for it in analyzed:
+        slot = stats.setdefault(it.get("category") or "misc", {"supply": 0, "selected": 0, "scores": []})
+        slot["supply"] += 1
+        if it["id"] in selected_ids:
+            slot["selected"] += 1
+        slot["scores"].append(float(it.get("score", 0)))
+    for slot in stats.values():
+        scores = slot.pop("scores")
+        slot["avg_score"] = round(sum(scores) / len(scores), 1) if scores else 0
+    return stats
+
+
+def _source_stats(analyzed: list[dict], ranked: list[dict], cfg: dict) -> dict:
+    selected_ids = {it["id"] for it in ranked[:top_n_of(cfg)]}
+    stats: dict[str, dict] = {}
+    for it in analyzed:
+        slot = stats.setdefault(str(it.get("source", "")), {"supply": 0, "selected": 0})
+        slot["supply"] += 1
+        if it["id"] in selected_ids:
+            slot["selected"] += 1
+    return stats
 
 
 def _usage_snapshot() -> dict:

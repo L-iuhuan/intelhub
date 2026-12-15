@@ -89,27 +89,29 @@ class LLMClient:
             logger.warning("[%s] content 为空，升档 max_tokens=%d", scene, max_tokens_try)
         raise LLMError(f"场景 {scene} 文本输出连续失败")
 
-    def chat_json(self, system: str, user: str, scene: str, max_tokens: int = 16384) -> dict:
-        """一次对话拿 JSON dict。失败重试 2 次（指数退避），content 为空升档 max_tokens 重试 1 次。"""
-        max_tokens_try = max_tokens
-        attempts: list[tuple[int, int]] = [(0, max_tokens_try)]
+    def chat_json(self, system: str, user: str, scene: str, max_tokens: int = 32768) -> dict:
+        """一次对话拿 JSON dict。失败重试 3 次（指数退避 + max_tokens 逐次升档翻倍）。"""
+        current_tokens = max_tokens
         last_err: Exception | None = None
         for round_i in range(3):
-            delay, tokens = attempts[round_i]
-            if delay:
-                time.sleep(delay)
+            if round_i:
+                time.sleep(2 ** round_i)
+                current_tokens = min(current_tokens * 2, 65536)
             try:
-                text = self._chat_once(system, user, tokens, scene)
+                text = self._chat_once(system, user, current_tokens, scene)
                 if not text:
-                    max_tokens_try = min(max_tokens_try * 2, 65536)
-                    attempts.append((1, max_tokens_try))
-                    logger.warning("[%s] content 为空，升档 max_tokens=%d 重试", scene, max_tokens_try)
+                    logger.warning("[%s] content 为空，升档 max_tokens=%d 重试", scene, current_tokens)
                     continue
-                return extract_json(text)
+                try:
+                    return extract_json(text)
+                except LLMError as exc:
+                    last_err = exc
+                    logger.error("[%s] JSON 解析失败（max_tokens=%d，响应前 200 字符：%r）",
+                                 scene, current_tokens, text[:200])
+                    continue
             except LLMError as exc:
                 last_err = exc
-                logger.warning("[%s] 第 %d 次失败：%s", scene, round_i + 1, exc)
-                attempts.append((2 ** round_i, max_tokens_try))
+                logger.warning("[%s] 第 %d 次调用失败：%s", scene, round_i + 1, exc)
         raise LLMError(f"场景 {scene} 连续失败: {last_err!r}")
 
     def _chat_once(self, system: str, user: str, max_tokens: int, scene: str) -> str:
