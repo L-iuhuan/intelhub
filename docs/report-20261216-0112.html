@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-16 01:12</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-16 01:12 · 共 36 条 · 6 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">24 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&amp;utm_medium=article">OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，要改变人类使用电脑的方式</a>    <span class="score score-high">92</span>
+  </div>
+<p class="summary">摘要仅为原文链接，无正文信息。据标题，OpenAI 发布名为 Skydive 的新产品，Altman 将其对标初代 iPhone，声称将改变人类使用电脑的交互方式。</p><p class="why">OpenAI 重磅发布直接命中 AI Agent 核心画像，属格局级事件</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">OpenAI</span><span class="chip">Skydive</span><span class="chip">Altman</span><span class="chip">人机交互</span><span class="chip">重磅发布</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">GPT-6.3 Astra 在视频创作与 3D 建模方面表现惊人</a>    <span class="score score-high">90</span>
+  </div>
+<p class="summary"> Simon Willison 评测称 GPT-6.3 Astra 在视频创作和 3D 建模能力上表现突出。该文在 Hacker News 上热度极高，获 819 点赞与 386 条评论，引发大模型多模态能力的大范围讨论。</p><p class="why">直接命中 AI/Agent 画像核心，头部大模型重大多模态进展且社区高热度讨论。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">GPT-6.3 Astra</span><span class="chip">OpenAI</span><span class="chip">多模态</span><span class="chip">视频生成</span><span class="chip">3D建模</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages">Anthropic 内部 AI 代理数量已达员工 8 倍</a>    <span class="score score-high">88</span>
+  </div>
+<p class="summary">AI 性能提升以及对 AI 代理群体协作方式的新理解，大幅提升了 Anthropic 内部代理队伍的速度与准确性，其数量已是 5300 名员工的 8 倍。这展现了 2026 年的进展，也引发企业采用代理式工作流后雇佣形态将如何变化的疑问。</p><p class="why">直接命中 AI/Agent 核心主题，代理与员工比例数据刷新对 Agent 落地规模的认知</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Anthropic</span><span class="chip">AI Agent</span><span class="chip">代理式工作流</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/mksglu/context-mode">mksglu/context-mode：让工具输出远离 Agent 上下文窗口的本地插件</a>    <span class="score score-high">88</span>
+  </div>
+<p class="summary">免费本地插件，通过沙箱与 SQLite FTS5 搜索将工具输出保持在编码 Agent 的上下文窗口之外，可减少约 99% 的上下文字节，兼容 Claude Code、Codex、Gemini CLI 等十余种 Agent，零遥测，星标 40,979。</p><p class="why">针对编码 Agent 上下文膨胀痛点的实用方案，直接命中 ai-agent 主题且方法新颖</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">上下文管理</span><span class="chip">Claude Code</span><span class="chip">SQLite</span><span class="chip">编码Agent</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor">DeepSeek 新模型在华为昇腾 950DT 与英伟达 GPU 上联合训练</a>    <span class="score score-high">88</span>
+  </div>
+<p class="summary">DeepSeek 表示其 V4.1-Flash-1214 模型在英伟达 GPU 和华为昇腾 950DT 上联合训练完成，并以相同价格增加了计算机使用（computer use）能力。</p><p class="why">头部模型商首次披露昇腾与英伟达混合训练，同时新增 Agent 式 computer use 能力，双重命中画像核心。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">DeepSeek</span><span class="chip">华为昇腾</span><span class="chip">大模型</span><span class="chip">computer use</span><span class="chip">算力国产化</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&amp;utm_medium=article">谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用</a>    <span class="score score-high">86</span>
+  </div>
+<p class="summary">摘要仅为原文链接，无正文信息。据标题，谷歌发布 A2UI 1.0 版本，支持面向智能体界面的双向函数调用能力，属 Agent 交互协议层面的新发布。</p><p class="why">谷歌推出面向 Agent 交互的新协议标准，命中画像核心关键词 Agent 与协议层</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">谷歌</span><span class="chip">A2UI</span><span class="chip">智能体界面</span><span class="chip">双向函数调用</span><span class="chip">协议发布</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/shiyu-coder/Kronos">shiyu-coder/Kronos：金融市场语言基础模型</a>    <span class="score score-high">81</span>
+  </div>
+<p class="summary">名为 Kronos 的金融市场语言基础模型开源项目，面向金融市场数据建模，星标 49,374，摘要未披露更多技术细节。</p><p class="why">同时命中 ai-agent 与金融方向的基础模型开源项目，值得关注</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Kronos</span><span class="chip">金融基础模型</span><span class="chip">量化</span><span class="chip">开源项目</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api">Perplexity：Agent API中的浏览器能力</a>    <span class="score score-high">80</span>
+  </div>
+<p class="summary">Perplexity官方博客介绍Agent API中新增的浏览器功能，使Agent能够在调用API时使用浏览器。该发布在HN获45分、20条评论，受到一定关注。</p><p class="why">头部AI公司Agent基础设施的重要更新，直接命中AI Agent核心画像</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Perplexity</span><span class="chip">Agent API</span><span class="chip">浏览器</span><span class="chip">Agent</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes：开源 AI 视频编辑器</a>    <span class="score score-high">80</span>
+  </div>
+<p class="summary">HeyGen 开源的 AI 视频编辑器，可编辑自有素材或用 Claude Code、Codex 及免费 Studio 应用创建与重制视频，通过编写 HTML 渲染 MP4，获得 106,241 星。</p><p class="why">头部公司 HeyGen 开源 AI 视频工具且支持主流编码 Agent，命中 ai-agent 主题</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">HeyGen</span><span class="chip">AI视频编辑</span><span class="chip">Claude Code</span><span class="chip">开源项目</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm?utm_source=rss&amp;utm_medium=article">OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元</a>    <span class="score score-high">77</span>
+  </div>
+<p class="summary">据标题，OpenAI 为 ChatGPT 构建了基于大模型的广告体系，年化收入已达 10 亿美元规模。这是头部大模型厂商商业化模式的重要进展。原文摘要仅提供链接，无更多细节。</p><p class="why">OpenAI 大模型商业化里程碑，直接命中 AI/Agent 核心主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">OpenAI</span><span class="chip">ChatGPT</span><span class="chip">广告体系</span><span class="chip">商业化</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf">OpenAI声称已解决Beal猜想（PDF）</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">OpenAI在GitHub发布预印论文，宣称解决了Beal猜想及三阶素数相关问题。HN上仅3分、1评论，关注度尚低，其真实性与影响有待验证。</p><p class="why">若属实为大模型数学能力重大突破，但摘要信息不足以确认，关注度低需谨慎</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">OpenAI</span><span class="chip">Beal猜想</span><span class="chip">数学</span><span class="chip">大模型</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（13 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/obra/superpowers">obra/superpowers：Agent 技能框架与软件开发方法论</a>    <span class="score score-high">78</span>
+  </div>
+<p class="summary">一个强调「行之有效」的 Agent 技能框架与软件开发方法论开源项目，星标高达 338,324，摘要未披露更多细节。</p><p class="why">超高热度 Agent 技能框架与方法论，直接命中 ai-agent 画像核心</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Agent框架</span><span class="chip">软件开发方法论</span><span class="chip">开源项目</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon：红队自主渗透测试 Agent</a>    <span class="score score-high">78</span>
+  </div>
+<p class="summary">面向红队的自主黑客 Agent 项目，可用于自动化渗透测试任务，在 GitHub 上获得 15,338 星，属于安全领域与 Agent 结合的开源项目。</p><p class="why">自主红队 Agent 是 LLM Agent 在安全方向的显著落地，直接命中 ai-agent 主题</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Agent</span><span class="chip">红队</span><span class="chip">渗透测试</span><span class="chip">开源项目</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent：与你共同成长的 Agent</a>    <span class="score score-high">77</span>
+  </div>
+<p class="summary">NousResearch 发布的 Agent 项目，口号为「与你共同成长的 Agent」，GitHub 星标高达 272,805，摘要未披露更多技术细节。</p><p class="why">知名 AI 实验室的高热度 Agent 项目，直接命中画像核心；细节不足仅备关注</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">NousResearch</span><span class="chip">Hermes</span><span class="chip">Agent</span><span class="chip">开源项目</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/mattpocock/skills">mattpocock/skills：面向真实工程师的技能集</a>    <span class="score score-high">77</span>
+  </div>
+<p class="summary">来自知名 TypeScript 教育者 Matt Pocock 的项目，直出自其 .agents 目录，提供面向真实工程师的技能集合，星标 347,992。</p><p class="why">知名开发者发布的超高热度 Agent 技能集合，命中 ai-agent 画像核心</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Matt Pocock</span><span class="chip">Agent技能</span><span class="chip">开源项目</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&amp;utm_medium=article">美团企业级 Agent 平台实践：从手脑分离到人机协作</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">摘要仅为原文链接，无正文信息。据标题，文章分享美团建设企业级 Agent 平台的实践，讲述从手脑分离架构走向人机协作的演进过程。</p><p class="why">头部企业 Agent 平台级实践，直接命中 AI Agent 核心画像</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">美团</span><span class="chip">企业级 Agent 平台</span><span class="chip">人机协作</span><span class="chip">手脑分离</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&amp;utm_medium=article">AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">摘要仅为原文链接，无正文信息。据标题，文章介绍货拉拉将 AI Agent 引入实时交易系统的三个实践案例，并提炼出一套工程方法论。</p><p class="why">Agent 进入高要求实时交易系统的生产实践，命中画像核心方向</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">货拉拉</span><span class="chip">实时交易系统</span><span class="chip">AI Agent</span><span class="chip">工程方法论</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&amp;utm_medium=article">从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">摘要仅为原文链接，无正文信息。据标题，这是 AICon 北京会议演讲内容，货拉拉分享其 Agent 分层记忆体系的六类设计、架构取舍与生产实践经验。</p><p class="why">Agent 记忆架构是一线大厂生产级实践，命中 AI Agent 核心方向</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">货拉拉</span><span class="chip">Agent 记忆</span><span class="chip">分层记忆</span><span class="chip">AICon</span><span class="chip">生产实践</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9?utm_source=rss&amp;utm_medium=article">淘天 SRE Agent：长程任务后训练实践</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">摘要仅为原文链接，无正文信息。据标题，这是 AICon 北京会议演讲内容，淘天团队分享面向长程任务的 SRE Agent 后训练实践经验。</p><p class="why">头部平台 SRE Agent 后训练实践，属 AI Agent 核心方向的重要进展</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">淘天</span><span class="chip">SRE Agent</span><span class="chip">后训练</span><span class="chip">长程任务</span><span class="chip">AICon</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/5igVpV8F7lXED71fRVYC?utm_source=rss&amp;utm_medium=article">ToolCall 不是授权：工具型 Agent 执行边界的工程化落地</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">摘要仅为原文链接，无正文信息。据标题，这是 AICon 北京演讲内容，讨论工具型 Agent 中工具调用与授权的区别，以及执行边界的工程化落地方案。</p><p class="why">Agent 执行边界与安全工程化是核心 Agent 议题的深度实践</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">ToolCall</span><span class="chip">Agent 安全</span><span class="chip">执行边界</span><span class="chip">授权</span><span class="chip">AICon</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arxiv.org/abs/2612.19018">HarnessKG：面向LLM上下文工程的演化超图记忆</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">一篇arXiv论文（编号2612.19018），提出HarnessKG方法，通过可演化的超图记忆机制用于LLM上下文工程，HN当前7分、暂无评论。</p><p class="why">直接命中AI Agent画像中LLM上下文工程这一核心方向的新方法论文</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">LLM</span><span class="chip">超图记忆</span><span class="chip">上下文工程</span><span class="chip">HarnessKG</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN?utm_source=rss&amp;utm_medium=article">从一次越界实验，看亚马逊云科技如何重做 AI 安全</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">摘要仅为原文链接，无正文信息。据标题，文章从一次越界实验出发，介绍亚马逊云科技（AWS）在 AI 安全方面的重新设计与实践。</p><p class="why">云厂商重做 AI 安全体系，属 AI Agent 主题的重要工程进展</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">亚马逊云科技</span><span class="chip">AWS</span><span class="chip">AI 安全</span><span class="chip">越界实验</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/bIikPAJSot8dNbNGew9h?utm_source=rss&amp;utm_medium=article">亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点</a>    <span class="score score-mid">66</span>
+  </div>
+<p class="summary">据标题，本文回顾亚马逊云科技 re:Invent 2026 大会，AI 智能体、基础设施与数据库是本届焦点。摘要仅提供原文链接，具体发布内容无法从给到信息确认。</p><p class="why">云计算年度大会聚焦 AI 智能体，同时覆盖基础设施与数据库方向。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AWS</span><span class="chip">re:Invent 2026</span><span class="chip">AI 智能体</span><span class="chip">基础设施</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://jonathannen.com/principles-of-loop-engineering/">循环工程的原则</a>    <span class="score score-mid">65</span>
+  </div>
+<p class="summary"> Hacker News 热门文章，讨论循环工程（Loop Engineering）的原理，获 353 点赞与 226 条评论。摘要仅含原文链接与讨论区链接，未提供文章具体内容细节。</p><p class="why">标题指向 AI/Agent 相关工程方法论，且为 HN 高热度讨论，但摘要未给出内容细节。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">循环工程</span><span class="chip">AI工程</span><span class="chip">Hacker News</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">4 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business">英伟达暂停向中国出口获许可的 AI 芯片，并取消原计划的 RTX Pro 5500 服务器</a>    <span class="score score-high">86</span>
+  </div>
+<p class="summary">英伟达悄然停止向中国出货 L20、RTX Pro 5000 和 RTX Pro 6000D 等符合美国出口规则的芯片，未作官方宣布，同时通知客户取消原计划的 RTX Pro 5500 服务器。</p><p class="why">头部芯片厂商暂停合规芯片对华出货，属于供应链与AI芯片格局级事件。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">英伟达</span><span class="chip">AI芯片</span><span class="chip">出口管制</span><span class="chip">供应链</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2">台积电目标 2029 年借 3D 堆叠 SRAM 实现 830 倍 AI 内存带宽跃升</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">更大的 CoWoS 封装、先进 HBM 基础裸片以及垂直集成内存，将为未来 AI 加速器带来前所未有的带宽。</p><p class="why">台积电公布面向 AI 加速器的内存带宽技术路线图，属半导体与AI算力交汇的重要进展。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">台积电</span><span class="chip">3D堆叠SRAM</span><span class="chip">CoWoS</span><span class="chip">AI算力</span><span class="chip">HBM</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins">Rapidus 借助英伟达数字孪生加速生产，2nm 量产传出延迟</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">Rapidus 引入英伟达 Omniverse 数字孪生技术以加速芯片生产，此前其 2nm 工艺面临挑战，据报道已需推迟先进处理器的量产。</p><p class="why">先进制程 2nm 量产动态与英伟达数字孪生落地，直接命中半导体核心主题</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Rapidus</span><span class="chip">2nm</span><span class="chip">英伟达 Omniverse</span><span class="chip">先进制程</span><span class="chip">数字孪生</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（1 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts">消息称三星将 48GB HBM4E 大规模生产提前至 2027 年 3 月</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">据报道，三星将 HBM4E 的量产时间提前到 2027 年 3 月，比原计划约提前三个月。</p><p class="why">HBM 存储路线图提前是 AI 存储供应链的重要动态。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">三星</span><span class="chip">HBM4E</span><span class="chip">存储</span><span class="chip">先进封装</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface">美国两党 SAFE 与 TRACE 法案拟对 AI 施加严格的开发者责任</a>    <span class="score score-high">80</span>
+  </div>
+<p class="summary">美国两党提出的 SAFE AI 法案和 TRACE 法案均试图对国内 AI 模型实施更严格监管，其中包含颇具争议的条款。</p><p class="why">针对 AI 模型的两党监管立法直接关系大模型产业发展环境。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">AI监管</span><span class="chip">法案</span><span class="chip">开发者责任</span><span class="chip">美国政策</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956163562.html">巴勒斯坦副总统敦促欧盟向以色列新政府施压</a>    <span class="score score-low">32</span>
+  </div>
+<p class="summary">巴勒斯坦副总统、解组织执委会副主席侯赛因·谢赫15日在拉姆安拉会见到访的欧盟外交与安全政策高级代表卡拉斯，敦促欧盟向以色列新政府施压，要求以方立即全额归还被扣留的代收税款，并停止定居点扩张。</p><p class="why">涉及国际政策动态，与画像核心主题关联较弱，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">巴以冲突</span><span class="chip">欧盟</span><span class="chip">外交政策</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/02XW3tgmkgrTXFYEdIsL?utm_source=rss&amp;utm_medium=article">PgBouncer、HAProxy、Envoy 各管一段，Datadog 决定自研 PostgreSQL 代理</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">据标题，现有 PgBouncer、HAProxy、Envoy 各自只覆盖部分能力，Datadog 因此决定自研一个统一的 PostgreSQL 代理。摘要仅含原文链接，无架构细节。</p><p class="why">数据库工程方向的厂商级工具进展，与数据处理主题相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Datadog</span><span class="chip">PostgreSQL</span><span class="chip">代理</span><span class="chip">数据库中间件</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/vJ1acY2yMZXMZTCwHRwG?utm_source=rss&amp;utm_medium=article">成为 Snowflake Data Superhero 的三年，我收获了什么</a>    <span class="score score-mid">46</span>
+  </div>
+<p class="summary">摘要仅为原文链接，无正文信息。据标题，作者回顾担任 Snowflake Data Superhero（社区专家称号）三年间的经历与收获。</p><p class="why">与数据处理画像中低权重方向沾边，个人经历分享，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">Snowflake</span><span class="chip">社区</span><span class="chip">个人经历</span><span class="chip">数据平台</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/">通用汽车 CEO 接班计划正被 AI、自动驾驶与机器人技术塑造</a>    <span class="score score-mid">47</span>
+  </div>
+<p class="summary">TechCrunch 报道，自动驾驶行业的先驱 Sterling Anderson 被提拔为通用汽车总裁，将直接向董事长兼 CEO Mary Barra 汇报。这一人事任命显示 AI、自动驾驶与机器人技术正在影响通用汽车领导层的接班规划。</p><p class="why">涉及自动驾驶与 AI 的产业高层动向，但与画像核心主题仅部分相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">通用汽车</span><span class="chip">Sterling Anderson</span><span class="chip">自动驾驶</span><span class="chip">CEO 接班</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/lostfnm/hotd0g">研究员在苹果无回应后公开iOS零日漏洞</a>    <span class="score score-mid">47</span>
+  </div>
+<p class="summary">一名安全研究员因未收到苹果回应，公开了iOS零日漏洞，相关代码发布在GitHub上。该条目在Hacker News获得286分、82条评论，引发较大关注。</p><p class="why">安全事件受关注度高，但与画像各主题不实质相关，低相关性备查</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">iOS</span><span class="chip">零日漏洞</span><span class="chip">苹果</span><span class="chip">安全披露</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956161789.html">特朗普在G20峰会上称赞核聚变技术</a>    <span class="score score-mid">40</span>
+  </div>
+<p class="summary">摘要仅披露特朗普在G20峰会上对核聚变技术表示称赞，未提供更多细节或背景信息。</p><p class="why">涉及大国政策动向与能源科技话题，信息量有限，低相关性备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">特朗普</span><span class="chip">G20峰会</span><span class="chip">核聚变</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfe7261013.shtml">美国汽油价格跌至 3 月初以来最低，但 12 月中旬名义价格仍处高位</a>    <span class="score score-low">21</span>
+  </div>
+<p class="summary"> 受近几周原油大幅抛售影响，美国汽油价格创 3 月 6 日以来新低，柴油价格跌至 7 月 23 日以来最低。美国汽车协会（AAA）数据显示，即便不剔除通胀因素，名义价格仍处于相对高位。</p><p class="why">无有效发布日期（1970 年时间戳），按规则 relevance=0，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">汽油价格</span><span class="chip">原油抛售</span><span class="chip">AAA</span><span class="chip">美国通胀</span><span class="chip chip-src">sina-roll</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>

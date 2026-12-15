@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>深度分析 · AI/Agent 技术动态 · 20261216-0114</title>
+<style>body{max-width:720px;margin:0 auto;padding:16px;font-family:system-ui,'Microsoft YaHei',sans-serif;line-height:1.7;color:#111827;background:#f8f9fa}h1{font-size:1.2em}a{color:#4f46e5}</style>
+</head><body><h1>深度分析 · AI/Agent 技术动态 · 20261216-0114</h1><p><a href="index.html">← 返回列表</a></p><h2>核心结论</h2>
+<p>​</p>
+<p>1. <strong>Agent 交互正从“回合制”转向“实时流式”，且瓶颈已从模型智力转移到工程 Harness</strong>。Skydive 把传统“截图—分析—点击”循环重构为“桌面实时视频流 + 连续语音 token 流”，在底层模型不变（GPT-6.1 Terra）、任务准确率相近的前提下，将 11 分钟的任务压缩到约 2 分钟。这是本周期最重要的单点信号：同等智能水平下，交互架构决定最终交付体验。</p>
+<p>2. <strong>Computer Use 快速商品化，人机接口层之争三方开打</strong>。OpenAI 走“模型实时接管 GUI”路线（Skydive），谷歌 A2UI 1.0 走“双向函数调用协议”路线，DeepSeek 以相同价格给 V4.1-Flash 加上 computer use。入口层竞争已从模型层下沉到接口层。</p>
+<p>3. <strong>专用生成模型退场，“写代码+图像生成”成为内容生产新范式</strong>。OpenAI 已退役 Sora；GPT-6.3 Astra 靠 6 张生成图 + 自写 1,635 行 C++ 动画引擎产出视频；HeyGen hyperframes（106,241 星）用“写 HTML、渲染 MP4”是同一思路。创意生产正被重构为编程问题。</p>
+<p>4. <strong>Agent 组织化进入实证阶段</strong>：Anthropic 内部 43,000 个 agent 对 5,300 名员工（8:1），可把多年期项目压缩到数月，并生成 99% 的内部消息。</p>
+<p>5. <strong>开源 Harness 生态爆发</strong>：superpowers（338,324 星）、hyperframes（106,241 星）、context-mode（41k 星、1.2M npm 下载）证明上下文工程与技能框架是当下最真实的开发者痛点。</p>
+<p>​</p>
+<h2>事件全景</h2>
+<p>​</p>
+<p><strong>OpenAI 双连发（12 月中旬）</strong>。GPT-6.3 Astra 开放约 48 小时后，Simon Willison 评测确认其 2D/3D 动画与建模能力突出：用 image_gen 工具（疑似 ChatGPT Images 2.6，11 月 4 日发布）生成素材，再自写 C++/Python/JS 引擎渲染成片，是 Willison 首见“主动用 C++”的模型。随后 12 月 15 日 OpenAI 发布 Skydive：集成于 ChatGPT Mac 桌面端、语音触发、基于 GPT-6.1 Terra（刻意不用最新 6.3，官方称是在视觉、语音理解、推理速度与成本间取平衡，且不开放模型切换）。普通模式比现有 computer use 快 17 倍，最快模式快 26 倍，每分钟最多 300 次点击。产品出自 2025 年 10 月收购的 Software Applications Incorporated（Ari Weinstein，Workflow/快捷指令作者）团队。商业约束极端：据 InfoQ 文章摘要，500 美元/月订阅的高负载极速档仅支持约 23 分钟/天（该数字出自摘要栏，正文节选未完整呈现，需以后续一手信源确认）。</p>
+<p>​</p>
+<p><strong>Anthropic</strong>（Tom&#x27;s Hardware）：43,000 agent vs 5,300 员工，多年期项目数月完成，99% 内部消息由 agent 生成。</p>
+<p><strong>DeepSeek</strong>：V4.1-Flash-1214 在英伟达 GPU 与华为昇腾 950DT 上联合训练，同价新增 computer use；自测写出的昇腾 kernel 比前代快约 3.57 倍。</p>
+<p><strong>谷歌</strong>：A2UI 1.0 发布，支持面向智能体界面的双向函数调用（技术细节素材未覆盖）。</p>
+<p><strong>开源生态</strong>：context-mode（本地沙箱 + SQLite FTS5，36 行 ≥10KB 输出的基准中，中位回复比原始输出小 99.4%，兼容 11 种编码 agent，零遥测）；Kronos（金融市场语言基础模型，49,374 星）；hyperframes；superpowers（338,324 星）。</p>
+<p><strong>Perplexity</strong>：Agent API 新增浏览器能力（HN 仅 45 分、20 评论——侧面说明“给 agent 一个浏览器”已成常规供给，不再新奇）。</p>
+<p>​</p>
+<h2>趋势与关联</h2>
+<p>​</p>
+<p><strong>一、人机接口层成为新战略高地，三条路线并行</strong>。Skydive（模型实时接管 GUI、绕过应用 API）、A2UI（协议化双向函数调用）、工具型 API（Perplexity 浏览器等）。InfoQ 点破其战略含义：用户习惯“告诉 ChatGPT 想要什么”后，软件厂商与用户之间将多出一层由 AI 掌握的关系——苹果提供 Photo Booth，但石头剪刀布的规则识别与计分界面全部由 OpenAI 模型临时生成。这对苹果/微软构成实质性旁路。</p>
+<p>​</p>
+<p><strong>二、“最强模型 ≠ 最佳产品”</strong>。Skydive 弃用 GPT-6.3 选 6.1 Terra，加上分钟级/天的极速配额，说明实时流式推理的算力账当前算不过来：Agent 商业化天花板由推理成本而非智力决定。DeepSeek 同价加 computer use，将进一步挤压这条溢价曲线。</p>
+<p>​</p>
+<p><strong>三、后台 Agent 与“在环 Agent”是两个市场</strong>。ChatGPT Agent/Codex 多光标路线是“减少人参与的时间”（发票、报告类目标明确任务），Skydive 是“提高人参与时的产出”（设计、剪辑等决策在过程中形成的任务），互不替代——这是 InfoQ 分析中最有决策价值的框架。</p>
+<p>​</p>
+<p><strong>四、内容生产 = 代码渲染</strong>。Sora 退役 + Astra 的 C++ 引擎 + hyperframes 的 HTML→MP4，三个独立证据指向同一范式：可控、可编辑的代码中间表示优于端到端生成的不可控性。</p>
+<p>​</p>
+<p><strong>五、模型反哺算力栈</strong>。DeepSeek 模型自写昇腾 kernel 提速 3.57 倍——训练多元化之外，模型正成为异构算力适配的自动化工具，对非英伟达栈是重要加速器。</p>
+<p>​</p>
+<p><strong>六、模型厂商未解决的工程短板被开源补位</strong>。context-mode 补上下文污染、superpowers 沉淀方法论、Kronos 做垂直基础模型，社区正以数十万星量级的速度填补 harness 空白。</p>
+<p>​</p>
+<h2>对我们的影响</h2>
+<p>​</p>
+<p>1. <strong>技术选型</strong>：不押注单一 computer use 路线。涉及桌面/浏览器自动化的产品，应同时评估 GUI 实时控制类与 A2UI 协议类，并在架构上隔离执行层以便切换。</p>
+<p>2. <strong>产品定位</strong>：先判定场景属于“目标明确的后台任务”还是“人在环的创意任务”，后者短期成本极高（$500/月仅分钟级/天配额），P&amp;L 测算需保守。</p>
+<p>3. <strong>内容工具链</strong>：视频/3D 相关业务优先投入“代码渲染”管线，而非端到端生成。</p>
+<p>4. <strong>组织侧</strong>：Anthropic 8:1 是内部 agent 部署的先行样本，其任务分派与“99% agent 消息”带来的信息噪音治理都值得对标研究。</p>
+<p>5. <strong>内部工具链</strong>：context-mode（永久免费、本地、零遥测）与 superpowers 可直接纳入评估；注意 context-mode 的 Gateway 云服务是独立收费项，且其许可为 source-available，商用合规需自查。</p>
+<p>​</p>
+<h2>风险与变数</h2>
+<p>​</p>
+<li><strong>Skydive 数据口径需打折</strong>：26 倍是“看到新信息并点击”的响应加速，完整任务实际约 5 倍以上，且仍受网页加载、软件渲染拖累；演示之快令 MacStories 主编一度怀疑是预录造假。Mac 独占、仅语音触发、分钟级配额，距“初代 iPhone 级”叙事尚远。</li>
+<li><strong>A2UI 与 Skydive 路线之争未定</strong>，接口标准可能碎片化；苹果/微软的回应（Altman 仅说“我希望他们觉得这很酷”）将决定 OS 层是封锁还是开放。</li>
+<li><strong>Anthropic 8:1 为单方披露</strong>，产出质量与外部可复制性无法验证；DeepSeek 3.57 倍亦为自测数据。</li>
+<li><strong>多个开源项目素材仅覆盖星标数</strong>：Kronos、superpowers 的技术细节、维护方、许可证均未披露，长期可持续性存疑。</li>
+<li><strong>实时控制用户屏幕的权限与安全治理</strong>素材未展开，企业环境落地必有 IT 合规阻力。</li>
+<p>​</p>
+<h2>值得继续跟踪</h2>
+<p>​</p>
+<p>1. Skydive 迭代节奏：是否扩展至 Windows、是否开放模型切换、$500/月 23 分钟/天配额与定价如何演变——这是判断实时流式推理成本曲线的最佳公开样本。</p>
+<p>2. A2UI 1.0 技术细节与生态归属：与 MCP 等既有协议的兼容关系，以及苹果、微软对 Skydive 的官方回应。</p>
+<p>3. DeepSeek V4.1-Flash-1214 的 computer use 在第三方基准上的表现，及“英伟达+昇腾联合训练”是否成为可复制范式。</p>
+<p>4. “代码渲染”创作范式的主流化速度：Astra 的 C++ 路线与 hyperframes 的 HTML→MP4 路线是否收敛为统一工具链。</p>
+<p>5. Anthropic 43,000-agent 组织的具体运作：多年期项目→数月的实例、人力结构变化与 agent 消息治理方案。</p></body></html>
