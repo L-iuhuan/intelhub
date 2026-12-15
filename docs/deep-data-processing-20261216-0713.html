@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>深度分析 · 数据处理 · 20261216-0713</title>
+<style>body{max-width:720px;margin:0 auto;padding:16px;font-family:system-ui,'Microsoft YaHei',sans-serif;line-height:1.7;color:#111827;background:#f8f9fa}h1{font-size:1.2em}a{color:#4f46e5}</style>
+</head><body><h1>深度分析 · 数据处理 · 20261216-0713</h1><p><a href="index.html">← 返回列表</a></p><h2>核心结论</h2>
+<p>​</p>
+<p>1. <strong>Apache Iceberg 正在完成从“开放表格式”到“数据基础设施底座”的升维</strong>。Lakehouse Day 2026（Community Over Code Glasgow 前置专场，素材发布于 12 月 15 日）确认 Iceberg 已成为 CDC、机器学习与 AI Agent 三类工作负载的共同基座，且演进通过 spec 投票、设计文档与 PR 在开放社区推进，无单一厂商主导。</p>
+<p>​</p>
+<p>2. <strong>V4 写路径已发生方向性转向</strong>。社区投票决定 V4 写入端禁止新写 equality deletes，以 deletion vectors 替代，并评审 key lookup index 提案——直指行级更新“写便宜、读昂贵”的核心痛点。</p>
+<p>​</p>
+<p>3. <strong>AI 宽表倒逼格式演进</strong>。Microsoft 主导的 column updates（重写单个 embedding 列不再重写全行）与定长向量类型均指向 ML/AI 超宽表场景。</p>
+<p>​</p>
+<p>4. <strong>产业化验证已达超大规模</strong>：LinkedIn 每日数十亿 upsert、OpenAI 生产级 Spark、Akamai 借 Iceberg 实现七位数年度节省。</p>
+<p>​</p>
+<p>5. <strong>结构性盲点被公开点名</strong>：非结构化数据仍无开放规范，“House”（结构化治理）与“Lake”（对象存储中未治理的海量文件）的鸿沟，恰逢 AI Agent 开始直接读取这些文件。</p>
+<p>​</p>
+<h2>事件全景</h2>
+<p>​</p>
+<p>素材为 ASF 官方回顾（dev.to 转载）的<strong>单一来源</strong>，26 场演讲已上线，按主题归纳：</p>
+<p>​</p>
+<p><strong>基调演讲</strong>：JB Onofré 描绘 ASF 社区构建的模块化、厂商中立栈——底层开放表格式，REST catalog 作为控制平面，Apache Fluss 等流式项目弥合实时与历史数据。</p>
+<p>​</p>
+<p><strong>主题一：让 Upsert 变得便宜</strong>（行级变更是全场压力点）</p>
+<li>Snowflake 的 Huaxin Gao 剖析 equality deletes 的根本权衡：流式写入者记录变更快，但每个读取者都要将其与旧数据文件比对。社区投票结果：<strong>V4 写入端不得再新写 equality deletes，deletion vectors 接替</strong>；key lookup index 提案处于 spec 评审中，使点查只打开一个文件、upsert 无需全表 join。</li>
+<li>LinkedIn 的 Aditya Narain Gupta 展示成熟生产管道：小时级 delete-file compaction + 日级对最老文件的“预算式”compaction + 周级与源数据比对（曾抓出真实 bug）+ 基于 Iceberg branch 的零停机 re-bootstrap；按主键 bucketing 并用 storage-partition join，多张表摄取成本<strong>下降超 80%</strong>。</li>
+<p>​</p>
+<p><strong>主题二：为 AI 负载重塑 V4</strong>：Microsoft 的 Gábor Kaszab 与 Peter Vary 介绍 column updates；Spark 与 Parquet 的 reader PR 在评审中，column families 更远；V4 计划增加定长向量类型。</p>
+<p>​</p>
+<p><strong>主题三：跨表血缘与事务</strong>：StreamNative 的 David Kjerrumgaard 演示 V3 内建 row IDs 与 sequence numbers 追溯“哪次 commit 产生哪行”，再经 OpenLineage 关联作业级血缘——<strong>关键限制：写入器选择决定血缘是否保留</strong>。Cloudera 的 Qiegang Long 展示 Polaris 多表事务的<strong>早期 PoC</strong>：由 catalog 一次提交多表，使 Spark、Flink、Trino 共享一致快照。</p>
+<p>​</p>
+<p><strong>主题四：Catalog 即控制平面</strong>：Christian Thiel（Vakamo/Lakekeeper）回顾 REST catalog 协议年度进展；Elizabeth Christensen（Snowflake）横向比较 Hive、JDBC、Nessie、Polaris 选型；Google 的 Sung Yun（Iceberg 与 Polaris PMC）主张表格式、catalog、策略引擎解耦演进。</p>
+<p>​</p>
+<p><strong>主题五：生产案例</strong>：Akamai 的 Egnatia 平台带来七位数年度节省（含安全遥测迁离 Splunk）；OpenAI 超大规模湖仓上运行 Spark 并用 AI 加速故障诊断；Datadog 分享多云多引擎湖仓的监控与告警分级。</p>
+<p>​</p>
+<p><strong>反方观点</strong>：Vakamo 的 Viktor Kessler 质问“我们忘了湖吗”——多数数据是非结构化的、无治理地躺在对象存储里，呼吁建立非结构化数据的开放规范与社区。</p>
+<p>​</p>
+<p><strong>闭幕面板</strong>：Ryan Blue 主持 Spark/Arrow/Iceberg/Polaris 四方维护者对谈尚未解决的格式、catalog 与计算难题。</p>
+<p>​</p>
+<h2>趋势与关联</h2>
+<p>​</p>
+<p><strong>素材仅 1 条，不存在跨报道合并或冲突校验的空间；以下关联在素材内部与逻辑推断层面展开（超出素材的判断已标注）。</strong></p>
+<p>​</p>
+<p>1. <strong>V4 的两条演进线汇聚于同一目标</strong>。写路径（废除 equality deletes + deletion vectors + key lookup index）与读路径（column updates、向量类型）共同服务于“高频行级更新 + 超宽表读取”的组合负载。行级变更贯穿全场成为压力点，说明社区已将 upsert 经济学列为第一优先。</p>
+<p>​</p>
+<p>2. <strong>Catalog 从元数据服务升格为控制平面与治理平面</strong>。REST 协议持续演进、Polaris 多表事务 PoC、三层解耦治理设计叠加指向：湖仓的权力中枢正在向 catalog 层上移，这也是 Snowflake、Google、Cloudera 集中投入的方向（竞争动机为分析推断，素材未直接陈述）。</p>
+<p>​</p>
+<p>3. <strong>“开放”与“大厂深度介入”并行不悖</strong>。演讲者横跨 Snowflake、Microsoft、Google、LinkedIn、OpenAI、Akamai、Datadog 等——开放标准已成大厂竞技场，社区投票成为技术路线的裁决机制。这既降低锁定风险，也引入路线反复的可能。</p>
+<p>​</p>
+<p>4. <strong>结构化与非结构化的治理代差被显性化</strong>。Kessler 是全场唯一质疑结构化路线的声音，但其时点（AI Agent 开始直接读取原始文件）使缺口从理论问题变为现实问题。“Beyond Tables”方向的演讲（Doris 多模态分析、Ossie 语义互操作）佐证社区已在向表外延伸。</p>
+<p>​</p>
+<h2>对我们的影响</h2>
+<p>​</p>
+<p>（结合兴趣画像：数据处理权重 0.6，按对数据处理技术栈的直接影响排序）</p>
+<p>​</p>
+<p>1. <strong>CDC/流式摄取管道需预研 V4 迁移</strong>。equality deletes 禁写是硬性方向变化，若我方写入链路依赖该机制（各引擎适配情况素材未覆盖），需评估向 deletion vectors 的迁移成本，并跟踪 key lookup index 落地节奏。</p>
+<p>​</p>
+<p>2. <strong>LinkedIn 运维模板可直接借鉴</strong>：小时级 compaction、日级预算式 compaction、周级源端对账、branch 上零停机 re-bootstrap、主键 bucketing + storage-partition join（降本 80%+）。这是经生产验证的组合拳，比选型结论更具即时参考价值。</p>
+<p>​</p>
+<p>3. <strong>ML/特征工程的宽表成本将改善但未到兑现期</strong>。column updates 落地前，重写单个 embedding 列仍需重写全行；高频整列更新的特征管道短期仍需在应用层做列拆分或物化缓解。</p>
+<p>​</p>
+<p>4. <strong>血缘取决于写入器，选型必须前置确认</strong>。V3 row IDs/sequence numbers 只在写入器实现时才产生血缘价值，是易踩的隐性约束；数据治理为硬需求时应将写入器兼容矩阵纳入评估表。</p>
+<p>​</p>
+<p>5. <strong>Catalog 选型进入多选项博弈期</strong>。Hive/JDBC/Nessie/Polaris 并存、REST 成为协议基线提升了可替换性，但多表事务等新能力（目前仅 Polaris 有 PoC）可能造成短期功能分叉。</p>
+<p>​</p>
+<p>6. <strong>安全遥测/日志成本优化有实证路径</strong>。Akamai 迁离 Splunk 实现七位数年度节省，是可直接对标的同类迁移案例。</p>
+<p>​</p>
+<h2>风险与变数</h2>
+<p>​</p>
+<p>1. <strong>时间表高度不确定</strong>：key lookup index 在 spec 评审、reader PR 在评审中、column families“更远”、多表事务仅为“早期 PoC”——素材未提供任何落地时间表，V4 完整能力兑现可能显著晚于预期（推断）。</p>
+<p>2. <strong>社区投票可逆</strong>：废除 equality deletes 本身是投票结果；存量 equality delete 文件的读取兼容义务如何界定，素材未覆盖，V4 定稿前路线仍有反复空间。</p>
+<p>3. <strong>写入器/引擎碎片化</strong>：deletion vectors、column updates 等能力分散在 Spark、Parquet 等独立 PR 中，“格式先行、引擎跟进”的时间差内会出现多引擎能力不对齐，一致性维护成本上升。</p>
+<p>4. <strong>单信源限制</strong>：本分析基于单一转载来源，26 场演讲未逐场核验；厂商降本数字（LinkedIn 80%、Akamai 七位数）均为自述口径，无独立验证。</p>
+<p>5. <strong>非结构化规范停留在呼吁阶段</strong>：Kessler 提议后是否出现提案或社区，素材未覆盖任何后续动作；若 Agent 直读对象存储成为主流，治理缺口可能转化为合规与安全风险。</p>
+<p>​</p>
+<h2>值得继续跟踪</h2>
+<p>​</p>
+<p>1. <strong>Iceberg V4 spec 投票与评审进展</strong>：key lookup index、定长向量类型、column updates 的 Spark/Parquet reader PR 合入时间；column families 设计文档是否出现。</p>
+<p>2. <strong>equality deletes 退役路线</strong>：V4 禁写后存量文件的读取兼容义务，及各写入引擎对 deletion vectors 的适配时间点。</p>
+<p>3. <strong>Polaris 多表事务从 PoC 到 spec 的路径</strong>，Nessie 等是否跟进同类能力，REST catalog 协议是否将事务纳入标准。</p>
+<p>4. <strong>非结构化数据开放规范的后续</strong>：Kessler 呼吁之后是否出现实际的 mailing list、提案或新项目（“对文件做表格式为表做过的事”）。</p>
+<p>5. <strong>&quot;Beyond Tables&quot; 系列的实际成熟度</strong>：Doris 多模态分析、Ossie 语义互操作及原文末尾被截断的 Apache P 开头项目（疑为 Paimon，素材截断无法确认），用于判断湖仓向多模态/语义层延伸的真实进度。</p></body></html>

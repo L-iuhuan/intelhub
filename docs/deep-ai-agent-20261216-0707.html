@@ -1,0 +1,91 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>深度分析 · AI/Agent 技术动态 · 20261216-0707</title>
+<style>body{max-width:720px;margin:0 auto;padding:16px;font-family:system-ui,'Microsoft YaHei',sans-serif;line-height:1.7;color:#111827;background:#f8f9fa}h1{font-size:1.2em}a{color:#4f46e5}</style>
+</head><body><h1>深度分析 · AI/Agent 技术动态 · 20261216-0707</h1><p><a href="index.html">← 返回列表</a></p><h1>AI/Agent 技术动态深度分析（截至 2026-12-16）</h1>
+<p>​</p>
+<h2>核心结论</h2>
+<p>​</p>
+<p>1. <strong>桌面端正式成为 Agent 主战场，四大厂商在 48 小时内密集落子。</strong> 谷歌将 macOS 版 Gemini「电脑操作」功能免费开放（12/15-16）；OpenAI 同期公布 GPT-6.1 驱动的 Skydive 计划；Anthropic 为 Claude Code 增加语音对话（测试版）；Meta 上线 Muse 的 Windows 原生客户端。竞争焦点已从“模型能力”转移到<strong>本地设备操作权限的获取与交互形态的创新</strong>。</p>
+<p>​</p>
+<p>2. <strong>谷歌正在搭建“生成 + 决策”双层技术栈。</strong> Gemini Decision 2（非生成式决策模型：$0.10/1M 输入 token、零输出 token 费、120-170ms 端到端延迟、256K 上下文）上线一个月已被调用超 <strong>300 亿次决策</strong>；其核心卖点之一是“agent 在点击前校验屏幕状态”——与同周免费开放的 computer use 形成直接的产业闭环。</p>
+<p>​</p>
+<p>3. <strong>商业模式出现明显剪刀差：消费端免费换规模，开发端开始提价。</strong> computer use 从订阅专属降为免费；同期 Gemini 4 缓存写入自 2027/1/12 起按基础输入 1.25 倍计价。这印证了第 5 条素材（“AI 曾经很便宜，直到我们离不开它”）的核心论断：<strong>依赖一旦形成，定价权即发生转移</strong>。</p>
+<p>​</p>
+<p>4. <strong>Agent 的隐私与监管风险已从担忧变为现实案件。</strong> 佛罗里达州就 Muse 涉嫌未经许可访问用户短信启动调查；美国家长起诉谷歌要求禁止 Gemini 强制进入课堂。Agent 获得的本地权限越深，合规与舆论风险敞口越大。</p>
+<p>​</p>
+<p>---</p>
+<p>​</p>
+<h2>事件全景</h2>
+<p>​</p>
+<p><strong>① 桌面 Agent 竞赛（本周核心事件群）</strong></p>
+<p>​</p>
+<p>| 厂商 | 事件 | 时间 | 关键细节 |</p>
+<p>|---|---|---|---|</p>
+<p>| Google | Gemini macOS「电脑操作」免费开放 | 12/16 报道 | 上月仅限 AI Plus/Pro/Ultra 订阅用户；现向美、印、日、韩 18 岁以上个人账户免费开放（英文版）；后台窗口运行、聊天界面实时预览 |</p>
+<p>| OpenAI | ChatGPT macOS「Skydive」更新 | 12/15（素材中&quot;昨天&quot;） | GPT-6.1 驱动；<strong>解读屏幕实时视频流而非依赖截图</strong>，官方声称执行桌面任务“速度比人类还快” |</p>
+<p>| Anthropic | Claude Code 语音对话功能 | 12/16 报道 | 网页版+桌面版，测试版，面向 Pro/Max/Ultra/Team 套餐 |</p>
+<p>| Meta | Muse Windows 原生客户端 | 12/16 报道 | 微软商店分发，完整原生应用（非 PWA），同时支持 x64/ARM64；PC 操作权限为可选授予 |</p>
+<p>​</p>
+<p>Google 侧配套更新：Gemini 应用支持聊天内创建文件、实时编辑 Docs/Sheets、并排预览，并直连苹果邮件/备忘录/提醒事项/日历/信息；Windows 版新增本地文件夹连接、屏幕共享、Alt+G 悬浮迷你聊天窗。</p>
+<p>​</p>
+<p><strong>② 谷歌模型发布潮</strong></p>
+<p>​</p>
+<li><strong>Gemini Decision 2</strong>（官方博客，12/15）：在 Artificial Analysis Decision Index 上以 79 分并列榜首（较上代提升 13 分）。定位为“决策模型”——输入文本/图像/音频/视频/PDF 加固定问题集，<strong>一步直接返回各选项概率分数</strong>，可对单一输入并发数百个是非题/选择题/评分题。最大增益领域：多步推理、256K 长上下文评估、rubric 评分、多语言、原生多模态。已在 AI Studio 及 Gemini for business 公开预览。</li>
+<li><strong>Lyria 4</strong>（12/16）：音乐生成模型，最长 5 分钟音频；DeepMind 将其与 Nano Banana 3（图像）并列，主打指令遵循与迭代编辑，支持上传文件与生成内容融合；生成前会预先规划节拍、主歌、乐器编排与整体风格。</li>
+<p>​</p>
+<p><strong>③ Meta Muse 生态扩张（从关联报道拼出的时间线）</strong></p>
+<p>​</p>
+<p>Muse 于约 9 月正式上线（Mac 版在上线一周多后即发布）→ 10 月披露<strong>超 1000 万人创建 Muse 智能体</strong>、承诺 Windows 版 → 12/16 Windows 版落地。配套动态：Muse 登陆香港（合作方含 Keeta、Klook）；接入苹果 CarPlay（暂无语音唤醒）；发布 Muse Ember 1.1（商业任务能力提升、成本降 30%）；与英伟达合作将 Muse Spark Open 预训练提速 4 倍（其中一半来自软件优化）；与极星汽车合作试驾预约。Muse 上线后，OpenAI、Anthropic、谷歌相继高调跟进 agent 计划，目前四家均已有 Windows 桌面应用。</p>
+<p>​</p>
+<p><strong>④ 观点与方法论</strong></p>
+<p>​</p>
+<li>thepricer.org 文章探讨 AI 定价权随依赖度上升而转移（HN 热度低，仅 5 分 2 评论，属早期讨论信号）。</li>
+<li>dev.to 工程实践文章：长 AI 对话包含多主题，对话级分类不足，需独立切分（不依赖语义分割）——反映 agent 长对话数据管理开始成为真实工程痛点。</li>
+<p>​</p>
+<p>---</p>
+<p>​</p>
+<h2>趋势与关联</h2>
+<p>​</p>
+<p><strong>关联一：Decision 模型是 computer use 的“安全验证层”，谷歌在下一盘全栈棋。</strong> Decision 2 官方列出的实践场景之一是“更强的视觉接地与视频理解，允许 <strong>agent 在点击前验证屏幕状态</strong>、直接给视频帧打分”。这不是巧合：computer use（执行）+ Decision（毫秒级校验）构成“行动-验证”回路，恰好对冲 agent 误操作这一最大可靠性短板。而 OpenAI Skydive 的差异化路径是<strong>用实时视频流替代截图</strong>——两家在用不同技术路线解决同一个问题：agent 感知与操作的可靠性。这预示 2027 年 agent 竞赛的评价维度将从“能不能做”转向“做错率多低”。</p>
+<p>​</p>
+<p><strong>关联二：免费开放与 API 提价同时发生，是平台战略而非让利。</strong> computer use 从付费订阅专属（上月）到免费（本月）仅隔约一个月，且 Gemini for business 中 Decision 2 仅处公开预览——消费端免费入口做大规模，企业/开发者端（Decisions API、Gemini 4 缓存写入 1.25 倍计价）承担变现。叠加 thepricer 文章的论点，可以推断：<strong>厂商正在用免费 agent 入口制造组织级依赖，之后再收紧商业条款</strong>。对企业用户而言，当前的低价/免费窗口期具有战略意义。</p>
+<p>​</p>
+<p><strong>关联三：交互形态全面“口语化、常驻化、多入口化”。</strong> Claude Code 加语音（编程场景语音化）；Gemini Windows 的 Alt+G 悬浮窗（随时唤起）；Muse 进 CarPlay（车载场景）。Agent 入口正从“打开一个网站/应用”演变为<strong>操作系统级的常驻存在</strong>。Meta 用原生应用（非 PWA、双架构）而非 Web 壳的做法，说明各家都在为更深的系统权限做工程铺垫。</p>
+<p>​</p>
+<p><strong>关联四：非生成式推理成为新品类，且已被验证有需求。</strong> Decisions API 上线一个月 300 亿次调用，说明市场存在大量“打分/判断/校验”类需求，此前只能用生成模型低效覆盖。$0 输出 token 的计价结构意味着成本只随输入规模线性增长——对风控、合规审查、agent 护栏等批量判定场景是数量级的成本优势。</p>
+<p>​</p>
+<p><strong>关联五：多模态纵深继续推进但重心分化。</strong> Lyria 4（音乐）与 Decision 2（原生多模态判别）同日发布，前者面向创作（大众接受度存疑，素材原文直言“大众对 AI 音乐的反应并不怎么友好”），后者面向基础设施——判别类多模态的商业确定性显著高于生成类。</p>
+<p>​</p>
+<p>---</p>
+<p>​</p>
+<h2>对我们的影响</h2>
+<p>​</p>
+<p>1. <strong>若在选型/采购 agent 工具：免费窗口期应立即利用但避免单一绑定。</strong> Google computer use 已免费（美印日韩），Muse、Claude Code 语音均可低成本试用；但鉴于 Gemini 4 缓存写入已提价 25%，应预判 <strong>6-12 个月内 agent 类 API 全面涨价</strong>，合同/架构上保留多供应商切换能力（四家均有桌面端，迁移成本主要在数据与工作流沉淀）。</p>
+<p>​</p>
+<p>2. <strong>若在自研 agent：把“验证层”纳入架构设计。</strong> Decision 2 的“点击前校验屏幕状态”模式可直接借鉴——用廉价、低延迟的判定模型给昂贵、高风险的生成式 agent 做护栏，成本结构（输入计价、零输出费、毫秒级延迟）适合高频调用。同时注意 OpenAI 的视频流路线，截图式感知可能在未来一年被替代。</p>
+<p>​</p>
+<p>3. <strong>若在组织内部推广 AI：桌面 agent 的权限授予需建立分级审批。</strong> Muse 的“PC 操作权限”是可选项、佛罗里达州调查直指短信访问授权问题——员工随手授予 agent 全盘权限，等于把企业数据合规风险交给第三方。</p>
+<p>​</p>
+<p>4. <strong>若做数据/知识产品：长对话切分是涌现的真实需求。</strong> dev.to 文章显示，agent 长对话的检索、分类、归档已无法用对话级标签解决，对话内分块技术将成为 agent 数据基础设施的一环。</p>
+<p>​</p>
+<p>5. <strong>战略层面：关注“依赖形成—提价”的周期律。</strong> 侧栏信息显示 DeepSeek 拟以 2500 亿美元估值冲刺科创板、Anthropic 股价创收盘新高（素材未提供细节，仅作背景参考）——资本市场已在为“AI 依赖货币化”定价。</p>
+<p>​</p>
+<p>---</p>
+<p>​</p>
+<h2>风险与变数</h2>
+<p>​</p>
+<li><strong>隐私与法律风险已经兑现</strong>：佛州调查 Muse 短信访问；家长诉讼谷歌、政界批评“不用 Gemini 就不能用搜索”的学校政策。computer use 类功能天然涉及屏幕内容捕获与本地操作，<strong>随时可能触发监管收紧</strong>，且 jurisdictions 之间标准不一（谷歌目前仅在四个国家免费开放，暗示其在做合规分区域推进）。</li>
+<li><strong>技术路线之争未定</strong>：截图派 vs 视频流派（Skydive）孰优孰劣缺乏独立评测数据；OpenAI“比人类还快”为厂商自述，未经第三方验证。</li>
+<li><strong>定价单方面变动</strong>：Gemini 4 缓存写入提价通知仅提前约一个月（12/16 宣布、1/12 生效），说明头部厂商有能力且愿意在短期内改变商业条款，成本模型需预留波动缓冲。</li>
+<li><strong>可靠性数据缺失</strong>：素材中没有任何 agent 任务成功率、误操作率的量化数据；Muse“1000 万人创建智能体”是创建量而非活跃/留存数据。</li>
+<li><strong>AI 音乐等生成内容的社会接受度</strong>仍是变数（素材原文直言反响不佳），相关商业化节奏可能低于预期。</li>
+<p>​</p>
+<p>---</p>
+<p>​</p>
+<h2>值得继续跟踪</h2>
+<p>​</p>
+<p>1. <strong>OpenAI Skydive 的第三方实测数据</strong>：视频流式桌面操作相对截图方案的成功率/延迟/成本对比何时出现独立评测？这将决定 2027 年 agent 感知层的技术标准归属。</p>
+<p>2. <strong>Gemini Decision 2 的 API 调用量与定价演变</strong>：300 亿次/月的增速是否持续？$0.10/1M 的价格能维持多久？Decision Index 上与竞品（是否有 OpenAI/Anthropic 对标决策模型？素材未覆盖）的分差是否拉开？</p>
+<p>3. <strong>佛罗里达州对 Muse 短信访问调查的走向</strong>：是否引发其他州跟进或联邦层面立法？这将直接约束所有桌面 agent 的权限设计边界。</p>
+<p>4. <strong>谷歌教育场景诉讼与学校账户政策的进展</strong>：如果判定 Gemini 强制进课堂违法，是否影响谷歌在 gen-AI 免费策略上的整体激进程度？</p>
+<p>5. <strong>Gemini 4 缓存写入提价（2027/1/12 生效）后的市场反应</strong>：是否有客户迁移迹象？其他厂商是否跟随提价——这是验证“依赖形成后定价权转移”假设的第一个可观测案例。</p></body></html>
