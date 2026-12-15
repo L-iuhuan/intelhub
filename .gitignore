@@ -1,12 +1,8 @@
-# 环境与本地状态
+# 环境与本地状态（data/ 全部本地化：运行日志/状态/用量/调优不入库）
 .venv/
 __pycache__/
 *.pyc
 .env
-data/raw/
-data/state.json
-data/usage.json
-data/push_log.txt
-data/editor_audit.jsonl
-data/tuning.yaml
+data/
+docs/data/state.json
 .pytest_cache/

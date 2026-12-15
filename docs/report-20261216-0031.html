@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-16 00:31</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-16 00:31 · 共 36 条 · 6 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>semiconductor<span class="count">5 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">据报道英伟达暂停向中国发货部分 AI 芯片</a>    <span class="score score-high">87</span>
+  </div>
+<p class="summary">消息人士称，英伟达正在暂停多款 AI 芯片向中国的出货，尽管按照美国现行出口管制法规，这些芯片在技术上是允许对华销售的。此举可能对 AI 芯片供应链和在华业务产生影响。</p><p class="why">直接命中半导体与 AI 两大核心画像，涉及供应链与出口管制的格局级动态</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">英伟达</span><span class="chip">AI 芯片</span><span class="chip">出口管制</span><span class="chip">供应链</span><span class="chip">中国</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.leiphone.com/category/chips/qOp9VxiiRLgzAZ1m.html">AI推高存储需求，2027年为何内存紧缺、闪存却可能过剩？</a>    <span class="score score-mid">63</span>
+  </div>
+<p class="summary">文章探讨AI对存储产业的影响，分析2027年内存可能紧缺而闪存可能过剩的供需格局。原摘要仅给出标题与作者信息，具体论证内容未提供。</p><p class="why">AI驱动的存储供需分析，命中半导体供应链主题，但摘要内容不足，评分偏保守。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">存储芯片</span><span class="chip">内存</span><span class="chip">闪存</span><span class="chip">AI算力</span><span class="chip">供需分析</span><span class="chip chip-src">leiphone</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612153956148998.html">GE航空航天拟投资3.5亿美元在俄亥俄州建设新设施</a>    <span class="score score-mid">40</span>
+  </div>
+<p class="summary">GE航空航天计划投资3.5亿美元，在美国俄亥俄州西南部建设一座新设施。</p><p class="why">低相关性，海外工业投资动态，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">GE航空航天</span><span class="chip">投资</span><span class="chip">制造业</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.leiphone.com/category/industrynews/KxEeMYxeMWwQcFf5.html">超60项配置升级，问界新M7正式上市</a>    <span class="score score-mid">40</span>
+  </div>
+<p class="summary">2026年12月15日，问界新M7正式上市。新车提供增程与纯电双动力、五座与六座布局，采用整车一体架构设计，以超60项配置升级实现全面焕新。</p><p class="why">低相关性，仅属消费电子产业边缘动态，备查。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">问界M7</span><span class="chip">新车上市</span><span class="chip">消费电子</span><span class="chip">新能源车</span><span class="chip chip-src">leiphone</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/">Kara 融资820万美元，用实验室培育钻石为 AI 芯片散热</a>    <span class="score score-low">30</span>
+  </div>
+<p class="summary">创业公司 Kara 完成820万美元融资，专注用实验室培育的钻石为 AI 芯片散热。摘要指出 AI 芯片散热已成为行业最顽固、最昂贵的瓶颈之一。</p><p class="why">发布时间超出本期时间窗，低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Kara</span><span class="chip">AI芯片</span><span class="chip">散热</span><span class="chip">金刚石</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>ai-agent<span class="count">7 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/">英国竞争与市场管理局要求 WhatsApp 向其他 AI Agent 开放</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">英国 CMA 裁定，在调查继续期间，Meta 必须允许竞争对手的 AI Agent 接入 WhatsApp。此前 Meta 曾封禁 Instinct 的接入，此举被视为对平台开放性的重要监管干预。</p><p class="why">直接涉及 AI Agent 生态开放与监管，是 Agent 领域的标志性监管事件</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">WhatsApp</span><span class="chip">Meta</span><span class="chip">AI Agent</span><span class="chip">CMA</span><span class="chip">反垄断</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/">免费版 Gemini Agent 今日开始在 Gemini 应用中推出</a>    <span class="score score-low">39</span>
+  </div>
+<p class="summary">谷歌的免费 Gemini Agent 开始在 Gemini 应用中上线，可在移动端、网页端、macOS 与 Windows 间保持单一连续对话，跨设备无缝使用。</p><p class="why">命中AI/Agent主题，但发布超出时间窗，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Gemini Agent</span><span class="chip">Google</span><span class="chip">AI助手</span><span class="chip">跨设备</span><span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefsxf2112331.shtml">OpenAI阿尔特曼、布罗克曼赴华盛顿，试图影响美国AI监管立法进程</a>    <span class="score score-low">36</span>
+  </div>
+<p class="summary">OpenAI首席执行官山姆·阿尔特曼与总裁格雷格·布罗克曼将于周二在华盛顿会见国会议员及特朗普政府官员，试图影响美国人工智能监管立法进程。OpenAI发言人证实了此次行程。</p><p class="why">内容与AI主题高度相关，但发布日期无效（时间戳1970年），按窗外条目处理。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">OpenAI</span><span class="chip">Altman</span><span class="chip">AI监管</span><span class="chip">立法</span><span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">OpenAI 的 Skydive 提供高速语音控制电脑能力</a>    <span class="score score-low">35</span>
+  </div>
+<p class="summary">OpenAI 推出 Skydive，用户可通过语音直接与 OpenAI 的模型对话，从而控制自己的电脑。该功能属于语音驱动的计算机操作（computer use）方向。</p><p class="why">发布时间超出本期时间窗，低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">OpenAI</span><span class="chip">Skydive</span><span class="chip">语音交互</span><span class="chip">computer use</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">Perplexity 以350亿美元估值完成融资，Nvidia 参投</a>    <span class="score score-low">34</span>
+  </div>
+<p class="summary">Perplexity 完成新一轮融资，估值达350亿美元，Nvidia 参与投资。摘要称其向企业级 AI 的转型正在见效。该条目为 AI 搜索与企业服务领域的重大融资事件。</p><p class="why">发布时间超出本期时间窗，低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Perplexity</span><span class="chip">融资</span><span class="chip">Nvidia</span><span class="chip">企业AI</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefsxh7333965.shtml">韩国AI高考数学得22分，李在明回应：刚出生的孩子比不了哈佛学生</a>    <span class="score score-low">30</span>
+  </div>
+<p class="summary">韩国总统李在明宣布自主研发人工智能模型「全民AI」正式上线。针对网友辣评「韩国AI参加高考数学只得了22分」，李在明在社交平台X上发文回应称「刚出生的孩子比不了哈佛学生」。</p><p class="why">内容涉及国产大模型动态，但发布日期无效（时间戳1970年），按窗外条目处理。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">韩国</span><span class="chip">全民AI</span><span class="chip">大模型</span><span class="chip">高考</span><span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.leiphone.com/category/industrynews/mxo4OXDdA3SghhmE.html">碳硅道统｜全维推演（18）：有生于无——有限智能的显化与碳硅共生终极推演</a>    <span class="score score-low">28</span>
+  </div>
+<p class="summary">文章将古代东西方关于「有」与「无」的思辨与现代粒子物理、量子场论及大模型、碳硅混合系统联系起来，批判「东方古智慧证明现代物理」和东西方简单二分两类误区，提出「有生于无」是面向有限信息系统的元认知启发框架，适用于碳基与硅基心智。</p><p class="why">低相关性，偏哲学思辨，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">AI哲学</span><span class="chip">元认知</span><span class="chip">碳硅文明</span><span class="chip chip-src">leiphone</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">10 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956155913.html">摩根大通下调明年末标普500目标位至7700点，创华尔街最低</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">摩根大通策略师团队在客户报告中将标普500指数2027年底目标位从8200点大幅下调至7700点，为华尔街主要机构中最低预测，反映对美股前景趋于谨慎。</p><p class="why">头部机构美股目标位下调直接关系美股行情判断，命中财经宏观核心关注。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">摩根大通</span><span class="chip">标普500</span><span class="chip">美股</span><span class="chip">策略预测</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956156020.html">伊朗或渐进式反制，美或继续加压，双方误判窗口显著收窄</a>    <span class="score score-mid">68</span>
+  </div>
+<p class="summary">伊朗最高国家安全委员会秘书雷扎伊表示，伊朗武装部队总参谋部已下达指令，一旦美国海军舰艇靠近至一定距离内将实施打击，以突破美国海上封锁，地区紧张局势升级风险加大。</p><p class="why">地缘冲突对宏观与市场情绪有实质影响，值得财经关注者留意。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">地缘政治</span><span class="chip">伊朗</span><span class="chip">美国</span><span class="chip">军事冲突</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612153956151965.html">道指年内转跌</a>    <span class="score score-mid">65</span>
+  </div>
+<p class="summary">道琼斯指数跌破去年年底收盘位，年内表现转跌。截至目前，道指跌0.96%，标普500指数跌0.48%，纳斯达克综合指数跌0.02%。</p><p class="why">美股年内转跌属于行情关键节点，符合财经宏观画像</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">美股</span><span class="chip">道琼斯</span><span class="chip">行情</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/">大都会人寿确认 11 月网络攻击导致数据泄露</a>    <span class="score score-mid">42</span>
+  </div>
+<p class="summary">全球拥有超过 1 亿客户的大型福利保险机构 MetLife 确认，在 11 月遭受网络攻击后发生数据泄露事件，成为最新一家被黑客攻击的金融服务公司。事件细节与影响范围尚待披露。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">MetLife</span><span class="chip">数据泄露</span><span class="chip">网络安全</span><span class="chip">金融服务</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（6 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612153956145313.html">美股三大指数均转跌</a>    <span class="score score-mid">63</span>
+  </div>
+<p class="summary">美股三大指数均转跌，截至目前，道琼斯指数跌0.76%，标普500指数跌0.36%，纳斯达克综合指数跌0.02%。</p><p class="why">与道指年内转跌为同一事件，美股行情符合财经宏观画像</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">美股</span><span class="chip">三大指数</span><span class="chip">行情</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956154117.html">意大利国铁拟未来十年投资2000亿欧元升级基建与物流</a>    <span class="score score-mid">49</span>
+  </div>
+<p class="summary">据报道，意大利国营铁路公司Ferrovie dello Stato Italiane计划在下一个十年投资2000亿欧元（约2150亿美元），用于改善基础设施和物流，并强化其在欧洲铁路市场的地位。</p><p class="why">欧洲大型基建投资计划对宏观投资面有参考价值，相关性中等。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">意大利国铁</span><span class="chip">基建投资</span><span class="chip">欧洲铁路</span><span class="chip">物流</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956156925.html">空客将在北卡罗来纳州大规模扩建以提高美国机身产量</a>    <span class="score score-low">40</span>
+  </div>
+<p class="summary">据报道，空客计划通过在美国北卡罗来纳州进行大规模扩建，提升其在美国本土的机身产量。</p><p class="why">涉及制造业供应链投资动态，与财经宏观主题略沾边，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">空客</span><span class="chip">航空制造</span><span class="chip">美国扩产</span><span class="chip">北卡罗来纳</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956152958.html">晨光电缆：拟1000万至2000万元回购股份</a>    <span class="score score-low">35</span>
+  </div>
+<p class="summary">晨光电缆公告，拟以集中竞价方式回购股份，回购资金总额不少于1000万元、不超过2000万元，回购价格不超过9.00元/股，回购期限自董事会审议通过之日起不超过3个月。</p><p class="why">小额常规回购公告，财经画像弱相关，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">晨光电缆</span><span class="chip">股份回购</span><span class="chip">A股公告</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612153956143779.html">印度钢铁企业Chandan Steel拟IPO募资最多53亿卢比</a>    <span class="score score-low">31</span>
+  </div>
+<p class="summary">印度钢铁企业Chandan Steel计划通过IPO发行新股，募资最多53亿卢比。</p><p class="why">低相关性，海外中小企业IPO动态，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">IPO</span><span class="chip">Chandan Steel</span><span class="chip">印度</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612153956148564.html">标普将英国FirstGroup评级展望调整为正面并确认其BBB长期信用评级</a>    <span class="score score-low">30</span>
+  </div>
+<p class="summary">标普将英国交通运输集团FirstGroup的评级展望调整为正面，并确认其BBB长期信用评级。</p><p class="why">低相关性，海外个案评级调整，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">标普评级</span><span class="chip">FirstGroup</span><span class="chip">信用评级</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612153956149855.html">习近平出席二十国集团领导人第二十一次峰会第二阶段会议</a>    <span class="score score-mid">63</span>
+  </div>
+<p class="summary">当地时间12月15日上午，国家主席习近平在美国迈阿密出席二十国集团领导人第二十一次峰会第二阶段会议。</p><p class="why">G20峰会为宏观政策级事件，与宏观及社会政策画像相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">G20峰会</span><span class="chip">习近平</span><span class="chip">外交</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494878.html">国务院印发《关于开展第四次全国农业普查的通知》</a>    <span class="score score-low">28</span>
+  </div>
+<p class="summary">国务院决定于2026年开展第四次全国农业普查，普查对象包括农村住户、农业生产经营单位、村民委员会、乡镇人民政府等，内容涵盖农业生产条件、粮食和大食物生产、农业新质生产力、乡村发展等，标准时点为2026年12月31日24时。</p><p class="why">低相关性，发布日期超出时间窗，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">农业普查</span><span class="chip">国务院</span><span class="chip">国情国力调查</span><span class="chip chip-src">people</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html">景烁科技 CEO 霍达：文远知行 001 号员工带队，做懂模型的数据基础设施商</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">文远知行 001 号员工霍达创立景烁科技，定位「懂模型的数据基础设施商」。其团队近十年为文远知行 Robotaxi 等业务建设覆盖数据采集、处理、训练、仿真与评测的基础设施，支撑模型快速迭代。文章回顾霍达从诺基亚研究院到自动驾驶领域的职业经历及数据平台建设理念。</p><p class="why">面向 AI 模型的数据工程与基础设施建设实践，同时命中数据处理与 AI 两个画像主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">景烁科技</span><span class="chip">文远知行</span><span class="chip">数据基础设施</span><span class="chip">自动驾驶</span><span class="chip">霍达</span><span class="chip chip-src">leiphone</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">11 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.leiphone.com/category/zaobao/y9P66D54YDPdvSsO.html">贾跃亭放弃造车；豆包手机下线智能体服务；大众在印度面临80亿追税</a>    <span class="score score-mid">54</span>
+  </div>
+<p class="summary">本条为科技要闻汇总：贾跃亭宣布放弃造车，12年烧掉近40亿美元但交付不足20辆；豆包手机官宣下线智能体服务并给出补偿方案回应；大众汽车在印度申诉被法院驳回，面临80亿追税；另提及特斯拉官网FSD订阅相关动态。</p><p class="why">含豆包智能体下线等AI动态及科技产业要闻，但主题分散，仅部分相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">豆包</span><span class="chip">智能体</span><span class="chip">FF法拉第</span><span class="chip">大众汽车</span><span class="chip">要闻汇总</span><span class="chip chip-src">leiphone</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/">Shine Fusion 融资超 3 亿美元，走非主流聚变发电路线</a>    <span class="score score-low">38</span>
+  </div>
+<p class="summary">Shine Fusion 并不打算建造示范性聚变电站，短期内也没有此计划，但投资方仍青睐其独特的聚变能技术路线，公司本轮融资金额超过 3 亿美元。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Shine Fusion</span><span class="chip">核聚变</span><span class="chip">融资</span><span class="chip">能源</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/">苹果扩展 App Store 商业模式：允许开发者提供团体订阅</a>    <span class="score score-low">34</span>
+  </div>
+<p class="summary">苹果推出新的团体购买功能，让开发者可向团体用户提供订阅服务。此举有望帮助苹果将 App Store 的触达范围扩展到个人消费者之外，从而加速其 App Store 营收增长。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">苹果</span><span class="chip">App Store</span><span class="chip">团体订阅</span><span class="chip">商业模式</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/">卫星发射市场出了问题——我们该如何修复？</a>    <span class="score score-low">34</span>
+  </div>
+<p class="summary">文章讨论卫星发射市场的结构性问题：尽管卫星数量过剩，但目前没有其他供应商准备好接替SpaceX的角色，发射能力供给存在明显缺口。</p><p class="why">低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">卫星发射</span><span class="chip">SpaceX</span><span class="chip">航天产业</span><span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956153913.html">青矩技术子公司中标1332万城际铁路造价咨询项目</a>    <span class="score score-low">32</span>
+  </div>
+<p class="summary">青矩技术公告，全资子公司青矩工程顾问中标泉州至厦门至漳州城际铁路R1线系统工程全过程造价咨询服务项目，中标价1332.3384万元（含税）。</p><p class="why">小额企业中标公告，与画像主题无实质关联，低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">青矩技术</span><span class="chip">中标</span><span class="chip">城际铁路</span><span class="chip">造价咨询</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/">北极2026年创纪录绿化，海洋酸化加剧</a>    <span class="score score-low">31</span>
+  </div>
+<p class="summary">报道指出北极地区2026年出现创纪录的植被绿化，同时海洋酸化持续恶化，北太平洋盆地成为首个大范围出现腐蚀性水体条件的洋盆。</p><p class="why">低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">气候变化</span><span class="chip">海洋酸化</span><span class="chip">北极</span><span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612153956148721.html">南非寻求合作伙伴开发3000兆瓦天然气发电项目</a>    <span class="score score-low">31</span>
+  </div>
+<p class="summary">南非正寻求合作伙伴，共同开发一项装机容量达3000兆瓦的天然气发电项目。</p><p class="why">低相关性，海外能源项目动态，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">南非</span><span class="chip">天然气发电</span><span class="chip">能源项目</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/">AI 电力需求持续攀升，Antares Nuclear 五个月内融资9.35亿美元</a>    <span class="score score-low">29</span>
+  </div>
+<p class="summary">核裂变创业公司 Antares Nuclear 宣布完成4.65亿美元 D 轮融资，累计在不到五个月内融资9.35亿美元，计划为美国军方建造小型模块化反应堆，背景是 AI 用电需求持续上升。</p><p class="why">发布时间超出本期时间窗，低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Antares Nuclear</span><span class="chip">核能</span><span class="chip">AI电力</span><span class="chip">融资</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/">AI 秃鹫分食破产公司残骸，吞噬员工数据</a>    <span class="score score-low">29</span>
+  </div>
+<p class="summary">在谷歌准备收购 Spirit 数据之际，有声音敦促 FTC 阻止可疑的破产资产出售，批评 AI 公司在破产交易中获取并利用员工数据的做法。</p><p class="why">涉及AI与数据隐私议题，但发布超出时间窗，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI数据隐私</span><span class="chip">破产出售</span><span class="chip">FTC</span><span class="chip">Google</span><span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956153617.html">视声智能：海外销售约占营收55%</a>    <span class="score score-low">28</span>
+  </div>
+<p class="summary">视声智能表示产品销售面向全球，海外收入占比约55%，其中欧洲占海外市场约一半，并拓展中东、东南亚等新兴市场，以经销商和ODM模式为主；智能中控屏、传感器等产品提升了其KNX领域的海外影响力。</p><p class="why">消费电子沾边但非画像核心，低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">视声智能</span><span class="chip">海外收入</span><span class="chip">KNX</span><span class="chip">智能中控</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（1 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/">亚马逊在节假日前将 30 分钟配送扩展至 300 多个城镇</a>    <span class="score score-low">27</span>
+  </div>
+<p class="summary">零售巨头亚马逊宣布其 30 分钟即时配送服务已覆盖超过 300 个城市和城镇。此外，年底前大多数市场的 Prime 会员订单满 25 美元可免配送费。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">亚马逊</span><span class="chip">即时配送</span><span class="chip">Prime 会员</span><span class="chip">电商</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+  </details>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
