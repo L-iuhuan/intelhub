@@ -85,3 +85,49 @@
 2026-12-16 00:24:51,012 INFO intelhub.push 通道 pushplus 未配置环境变量 PUSHPLUS_TOKEN，跳过
 2026-12-16 00:24:51,012 INFO intelhub.push 通道 dingtalk 未配置环境变量 DINGTALK_WEBHOOK，跳过
 2026-12-16 00:24:51,013 INFO intelhub.push 通道 feishu 未配置环境变量 FEISHU_WEBHOOK，跳过
+2026-12-16 00:26:56,107 INFO intelhub.burn burn 启动：截止 2026-12-16T09:30:00+08:00，间隔 30 分钟，每循环深度分析 3 个主题
+2026-12-16 00:26:57,503 INFO src.sources.apis eastmoney 采集 20 条
+2026-12-16 00:26:57,631 INFO src.sources.apis sina-roll 采集 20 条
+2026-12-16 00:26:58,825 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：冲突发生前，伊朗每天通过海运出口200万桶石油。如今，其出口量已降至零。此外，那些曾经依赖伊朗石油供应的国家，如今已找到了新的石油来源；...》，已跳过
+2026-12-16 00:26:58,826 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《英国石油公司首席执行官：我们希望英国政府能更积极地支持我们在海外开展的工作。》，已跳过
+2026-12-16 00:26:58,826 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：伊朗是一个非常动荡的地方，那里也有一些非常不稳定的人。》，已跳过
+2026-12-16 00:26:58,826 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《》，已跳过
+2026-12-16 00:26:58,826 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《WTI原油和布伦特原油日内走低2.00%，现分别报75.71美元/桶和82.78美元/桶。》，已跳过
+2026-12-16 00:26:58,826 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普：我们对委内瑞拉发生的事情掌控得很好。》，已跳过
+2026-12-16 00:26:58,826 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《据CNBC：空客将通过在北卡罗来纳州大规模扩建，提高其在美国的机身产量。》，已跳过
+2026-12-16 00:26:58,827 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《》，已跳过
+2026-12-16 00:26:58,827 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《<b>WTI原油向下触及76美元/桶，日内跌1.69%；布伦特原油向下触及83美元/桶，日内跌1.74%。</b>》，已跳过
+2026-12-16 00:26:58,827 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国能源部长赖特：目前，阿拉伯湾流出的石油量几乎与危机发生前持平，唯一的例外是伊朗。伊朗的石油出口和石油收入已降至零。》，已跳过
+2026-12-16 00:26:58,828 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《马斯克：感谢欧盟成员国以压倒性多数投票批准特斯拉(TSLA.O)监督版FSD在欧洲落地。》，已跳过
+2026-12-16 00:26:58,828 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《也门政府军：我们在所有战线上对胡塞武装进行了695次打击行动，已消灭313名胡塞武装的领导和成员。》，已跳过
+2026-12-16 00:26:58,828 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《<b>三名安全及港口消息人士透露，伊拉克巴士拉石油港附近一艘正在装载燃油的油轮遭到无人机袭击。</b>》，已跳过
+2026-12-16 00:26:58,829 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《英国石油公司交易主管：英国石油公司拥有并运营六艘航运船舶。》，已跳过
+2026-12-16 00:26:58,829 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《今日重点关注的财经数据与事件：2026年12月16日 周三》，已跳过
+2026-12-16 00:26:58,829 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《道指跌破去年年底收盘位，年内表现转跌。》，已跳过
+2026-12-16 00:26:58,830 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《克里姆林宫发言人佩斯科夫表示，有关换囚的协议谈判非常艰难，基辅方面的“回应也很困难”，需要额外数周时间才能敲定名单。》，已跳过
+2026-12-16 00:26:58,830 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《印美将在贸易协定框架下深化经济安全合作》，已跳过
+2026-12-16 00:26:58,830 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《美国总统特朗普结束讲话。》，已跳过
+2026-12-16 00:26:58,830 WARNING src.sources.rss RSS 源 jin10 存在无 link 条目《习近平出席二十国集团领导人第二十一次峰会第二阶段会议》，已跳过
+2026-12-16 00:26:59,057 INFO src.sources.apis thepaper 采集 25 条
+2026-12-16 00:28:26,156 ERROR src.sources 部分源采集超过 90 秒总闸，未完成源本轮跳过
+2026-12-16 00:28:26,160 INFO intelhub.dedup 去重：551 条输入，471 条新条目
+2026-12-16 00:31:23,810 INFO intelhub.dedup 同事件聚类去重：120 条合并为 118 条
+2026-12-16 00:31:23,847 INFO intelhub.push 通道 pushplus 未配置环境变量 PUSHPLUS_TOKEN，跳过
+2026-12-16 00:31:23,848 INFO intelhub.push 通道 dingtalk 未配置环境变量 DINGTALK_WEBHOOK，跳过
+2026-12-16 00:31:23,848 INFO intelhub.push 通道 feishu 未配置环境变量 FEISHU_WEBHOOK，跳过
+2026-12-16 00:37:34,249 INFO intelhub.run 深度报告已写 deep-ai-agent-20261216-0033.html
+2026-12-16 00:37:34,250 INFO intelhub.run 深度报告已写 deep-semiconductor-20261216-0035.html
+2026-12-16 00:37:34,251 INFO intelhub.run 深度报告已写 deep-finance-macro-20261216-0037.html
+2026-12-16 00:37:34,252 INFO intelhub.burn 第 1 轮完成：采集 551/新增 120/精选 12，本轮累计 prompt=65130 completion=55215 total=120345
+2026-12-16 00:44:13,878 INFO intelhub.burn burn 启动：截止 2026-12-16T09:30:00+08:00，间隔 30 分钟，每循环深度分析 4 个主题
+2026-12-16 00:44:15,110 INFO src.sources.apis eastmoney 采集 20 条
+2026-12-16 00:44:15,218 INFO src.sources.apis sina-roll 采集 20 条
+2026-12-16 00:44:15,229 ERROR src.sources.rss RSS 源 jin10 抓取失败：HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /jin10 (Caused by NameResolutionError("HTTPSConnection(host='rsshub.rssforever.com', port=443): Failed to resolve 'rsshub.rssforever.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-16 00:44:15,417 INFO src.sources.apis thepaper 采集 25 条
+2026-12-16 00:44:50,285 INFO src.sources 本轮采集完成：22 个源，共 581 条
+2026-12-16 00:44:50,288 INFO intelhub.dedup 去重：581 条输入，386 条新条目
+2026-12-16 00:48:31,484 WARNING intelhub.analyze 条目 ef228da08091ed5d 未出现在分析结果中，降级 score=50
+2026-12-16 00:48:51,028 INFO intelhub.dedup 同事件聚类去重：150 条合并为 128 条
+2026-12-16 00:48:51,073 INFO intelhub.push 通道 pushplus 未配置环境变量 PUSHPLUS_TOKEN，跳过
+2026-12-16 00:48:51,073 INFO intelhub.push 通道 dingtalk 未配置环境变量 DINGTALK_WEBHOOK，跳过
+2026-12-16 00:48:51,074 INFO intelhub.push 通道 feishu 未配置环境变量 FEISHU_WEBHOOK，跳过

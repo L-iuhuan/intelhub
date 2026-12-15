@@ -1,0 +1,12 @@
+2026-12-16 00:44:13,878 INFO intelhub.burn burn 启动：截止 2026-12-16T09:30:00+08:00，间隔 30 分钟，每循环深度分析 4 个主题
+2026-12-16 00:44:15,110 INFO src.sources.apis eastmoney 采集 20 条
+2026-12-16 00:44:15,218 INFO src.sources.apis sina-roll 采集 20 条
+2026-12-16 00:44:15,229 ERROR src.sources.rss RSS 源 jin10 抓取失败：HTTPSConnectionPool(host='rsshub.rssforever.com', port=443): Max retries exceeded with url: /jin10 (Caused by NameResolutionError("HTTPSConnection(host='rsshub.rssforever.com', port=443): Failed to resolve 'rsshub.rssforever.com' ([Errno 11001] getaddrinfo failed)"))
+2026-12-16 00:44:15,417 INFO src.sources.apis thepaper 采集 25 条
+2026-12-16 00:44:50,285 INFO src.sources 本轮采集完成：22 个源，共 581 条
+2026-12-16 00:44:50,288 INFO intelhub.dedup 去重：581 条输入，386 条新条目
+2026-12-16 00:48:31,484 WARNING intelhub.analyze 条目 ef228da08091ed5d 未出现在分析结果中，降级 score=50
+2026-12-16 00:48:51,028 INFO intelhub.dedup 同事件聚类去重：150 条合并为 128 条
+2026-12-16 00:48:51,073 INFO intelhub.push 通道 pushplus 未配置环境变量 PUSHPLUS_TOKEN，跳过
+2026-12-16 00:48:51,073 INFO intelhub.push 通道 dingtalk 未配置环境变量 DINGTALK_WEBHOOK，跳过
+2026-12-16 00:48:51,074 INFO intelhub.push 通道 feishu 未配置环境变量 FEISHU_WEBHOOK，跳过
