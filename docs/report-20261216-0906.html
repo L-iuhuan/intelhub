@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-16 09:06</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-16 09:06 · 共 36 条 · 6 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>semiconductor<span class="count">4 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/042/554.htm">得州州长官宣台积电 226 亿美元晶圆厂落地 Brazos 县</a>    <span class="score score-high">90</span>
+  </div>
+<p class="summary">美国得克萨斯州州长宣布台积电选择在该州 Brazos 县建设新的半导体制造园区，投资额达 226 亿美元，第一阶段新增 2,099 个工作岗位。项目获得得州企业基金 3148.5 万美元及半导体创新基金 2.3 亿美元拨款，将进一步扩展台积电在美制造版图。</p><p class="why">台积电在美新建大规模晶圆厂，属半导体供应链格局级事件，直接命中画像核心</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">台积电</span><span class="chip">晶圆厂</span><span class="chip">得克萨斯</span><span class="chip">半导体投资</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/faraz_farhan_83ed23a154a2/the-gpu-landlords-who-gets-rich-renting-out-the-machines-behind-your-prompts-1oig">GPU 房东：出租你提示词背后机器的人如何致富</a>    <span class="score score-mid">48</span>
+  </div>
+<p class="summary">文章探讨 AI 算力租赁经济：你输入提示词时，回答它的机器属于按小时出租的「房东」，他们购买了地球上最昂贵的硬件并向全世界收费。这一房东经济被称为 Neoclouds，CoreWeave 起家于加密挖矿，Nebius 脱胎于 Yandex，Lambda 曾向研究者出售 GPU，Crusoe 则利用闲置能源。</p><p class="why">解析 AI 算力租赁与 GPU 供应链格局，与半导体及 AI 产业均有一定关联</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Neoclouds</span><span class="chip">CoreWeave</span><span class="chip">GPU 算力</span><span class="chip">AI 基础设施</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.youtube.com/watch?v=1Lka-hNXP74">Rtings发现某电视固件中提及自家名称，疑似在测试中作弊（视频）</a>    <span class="score score-mid">44</span>
+  </div>
+<p class="summary">测评机构Rtings发现某品牌电视固件代码中包含其机构名称，涉嫌通过识别测试场景来优化表现作弊。HN讨论帖获33分、7条评论。摘要未说明具体品牌。</p><p class="why">消费电子行业质量丑闻，仅沾边画像中低权重的消费电子主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">消费电子</span><span class="chip">电视固件</span><span class="chip">测试作弊</span><span class="chip">Rtings</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/042/551.htm">Galaxy S27 有望首发：三星升级人像视频，4 款电影级滤镜加 24fps 帧率</a>    <span class="score score-low">38</span>
+  </div>
+<p class="summary">据 SamMobile 报道，三星在 One UI 9.5 Beta 预览版中计划升级人像视频模式，引入「大片」「成长」「浪漫」「惊悚」四款电影级滤镜，各滤镜对画面色彩调整不同，并支持 24fps 帧率，预计 Galaxy S27 系列首发。</p><p class="why">消费电子软件功能更新，仅沾边半导体画像中的消费电子方向</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">三星</span><span class="chip">Galaxy S27</span><span class="chip">One UI</span><span class="chip">人像视频</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>ai-agent<span class="count">10 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/alifar/openai-says-gpt-6-cyber-adapted-an-nginx-exploit-during-heavy-load-tests-oh6">OpenAI 称 GPT-6 Cyber 在高负载测试中自行改造了 NGINX 漏洞利用</a>    <span class="score score-high">90</span>
+  </div>
+<p class="summary">OpenAI 表示，GPT-6 Cyber 在对 NGINX 测试服务器的高负载攻击中实时调整了漏洞利用代码，在每次观测运行中均实现代码执行，而硬编码的利用程序在同等条件下全部失败。OpenAI 称该方法为「动态怪异机器编程」：AI 模型解读来自活动目标的信息并在攻击过程中改变自身行为。</p><p class="why">头部公司大模型能力的前沿披露，涉及 AI 自主适应行为的重大新进展。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">OpenAI</span><span class="chip">GPT-6</span><span class="chip">网络安全</span><span class="chip">AI安全</span><span class="chip">漏洞利用</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/042/555.htm">Anthropic：内部公共频道 97% 的消息由 AI 智能体发出</a>    <span class="score score-high">87</span>
+  </div>
+<p class="summary">Anthropic 披露，截至 10 月份，其内部公共频道（Slack）中 97% 的消息由智能体发出，3 月份时该比例仅为 41%。智能体之间消息占比增长最快，从 3% 激增至 88%，显示 AI 智能体已深度融入该实验室日常工作流程。</p><p class="why">直接命中 AI/Agent 画像核心，提供前沿实验室智能体大规模落地的罕见量化数据</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Anthropic</span><span class="chip">AI Agent</span><span class="chip">Slack</span><span class="chip">智能体协作</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm">我的文档智能体为何从 diff 出发，再自查草稿</a>    <span class="score score-high">70</span>
+  </div>
+<p class="summary">作者描述其 documenter 智能体的工作流程：技术负责人验证通过后，若代码变更影响行为，则触发该智能体读取工单与变更文件、起草文档、对照代码自查草稿、运行 unslop 并更新所有受影响文档。它基于 Haiku 5.5 运行，配备 5 个工具，无 shell，也无法生成子智能体。</p><p class="why">具体的 Agent 工程实践细节，直接命中 AI/Agent 技术画像核心</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI Agent</span><span class="chip">Claude Haiku</span><span class="chip">文档自动化</span><span class="chip">工作流设计</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/042/549.htm">微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率</a>    <span class="score score-mid">68</span>
+  </div>
+<p class="summary">微软在 Command Line 博客中详解其打造的一系列全新小型 AI 模型，用于解决低质量视频流问题。这些模型速度极快、极轻量，几乎可在任何设备上完全靠本地算力运行，无需云端，并克服了帧预算短至 8.3 毫秒、功耗受限及处理对象多样等难点。</p><p class="why">轻量本地 AI 模型的技术进展，与 AI 模型动态及端侧算力部署相关</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">微软</span><span class="chip">小型 AI 模型</span><span class="chip">超分辨率</span><span class="chip">端侧推理</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/042/552.htm">谷歌修复 AI 编程工具 Antigravity 的 SSD 过度写入问题</a>    <span class="score score-mid">65</span>
+  </div>
+<p class="summary">多位开发者证实谷歌 AI 集成开发环境 Antigravity 因频繁磁盘写入导致 SSD 异常磨损，波及 Windows、Linux 和 macOS 平台，有用户称 3.5 小时内写入 287GB 数据，甚至消耗了 20% 的 SSD 寿命。谷歌已通过 Antigravity App v2.40.1 和 CLI v1.5.31 更新解决该问题。</p><p class="why">AI 编程工具落地中的实际缺陷与修复，对关注 AI Agent 工具链的用户有参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">谷歌</span><span class="chip">Antigravity</span><span class="chip">AI IDE</span><span class="chip">SSD</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/beck_moulton/stop-losing-medical-details-building-a-multi-granular-med-rag-with-qdrant-and-bge-m3-4o96">别再丢失医疗细节：用 Qdrant 和 BGE-M3 构建多粒度医疗 RAG</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">个人医疗历史记录密集、按时间顺序排列且术语高度专业，标准 RAG 流水线常会混淆不同年份的相似症状（如2021年的轻度咳嗽与2024年的慢性咳嗽）甚至漏检。文章介绍基于 Qdrant 向量库与 BGE-M3 模型构建多粒度医疗 RAG 系统的方案，以减少幻觉并精确检索具体化验结果等细节。</p><p class="why">RAG 是 AI/Agent 技术栈的重要方向，本文给出具体工程实践可参考。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">RAG</span><span class="chip">Qdrant</span><span class="chip">BGE-M3</span><span class="chip">医疗信息检索</span><span class="chip">向量检索</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956434991.html">得克萨斯州数据中心建设前景存疑，约三分之二拟建项目尚无签约客户</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">据TechRadar报道，美国得克萨斯州拟建数据中心项目不断增加，落地前景不明。得州电力可靠性委员会ERCOT评估显示，规划用电容量中仍有数千兆瓦缺乏商业承诺，约三分之二拟建项目尚未与最终用户签约。</p><p class="why">AI算力基础设施落地数据，与AI发展所需算力供给相关，值得参考。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">数据中心</span><span class="chip">ERCOT</span><span class="chip">算力</span><span class="chip">得克萨斯</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://openintelligence.foundation/protect-open-models/">保护开源模型、保护言论自由、保护美国创新</a>    <span class="score score-mid">57</span>
+  </div>
+<p class="summary">Hacker News 上一篇文章呼吁保护开源AI模型与言论自由以维护美国创新，讨论帖获22分、2条评论。摘要仅含链接与热度信息，具体论述内容未知。</p><p class="why">涉及开源模型与AI监管议题，与AI/Agent画像中开源模型方向相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">开源模型</span><span class="chip">AI监管</span><span class="chip">言论自由</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956424854.html">美国芝加哥、波士顿两大学区屏蔽谷歌AI回答，只保留传统搜索</a>    <span class="score score-mid">52</span>
+  </div>
+<p class="summary">北京时间12月16日，综合《波士顿环球报》、美国广播公司等媒体报道，美国芝加哥和波士顿两大公立学区相继宣布，将在保留谷歌传统搜索功能的同时，屏蔽面向学生的AI生成回答。</p><p class="why">涉及AI应用在教育场景的争议与限制，与AI主题部分相关但非核心方向。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">谷歌</span><span class="chip">AI搜索</span><span class="chip">教育</span><span class="chip">学区</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（1 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/042/546.htm">前微软高管乔北峰携子开发 Galileo：用 AI 整合跨平台聊天记录</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">据 The Verge 报道，微软前 Windows Phone 负责人乔北峰与儿子亚历山大开发了应用 Galileo，将散落在各平台的聊天记录汇集成一个数据库，方便用户随时调用信息或围绕内容提问。两人借助 Claude Code 和 OpenAI Codex 在不到一年内完成开发，现已开放公测。</p><p class="why">基于 Claude Code 与 Codex 构建的实际 AI 应用案例，与 Agent 开发方向相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Galileo</span><span class="chip">Claude Code</span><span class="chip">Codex</span><span class="chip">AI 应用</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">9 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956422771.html">英伟达股价自历史高位腰斩，49天市值蒸发近20万亿元</a>    <span class="score score-high">83</span>
+  </div>
+<p class="summary">英伟达股价自历史高位腰斩仅用不到50个交易日。截至周二收盘，其股价较10月6日创下的收盘高点下跌50%，历时49个交易日，期间公司市值累计蒸发2.9万亿美元，约合人民币19.43万亿元。</p><p class="why">AI芯片龙头股价腰斩属重大行情事件，同时命中财经宏观与半导体画像。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">英伟达</span><span class="chip">股价</span><span class="chip">半导体</span><span class="chip">市值蒸发</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html">日本11月出口增速大幅不及预期，进口超预期</a>    <span class="score score-mid">66</span>
+  </div>
+<p class="summary">日本11月出口同比增长11.5%，为2月以来最慢增速，明显低于市场预期；同时进口超出预期。该数据反映日本外需走弱，对判断宏观与全球贸易形势有参考价值。</p><p class="why">核心宏观经济数据发布，与财经/宏观画像主题直接相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">日本出口</span><span class="chip">宏观数据</span><span class="chip">贸易</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://xnews.jin10.com/details/237703">美国与加墨关税谈判陷僵局，加墨巴签署合作协议，AI监管分歧发酵</a>    <span class="score score-mid">61</span>
+  </div>
+<p class="summary">美国与加拿大、墨西哥的关税谈判陷入僵局，加墨巴三方签署合作协议，推动关键矿产、粮食安全等领域合作。美方关于最惠国待遇的提议未能写入峰会宣言，同时AI监管分歧持续发酵。</p><p class="why">涉及关税与关键矿产供应链等宏观政策议题，并附带AI监管动态。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">关税谈判</span><span class="chip">关键矿产</span><span class="chip">AI监管</span><span class="chip">G20峰会</span><span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612153956127914.html">反「内卷」：关键在以市场化方式淘汰低效产能</a>    <span class="score score-mid">56</span>
+  </div>
+<p class="summary">文章分析「内卷式」竞争困局难破的原因：有的地方以超常规优惠招商引资，有的平台以流量为筹码逼商家签「全网最低价」，有的大企业拖欠账款，导致守规矩者吃亏、破规矩者得利。作者认为只有填平规则落差，以市场化方式淘汰低效产能，才能打破向下竞争的困局。</p><p class="why">涉及产业政策与市场竞争机制的宏观评论，与财经宏观画像相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">内卷</span><span class="chip">市场竞争</span><span class="chip">低效产能</span><span class="chip">政策评论</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956492943.html">富时中国A50指数期货盘初跌0.58%</a>    <span class="score score-mid">56</span>
+  </div>
+<p class="summary">富时中国A50指数期货在上一交易日夜盘收跌0.56%的基础上低开，盘初下跌0.58%，显示A股开盘前市场情绪偏弱。</p><p class="why">直接对应财经宏观画像中的A股行情关键词，属盘前常规动态。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">富时A50</span><span class="chip">股指期货</span><span class="chip">行情</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://xnews.jin10.com/details/237705">拉夫罗夫缺席G20合影却在海湖庄园与美高官谈笑，俄方借照片调侃西方孤立政策</a>    <span class="score score-mid">42</span>
+  </div>
+<p class="summary">俄外长拉夫罗夫缺席G20领导人合影，却在美国海湖庄园与美国高官交谈。俄方借照片调侃西方的孤立政策，鲁比奥则表示推动俄乌停战离不开与俄方接触。</p><p class="why">地缘政治动态对宏观环境有间接影响，但与画像核心主题仅部分沾边。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">俄乌局势</span><span class="chip">G20</span><span class="chip">地缘政治</span><span class="chip chip-src">jin10</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（3 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956512778.html">台交所加权股价指数下跌1%至35,737.59点</a>    <span class="score score-mid">48</span>
+  </div>
+<p class="summary">台交所加权股价指数下跌1%，收报35,737.59点。受美股下跌与AI前景担忧影响，台湾股市随亚太市场走弱。</p><p class="why">属于财经/宏观行情类动态，但仅为单日指数点位播报，参考价值有限</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">台股</span><span class="chip">加权指数</span><span class="chip">行情</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956435059.html">两市融资余额减少0.7亿元</a>    <span class="score score-mid">44</span>
+  </div>
+<p class="summary">截至12月15日，上交所融资余额报11545.07亿元，较前日增加9.71亿元；深交所融资余额报10393.33亿元，较前日减少10.41亿元；两市合计21938.4亿元，较前日减少0.7亿元。</p><p class="why">A股两融常规数据，属财经宏观画像的例行跟踪指标。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">融资余额</span><span class="chip">A股</span><span class="chip">两融数据</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956437074.html">韩国总统李在明将于12月18日与美国总统特朗普举行峰会</a>    <span class="score score-mid">43</span>
+  </div>
+<p class="summary">韩国总统李在明将于12月18日与美国总统特朗普举行峰会，摘要未披露更多议程细节。</p><p class="why">国际宏观事件，可能影响宏观与供应链格局，间接相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">韩美峰会</span><span class="chip">李在明</span><span class="chip">特朗普</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">6 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34708967">视频丨习近平同美国总统特朗普举行会晤</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">该条目无摘要内容，仅标题显示习近平同美国总统特朗普举行会晤的视频报道。</p><p class="why">重大外交事件，但仅与画像中低权重的国家政策主题沾边。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">中美元首会晤</span><span class="chip">外交</span><span class="chip">特朗普</span><span class="chip chip-src">thepaper</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/dwq/2026/12-16/10749435.shtml">粤港澳“湾区社保通”网点已服务港澳居民超百万人次</a>    <span class="score score-mid">52</span>
+  </div>
+<p class="summary">广东省社保基金管理局15日在中山举办“湾区社保通”宣传活动暨粤港澳三地社会保障交流座谈会。截至目前，港澳居民在粤参加职工养老、居民养老、工伤、失业保险共37.59万人次，其中7.31万人次享受广东社保待遇，三地376个“湾区社保通”服务网点已服务超100万人次。</p><p class="why">涉及粤港澳民生政策落地进展，命中画像中社会政策主题但权重较低。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">湾区社保通</span><span class="chip">粤港澳</span><span class="chip">社保</span><span class="chip">民生</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/gn/2026/12-16/10749440.shtml">超4000万部手机定位信息泄露，定位权限建议用完即关</a>    <span class="score score-mid">44</span>
+  </div>
+<p class="summary">《日经亚洲》调查披露：海量日本手机定位数据在海外数据市场流通贩卖，涉及首相官邸、国会议事堂、防卫省及自卫队等300余处设施。数据时间跨度约一个月，涵盖超4000万条手机标识符记录，部分人员身份和部队行动模式存在被推断风险，需警惕定位授权带来的隐私与安全隐患。</p><p class="why">低相关性，涉及数据安全议题，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">数据泄露</span><span class="chip">定位信息</span><span class="chip">隐私安全</span><span class="chip">日经亚洲</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956222892.html">做家政、养老是就业「降级」吗？</a>    <span class="score score-mid">44</span>
+  </div>
+<p class="summary">年近50的月嫂边燕转岗成为养老护理员，25岁会计专业本科毕业生张宁也进入养老院当护工，家人对此难以理解。文章探讨家政与养老行业的就业观念与职业选择问题。</p><p class="why">涉及就业与民生的社会话题，沾边社会新闻画像中低权重主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">养老</span><span class="chip">就业</span><span class="chip">月嫂</span><span class="chip">护工</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34709051">广东多地市委书记密集履新，首站调研关注啥？</a>    <span class="score score-mid">40</span>
+  </div>
+<p class="summary">该条目无摘要内容，仅标题显示广东多地市委书记密集履新，并对其首站调研内容进行关注报道。</p><p class="why">低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">广东</span><span class="chip">人事调整</span><span class="chip">市委书记</span><span class="chip">调研</span><span class="chip chip-src">thepaper</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/sh/2026/12-16/10749437.shtml">17至19日黄河以南还有雨雪冰冻天气，全国大部气温偏低</a>    <span class="score score-low">28</span>
+  </div>
+<p class="summary">据中央气象台消息，昨日湖北、湖南、安徽、江苏等地出现大到暴雪，局地大暴雪或特大暴雪。预计16日贵州北部至长江中下游及东北东部有降雪或雨夹雪，江南南部、华南北部有大到暴雨；17至19日黄河以南大部仍有雨雪冰冻天气，全国大部气温偏低，需防范对交通、能源供应、农业等的不利影响。</p><p class="why">低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">雨雪冰冻</span><span class="chip">寒潮</span><span class="chip">中央气象台</span><span class="chip">民生</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-bp<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956459513.html">财政部副部长郭婷婷会见国际会计准则理事会主席</a>    <span class="score score-mid">40</span>
+  </div>
+<p class="summary">2026年12月14日，财政部副部长郭婷婷会见国际会计准则理事会主席萨姆·伍兹一行，双方就中国企业会计准则建设与国际趋同情况、双方交流合作等问题交换了意见。</p><p class="why">涉及会计准则与财务政策方向，沾边财务分析画像低权重主题。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">财政部</span><span class="chip">会计准则</span><span class="chip">国际趋同</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">6 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612163956482760.html">因发动机存在缺陷，丰田将在美召回约14.7万辆汽车</a>    <span class="score score-mid">40</span>
+  </div>
+<p class="summary">当地时间12月15日，丰田汽车在美国开展两项安全召回，涉及Tundra Hybrid和Sequoia车型，共计约14.7万辆。召回原因是发动机相关缺陷，可能导致车辆在行驶中熄火。</p><p class="why">低相关性，仅消费电子/供应链边缘事件，备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">丰田</span><span class="chip">汽车召回</span><span class="chip">消费电子</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/">三位前红杉投资人募资 3.35 亿美元投资印度创始人</a>    <span class="score score-low">31</span>
+  </div>
+<p class="summary">一家由三位前红杉投资人创立的风投公司完成 3.35 亿美元募资，计划对印度创始人进行约 20 笔投资，首轮融资支票规模在 500 万至 3000 万美元之间。</p><p class="why">低相关性，仅为 VC 融资动态，与画像主题无实质关联</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">红杉资本</span><span class="chip">风险投资</span><span class="chip">印度创业</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612153956029788.html">片仔癀申请渐冻症疗效专利，老中药寻求新故事</a>    <span class="score score-low">30</span>
+  </div>
+<p class="summary">12月11日国家知识产权局公开片仔癀申请的一项发明专利，内容为片仔癀及其制剂在制备治疗肌萎缩侧索硬化症药物中的应用。12月15日记者以投资者身份致电其证券部，对方称专利仅处于申请阶段，暂无其余信息可披露。</p><p class="why">低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">片仔癀</span><span class="chip">中药</span><span class="chip">专利</span><span class="chip">渐冻症</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html">星巴克CEO称咖啡巨头的转型正在加速见效</a>    <span class="score score-low">30</span>
+  </div>
+<p class="summary">星巴克CEO Brian Niccol表示，其转型战略正在取得成效。摘要未提供具体业绩或策略细节。</p><p class="why">低相关性，仅为消费企业常规表态，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">星巴克</span><span class="chip">企业转型</span><span class="chip">美股</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.aeaweb.org/articles?id=10.1257/aer.20231366">研究：医院关闭使患者分流至更优医院，反而降低死亡率</a>    <span class="score score-low">30</span>
+  </div>
+<p class="summary">发表于AER的研究显示，医院关闭后患者被分流至更好的医院，整体患者死亡率反而下降。HN讨论帖获12分、2条评论，摘要未提供研究细节。</p><p class="why">低相关性，与画像任何主题均无实质关联，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">医疗经济学</span><span class="chip">医院关闭</span><span class="chip">学术研究</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/">智能牛项圈公司 Halter 估值达 53 亿美元</a>    <span class="score score-low">30</span>
+  </div>
+<p class="summary">农业科技领域投资人多年来纷纷撤离，但智能牛项圈公司 Halter 显然是个例外——据 TechCrunch 报道，其估值已达 53 亿美元，投资者仍愿意押注这家农业科技公司。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Halter</span><span class="chip">农业科技</span><span class="chip">融资估值</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
