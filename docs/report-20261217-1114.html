@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-17 11:14</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-17 11:14 · 共 36 条 · 7 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">20 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/583.htm">数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证</a>    <span class="score score-high">90</span>
+  </div>
+<p class="summary">Anthropic 数学家 Levent Alpöge 借助 Claude 给出的 41 个数学命题证明全部通过 Lean 内核验证，包括 abc 猜想、扩展黎曼猜想、Vojta 猜想等，Lean 工程规模合计约 1457 万行代码。MIT 数学家 Andrew Sutherland 更新了独立验证结果，均为通过，但数学界有联名谴责其故意混淆证明代码。</p><p class="why">LLM 辅助重大数学证明并通过独立验证，直接命中 AI/大模型核心主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Claude</span><span class="chip">Anthropic</span><span class="chip">Lean 验证</span><span class="chip">数学证明</span><span class="chip">LLM</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/642.htm">Pluralis 跨 7 国公网部署 DeepSeek V4 Pro，中位速度 17.8 Token/s</a>    <span class="score score-high">86</span>
+  </div>
+<p class="summary">AI 研究团队 Pluralis Research 宣布，通过普通公网连接分布于欧洲 7 国的 11 张 NVIDIA RTX PRO 6000 显卡，以流水线并行方式成功部署运行 1.6 万亿参数的 DeepSeek V4 Pro 模型，单路生成速度中位数达每秒 17.8 Token；较小的 V4 Flash 在 3 张显卡上达 76.4 Token/s。系统名为 Lampas，核心是将模型不同层切分至多卡、经公网传递中间激活值。</p><p class="why">大模型分布式推理全新方法与实测数据，直接命中 AI/Agent 核心主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">DeepSeek</span><span class="chip">分布式推理</span><span class="chip">流水线并行</span><span class="chip">Pluralis</span><span class="chip">Lampas</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/542.htm">火山引擎发布知识引擎 veKnow，支持知识编译和企业上下文</a>    <span class="score score-high">79</span>
+  </div>
+<p class="summary">火山引擎宣布知识引擎 veKnow 正式上线，可嫁接企业数据中台，作为知识底座对接业务系统、数仓与官网，为智能体等应用提供知识接入管理与服务。核心能力包括知识编译（输出 LLM Wiki、知识图谱等）与企业上下文（贯通个人、团队、企业三层知识并结合协作上下文综合判断）。</p><p class="why">头部厂商面向企业 Agent 的知识底座级发布，直接命中 LLM/Agent 企业落地核心方向</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">火山引擎</span><span class="chip">veKnow</span><span class="chip">知识引擎</span><span class="chip">Agent</span><span class="chip">企业上下文</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/google-gemini/gemini-skills">Google Gemini 官方 Skills 仓库</a>    <span class="score score-high">78</span>
+  </div>
+<p class="summary">Google 官方开源仓库，提供面向 Gemini API、SDK 及模型/Agent 交互的技能（Skills）集合，目前获得约 5,604 个 star。内容围绕如何为 Gemini 生态构建可复用的技能与 Agent 交互能力。</p><p class="why">Google 官方推出的 Gemini Agent 技能库，直接命中 AI/Agent 核心主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Gemini</span><span class="chip">Agent</span><span class="chip">MCP</span><span class="chip">开源项目</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/omarbaruzzo/the-ledger-keeps-the-hash-does-anyone-keep-the-document-kj8">账本保存哈希，但谁来保存原始文档？</a>    <span class="score score-high">75</span>
+  </div>
+<p class="summary">文章讨论 AI Agent 决策账本的可审计性问题：若账本条目仅以哈希引用输入，需在决策时把输入（含工具响应）存入内容寻址存储，并让验证者能端到端重建旧条目。数月后条目验证完美，但审计者索要原始文档时可能无从查证。</p><p class="why">涉及 AI Agent 决策可审计与数据留存的新颖工程实践，命中 Agent 核心主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">AI Agent</span><span class="chip">审计</span><span class="chip">哈希</span><span class="chip">决策账本</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/oggy048/how-i-taught-a-negotiation-agent-to-flag-stale-memory-with-hindsight-3nbk">我如何教会谈判 Agent 用后见之明标记过期记忆</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">作者构建名为 Concession 的系统，用 Hindsight Agent 记忆区分『发生过什么』与『是否仍然适用』：关闭记忆时给出无上下文的通用 15% 折扣；开启记忆后锚定过去最便宜成交案例；红队角色则拉取市场笔记，发现支持者已离职并标记旧策略失效。</p><p class="why">Agent 记忆管理的新方法实践，直接命中 AI Agent 核心主题且有新颖视角。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Agent记忆</span><span class="chip">Hindsight</span><span class="chip">谈判Agent</span><span class="chip">B2B续约</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/nlqueries/enterprise-nl2sql-platforms-a-security-identity-and-auditability-scorecard-1anb">企业级 NL2SQL 平台的安全、身份与可审计性评分卡</a>    <span class="score score-high">70</span>
+  </div>
+<p class="summary">文章剖析企业 NL2SQL 助手的典型安全缺陷：产品号称支持单点登录和审计日志，但所有生成查询都通过单一共享服务账号访问数据库，权限过宽；且当日志接收器不可用时会丢弃审计事件而查询照常执行，导致无法追溯真实操作者。</p><p class="why">针对企业 AI Agent 数据访问安全与审计的系统性评估框架，与 Agent 及数据主题双重相关。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">NL2SQL</span><span class="chip">企业安全</span><span class="chip">审计日志</span><span class="chip">Agent</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612173958032045.html">算力用电吃掉8.5个三峡大坝？电力股迎价值重估</a>    <span class="score score-high">70</span>
+  </div>
+<p class="summary">人工智能的快速发展使「算力的尽头是电力」持续成为市场关注焦点。从数据上看，AI算力的爆发正驱动用电需求激增，市场对电力板块出现价值重估讨论。</p><p class="why">AI算力扩张引发电力需求激增，同时关联AI动态与投资行情，值得关注。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI算力</span><span class="chip">电力需求</span><span class="chip">电力股</span><span class="chip">价值重估</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/cj/2026/12-17/10750515.shtml">报告聚焦中国词元工厂演进 专家建言探索算力普惠可行路径</a>    <span class="score score-mid">70</span>
+  </div>
+<p class="summary">词元(Token)被看作记录智能服务使用量的基本单位，类似电力以「千瓦时」计量。近日发布的一份报告聚焦词元工厂演进，指出全球词元工厂已进入高速增长期，竞争焦点由算力规模比拼转向稳定、低成本、高质量词元服务的持续供给能力。</p><p class="why">涉及大模型算力与词元服务供给的行业趋势报告，与AI/大模型主题相关</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">词元工厂</span><span class="chip">Token</span><span class="chip">算力</span><span class="chip">大模型</span><span class="chip">普惠算力</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/">Higgsfield 如何围绕 AI 视频打造快速增长的业务</a>    <span class="score score-mid">66</span>
+  </div>
+<p class="summary">TechCrunch 报道 AI 视频创业公司 Higgsfield 的联合创始人解析其快速增长背后的驱动因素，以及公司计划如何在竞争激烈的 AI 视频领域保持领先地位。涉及 AI 视频生成赛道的商业化与竞争格局。</p><p class="why">AI 视频创业公司访谈，属于 AI 领域重要赛道但非 Agent 核心方向。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI视频</span><span class="chip">Higgsfield</span><span class="chip">创业公司</span><span class="chip">TechCrunch</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/sh/2026/12-17/10750521.shtml">《AI赋能银发健康价值研究报告》发布</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">12月17日，中国老龄科学研究中心在北京发布《AI赋能银发健康价值研究报告》。报告围绕人工智能赋能银发健康的时代背景、应用场景、功能范式与发展现状进行系统研究，并对各类人群对健康领域AI软件的知晓、需求和利用情况做了专项调查与分析。</p><p class="why">涉及AI应用落地的研究报告，与AI主题沾边但非Agent技术核心方向</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI</span><span class="chip">银发健康</span><span class="chip">研究报告</span><span class="chip">中国老龄科学研究中心</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612173958037715.html">上海首次实现机器人雨中带电作业</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">浦东航头一条10千伏架空线路旁，经改造的双臂带电作业机器人完成三相导线识别、剥线和引线搭接，人员地面远程操控、全程人机分离。这是上海首次在降雨实况下由双臂机器人完成10千伏带电作业。</p><p class="why">具身作业机器人首次在雨中完成带电作业，属机器人应用落地新进展。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">机器人</span><span class="chip">带电作业</span><span class="chip">上海</span><span class="chip">远程操控</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（8 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/566.htm">MiniMax M4 Highspeed 上线：输出超 200 Token/s，API 价格翻倍</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">MiniMax 于 12 月 14 日上线 M4 高速版本 M4 Highspeed 并开放 API 调用，官方称输出速度达每秒 200 Token 以上，约为标准版 2~3 倍，但国内 API 输入、输出及缓存读取价格均为标准版两倍，分别为每百万 Token 10 元、40 元和 0.6 元。</p><p class="why">LLM 厂商速度与定价变化直接影响大模型应用选型与成本</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">MiniMax</span><span class="chip">M4 Highspeed</span><span class="chip">LLM</span><span class="chip">API定价</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/645.htm">韩国 NAVER 发布 AI 智能体「Bird」，定位日常生活助手</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">韩国互联网巨头 NAVER 宣布推出 AI 智能体服务「Bird」，主打日常生活助手，可替代用户执行各类任务。Bird 以 NAVER 生态系统为起点，连接搜索、电商、本地生活等服务，未来将接入外部服务，并随使用深入理解用户喜好、主动建议与执行任务，仅面向年满 19 周岁的 NAVER 用户。</p><p class="why">直接命中 AI/Agent 主题，海外巨头推出的消费级智能体服务值得关注。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">NAVER</span><span class="chip">AI智能体</span><span class="chip">Bird</span><span class="chip">日常生活助手</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/507.htm">报告称红果短剧 11 月日活达 2.24 亿，人均单日使用时长近 3 小时</a>    <span class="score score-mid">68</span>
+  </div>
+<p class="summary">中金公司发布《AI 应用参考（8）：AI 短剧》报告：红果平台 11 月日活达 2.24 亿，人均单日使用时长 173 分钟，高于抖音、B站、微信和小红书。字节通过 Seedance 和即梦提供制作工具，形成 IP、制作到发行的闭环；红果 10 月总榜前五名均由 AI 短剧包揽，海外 PineDrama 月活超 4500 万。</p><p class="why">反映 AI 内容生成在短剧领域的规模化落地与数据表现，属 AI 应用重要动态。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI 短剧</span><span class="chip">红果</span><span class="chip">字节跳动</span><span class="chip">Seedance</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/534.htm">赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位「全能物理 AI 助手」</a>    <span class="score score-mid">66</span>
+  </div>
+<p class="summary">在 2026 火山引擎 FORCE 原动力大会 AI+ 具身智能论坛上，赛力斯 AIROB 首款消费级四足机器人 Brio 首次亮相。Brio 定位「全能物理 AI 助手」，采用类似机器狗的造型，底部为轮足设计，头部带有相关部件，搭载豆包模型。</p><p class="why">大模型落地具身智能与消费级机器人的新品首秀，与 AI/Agent 应用方向直接相关。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">赛力斯 AIROB</span><span class="chip">四足机器人 Brio</span><span class="chip">豆包模型</span><span class="chip">具身智能</span><span class="chip">火山引擎</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/prashant_choudhary_98e226/i-cut-my-android-ai-apps-apk-from-210-mb-to-86-mb-and-added-live-html-previews-2c7n">我把 Android AI 应用 APK 从 210MB 减到 86MB 并新增实时 HTML 预览</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">Blorple 1.0.68 发布，这是一款支持本地模型、自有服务器或 Termux 中编程 Agent 对话的 Android 应用。新版把 APK 从 210MB 压缩到 86MB，并新增功能：Agent 写出的 HTML 网页可在手机上全屏预览并查看源码，无需切换文件管理器或浏览器。</p><p class="why">本地大模型移动端应用的重要版本更新，命中 AI/Agent 与开源模型方向。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">本地模型</span><span class="chip">Android</span><span class="chip">AI应用</span><span class="chip">Termux</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/techceorahul/i-was-losing-government-contracts-to-a-refresh-button-so-i-automated-myself-out-of-the-job-44ac">我在政府采购竞标中输给一个刷新按钮，于是把自己自动化出局</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">作者曾为多家客户手动刷印度政府采购平台 eprocure.gov.in 的招标信息，以便客户抢在竞争对手之前投标。手动方式效率低下，他构建了自动化系统来抓取和筛选招标信息，最终实现了将自己这份工作完全自动化。文章讲述了整套流程的搭建方式。</p><p class="why">真实场景的自动化/Agent 实践案例，与 AI Agent 技术画像相关但属个人项目经验。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">自动化</span><span class="chip">RPA</span><span class="chip">政府采购</span><span class="chip">eprocure.gov.in</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/510.htm">4000 万美元高价仍落选：孙宇晨系 Blackrand 竞购 Character.AI 被拒</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">据路透社报道，Character.AI 破产拍卖中孙宇晨支持的 Blackrand 出价 4000 万美元竞购失败。美国破产法官批准 Character.AI 以约 2470 万美元将应用和聊天机器人业务出售给风险投资基金 Octave 支持的新公司 Smirks and Pangs。</p><p class="why">涉及 Character.AI 的 AI 聊天机器人业务归属变动，与 AI 行业格局相关但非 Agent 技术本身。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Character.AI</span><span class="chip">破产拍卖</span><span class="chip">孙宇晨</span><span class="chip">OpenAI竞购</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/506.htm">「AI 阴谋论」席卷硅谷：多人囤积物资、修建避难所以备「末日」</a>    <span class="score score-mid">57</span>
+  </div>
+<p class="summary">据 The Information 报道，随着 AI 快速发展，硅谷部分 AI 从业者开始为可能的「AI 末日」做准备。一名前 OpenAI 研究员花费 15 万美元购买废弃矿井改造避难所；一名 Anthropic 员工花费超 1000 美元储备食品、医疗用品等物资，后续还计划采购 Starlink 设备和可离线运行的 AI 模型。</p><p class="why">反映 AI 从业者对 AGI 风险的真实态度，属 AI 话题的社会面观察。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI 安全</span><span class="chip">硅谷</span><span class="chip">OpenAI</span><span class="chip">Anthropic</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">4 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/">消费存储吃紧与美国制造浪潮推动苹果-美光合作</a>    <span class="score score-high">83</span>
+  </div>
+<p class="summary">美光将在其弗吉尼亚州晶圆厂为苹果自研蜂窝基带生产 LPDDR5X 内存芯片。EE Times 分析指出，消费级存储供应紧张以及美国本土制造的推动是这笔交易背后的关键动因。</p><p class="why">头部公司间存储芯片制造合作，直接命中半导体供应链与存储主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">美光</span><span class="chip">苹果</span><span class="chip">LPDDR5X</span><span class="chip">存储</span><span class="chip">美国制造</span><span class="chip chip-src">eetimes</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612173958043614.html">纽约州总检察长对英伟达展开调查</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">纽约州总检察长Letitia James宣布对芯片巨头英伟达展开调查。摘要未披露调查的具体缘由与范围。</p><p class="why">英伟达遭美国州级监管调查，属半导体行业头部公司的重大监管动态。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">英伟达</span><span class="chip">监管调查</span><span class="chip">半导体</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html">参议院银行委员会主席 Tim Scott 将质询 Lutnick：美国阻止先进英伟达芯片流向中国是否太慢</a>    <span class="score score-high">73</span>
+  </div>
+<p class="summary">参议院银行委员会主席 Tim Scott 准备质询商务部长 Howard Lutnick，询问美国在阻止先进英伟达芯片流入中国方面行动是否足够迅速，出口管制执行力度将成为国会关注焦点。</p><p class="why">涉及先进芯片对华出口管制的政策动向，同时命中半导体与宏观政策主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">英伟达</span><span class="chip">出口管制</span><span class="chip">芯片</span><span class="chip">国会听证</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/550.htm">寒武纪确认相关芯片支持超节点技术</a>    <span class="score score-mid">68</span>
+  </div>
+<p class="summary">针对投资者关于最新芯片是否应用超节点技术、能实现多少芯片高速互联的提问，寒武纪在互动平台回复确认公司相关芯片支持超节点技术，并称正围绕面向大模型的芯片平台与软件平台项目保持研发投入，深化软硬件协同优化，巩固在人工智能算力领域的技术优势。</p><p class="why">国产 AI 算力芯片超节点互联能力获官方确认，属半导体核心动态</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">寒武纪</span><span class="chip">超节点</span><span class="chip">AI算力芯片</span><span class="chip">大模型</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">5 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html">华尔街开始警惕AI债务，但哪些项目仍能获得融资</a>    <span class="score score-high">80</span>
+  </div>
+<p class="summary">AI需求未见放缓迹象，但融资环境正在变化，客户正在评估如何确保数据中心顺利建成，华尔街对AI相关债务的态度日趋谨慎，同时仍在为部分项目提供融资。</p><p class="why">AI产业与宏观金融交叉的重要信号，数据中心融资变化影响AI基建</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">AI债务</span><span class="chip">数据中心</span><span class="chip">华尔街</span><span class="chip">融资环境</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html">莫迪的大型贸易协议或使印度成为 2 万亿美元出口强国</a>    <span class="score score-mid">64</span>
+  </div>
+<p class="summary">新德里正积极推动印度经济向出口导向转型，摆脱以国内消费为主的增长模式。CNBC 分析认为，印度近期密集达成的大型贸易协议有望将其打造为规模达 2 万亿美元的出口大国。</p><p class="why">涉及国际贸易格局与宏观经济转型的重磅分析，命中财经宏观主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">印度经济</span><span class="chip">贸易协定</span><span class="chip">出口</span><span class="chip">宏观</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html">CNBC 调查：政府插手挑选 CEO 遭到压倒性反对</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">CNBC 调查显示，公众压倒性反对政府参与挑选企业 CEO。特朗普和财长 Scott Bessent 在英伟达、黄仁勋复职及英特尔交易中的介入，可能在新一届国会面临民主党人的新一轮审视。</p><p class="why">涉及半导体巨头人事与政府干预争议，兼顾财经宏观与半导体主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">英伟达</span><span class="chip">英特尔</span><span class="chip">政府干预</span><span class="chip">CEO人事</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612173958042229.html">香港证监会：零售基金数目三年增长25%至1147只</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">香港证监会数据显示，过去三年在香港注册成立的零售基金增加233只至1147只，今年前十个月净流入1590亿港元，管理资产增长4%至2.4万亿港元。</p><p class="why">香港基金行业资金流向数据，对宏观与资本市场观察有一定参考价值。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">香港证监会</span><span class="chip">零售基金</span><span class="chip">资金流入</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（1 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html">Stellantis米兰上市股价跌近5%，投资者质疑其转型策略</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">Jeep母公司Stellantis计划暂时闲置北美工厂以削减成本和库存，与此同时华尔街对其评级下调不断增多，投资者开始质疑公司转型策略，米兰上市股票应声下跌近5%。</p><p class="why">海外车企重大经营动作，与财经主题有一定关联，属外围参考信息</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Stellantis</span><span class="chip">美股</span><span class="chip">车企转型</span><span class="chip">评级下调</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html">特朗普在午夜期限前否决爱泼斯坦档案法案，众议院计划推翻否决投票</a>    <span class="score score-mid">48</span>
+  </div>
+<p class="summary">特朗普否决了一项允许爱泼斯坦案幸存者就被扣留记录提起诉讼的法案。众议院预计周四上午就推翻该否决举行投票，两党博弈将持续。</p><p class="why">属美国社会政策类大新闻，与画像中低权重的社会政策主题沾边。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">特朗普</span><span class="chip">法案否决</span><span class="chip">爱泼斯坦案</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612173958041714.html">海南省政府与中粮集团签署战略合作协议</a>    <span class="score score-mid">46</span>
+  </div>
+<p class="summary">12月17日，海南省政府与中粮集团在海口签署战略合作协议，双方将围绕共建农粮供应链与现代农业体系、推动农产品精深加工与生物制造协同发展、共筑营养健康消费与民生服务体系等领域合作。</p><p class="why">地方政府与央企战略合作，涉及民生与产业政策，相关性中等偏低。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">海南</span><span class="chip">中粮集团</span><span class="chip">战略合作</span><span class="chip">农粮供应链</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/commaai/openpilot">commaai/openpilot：机器人操作系统开源项目</a>    <span class="score score-mid">47</span>
+  </div>
+<p class="summary">openpilot 是一个面向机器人技术的开源操作系统，目前可为 300 多款受支持汽车升级驾驶辅助系统，项目 star 数约 64,906。属于自动驾驶与机器人领域的头部开源项目。</p><p class="why">自动驾驶/机器人开源项目，与画像中 AI Agent 主题仅有部分沾边，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">openpilot</span><span class="chip">自动驾驶</span><span class="chip">机器人</span><span class="chip">开源</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/gj/2026/12-17/10750531.shtml">以军宣布：打死哈马斯政治局成员之子及海军部队指挥官</a>    <span class="score score-low">37</span>
+  </div>
+<p class="summary">据以色列媒体报道，以色列国防军17日表示，本周以军在加沙地带实施两次空袭，打死一名哈马斯高级官员的儿子及哈马斯海军部队的一名指挥官。</p><p class="why">低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">以色列</span><span class="chip">哈马斯</span><span class="chip">加沙冲突</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/597.htm">绿联私有云开启 ZFS 存储模式公测招募，仅支持 DXP 机型</a>    <span class="score score-mid">46</span>
+  </div>
+<p class="summary">绿联宣布开启 UGOS 存储管理器 ZFS 模式公测报名，招募截止 2026 年 12 月 31 日 0 时，公测预计自 12 月 18 日起推送。公测面向 UGOS 系统的绿联 NAS 用户，报名不限人数，但 ZFS 模式仅支持 DXP 机型，参与者需准备 1 至 2 块闲置硬盘。ZFS 是支持数据完整性校验、快照与池化存储的文件系统。</p><p class="why">ZFS 存储文件系统公测涉及数据存储技术，与数据处理主题部分相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">绿联 NAS</span><span class="chip">ZFS</span><span class="chip">公测</span><span class="chip">存储</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupi1585735.shtml">Databricks估值达2360亿美元，年化收入突破80亿美元</a>    <span class="score score-low">31</span>
+  </div>
+<p class="summary">本轮融资由TPG领投，Clearlake、摩根大通资产管理和普信集团共同参与。Databricks表示公司周三完成了40亿美元融资，计入新投资后估值达2360亿美元，年化收入突破80亿美元。</p><p class="why">低相关性，仅备查（发布日期超出时间窗）</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Databricks</span><span class="chip">融资</span><span class="chip">估值</span><span class="chip">数据平台</span><span class="chip chip-src">sina-roll</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-bp<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/043/551.htm">Stellantis 被曝推迟向供应商付款，面临财务压力</a>    <span class="score score-low">34</span>
+  </div>
+<p class="summary">彭博社援引知情人士消息称，Stellantis 正将部分原定年底支付给供应商的款项推迟至 2027 年，在 CEO 菲洛萨领导下推进耗资巨大的业务转型计划并保留更多现金。决策至少影响四家供应商，其中一笔延期款项超 5000 万欧元。</p><p class="why">车企现金流与供应链付款管理的财务案例，对财务分析视角有低度参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Stellantis</span><span class="chip">供应商付款</span><span class="chip">现金管理</span><span class="chip">业务转型</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
