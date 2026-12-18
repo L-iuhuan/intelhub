@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-18 15:57</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-18 15:57 · 共 36 条 · 6 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">14 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/301.htm">清华博士后借GPT-6.3 Astra找到椭圆曲线离散对数经典算法，37页AI生成论文引发关注</a>    <span class="score score-high">87</span>
+  </div>
+<p class="summary">清华大学博士后张凯羿公开一份37页预印本，称在OpenAI GPT-6.3 Astra辅助下找到求解椭圆曲线离散对数问题（ECDLP）的经典算法，未依赖量子计算机。论文标注主要由AI生成、人类理解程度无，核心结论已有完整的Lean 4形式化证明。论文发布于数学预印本平台。</p><p class="why">AI辅助做出潜在重大数学突破且首次以纯AI生成形式披露，AI能力边界的重要信号</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">GPT-6.3 Astra</span><span class="chip">ECDLP</span><span class="chip">AI生成论文</span><span class="chip">Lean 4</span><span class="chip">清华大学</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/304.htm">伯克利推出开源AI推理系统FreeToken：RTX 4060 8GB可跑350亿参数大模型</a>    <span class="score score-high">85</span>
+  </div>
+<p class="summary">加州大学伯克利分校研究团队推出开源AI推理系统FreeToken，可在单张工作站GPU上运行7530亿参数的MoE大模型GLM-5.2，让8GB显存的RTX 4060以39.3 Token/s运行350亿参数MoE模型，RTX 5090速度达83 Token/s。其核心思路是将GPU显存、CPU、系统内存及PCIe总线视为协同工作的整体，而非简单把模型层卸载到系统内存。</p><p class="why">大模型推理在消费级硬件上的重大开源突破，直接命中AI/大模型核心兴趣</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">FreeToken</span><span class="chip">LLM推理</span><span class="chip">MoE</span><span class="chip">GLM-5.2</span><span class="chip">UC Berkeley</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/aditi_gupta_8d81622a592aa/gemini-live-duplex-1-api-setup-pricing-and-gotchas-33b7">Gemini Live Duplex 1 API：配置、定价与坑点</a>    <span class="score score-high">84</span>
+  </div>
+<p class="summary">Gemini Live Duplex 1 是 Google 2026 年 12 月 16 日发布的全双工语音模型：说话时仍持续听与看，用户可随时打断，它也能在间隙发出应答声。作者用脚本化呼叫和合成测试语音，与 Gemini Live 1 和 OpenAI 的 GPT-Live-1.1 对比：API 简单、按通话时长计费，实际听感很好但答对的问题最少。</p><p class="why">直接命中 AI/Agent 画像核心：Google 全新语音大模型 API 的首发实测与定价细节。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Gemini</span><span class="chip">全双工语音模型</span><span class="chip">OpenAI</span><span class="chip">API 定价</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship">Mistral 5 Flash 借英伟达之力争夺中国之外最强开源 AI 模型桂冠</a>    <span class="score score-high">83</span>
+  </div>
+<p class="summary">Mistral 5 Flash 与 Nano 由英伟达参与预训练，在 Artificial Analysis 指数上分别得分 40.4 和 35.6，其中 Nano 可在单张 H100 上运行，目标是成为中国以外最强的开源 AI 模型。</p><p class="why">开源大模型竞争格局的重要新进展，直接命中 AI/Agent 主题核心。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Mistral</span><span class="chip">开源模型</span><span class="chip">英伟达</span><span class="chip">LLM</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds">开源 AI 工具用小型 LLM 将 Agent 日志压缩至最强非 AI 对手的 1.4 倍紧、34 倍快</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">开源工具 ilogs 使用精简版 Qwen3 模型，在单张英伟达 H100 上将 1GB 的 AI Agent 日志压缩至约 69MB，压缩率比顶级非 AI 方案高 1.4 倍，速度快 34 倍，面向 Agent 运维场景。</p><p class="why">LLM 用于 Agent 日志压缩的开源新方法，兼具 AI Agent 与数据处理价值。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">开源工具</span><span class="chip">ilogs</span><span class="chip">Qwen3</span><span class="chip">Agent日志</span><span class="chip">LLM压缩</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/311.htm">巨日禄创始人称远离Seedance或许是唯一出路，火山引擎回应坚持开放合作</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">AI短剧工具巨日禄创始人杰夫发长文宣布将尽量脱离字节跳动Seed系列视频模型，指其在AI剧生态中既当裁判又当运动员。火山引擎回应称客户可自由比较、切换模型，各项业务坚持开放合作。此前爆料显示腾讯、B站均为Seedance头部客户。</p><p class="why">直接涉及大模型生态与厂商竞合关系，是AI/大模型画像核心相关事件</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Seedance</span><span class="chip">字节跳动</span><span class="chip">火山引擎</span><span class="chip">视频生成模型</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start">Strix Halo与Gorgon Halo持续斩获新设计订单，但更多内存难补AMD算力差距</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">Strix Halo虽已广泛上市，但未能在本地AI先锋厂商中占据主导地位。AMD本地AI布局的问题不在硬件采用度，而在于Strix与Gorgon Halo的基础平台性能仍逊于竞争对手，额外内存也难以弥补这一差距。</p><p class="why">AMD本地AI硬件与大模型推理算力竞争的分析，同时命中AI与半导体主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AMD</span><span class="chip">Strix Halo</span><span class="chip">Gorgon Halo</span><span class="chip">本地AI</span><span class="chip">算力</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/procwire/why-your-ai-coding-agent-should-review-its-own-diff-first-1al9">为什么你的 AI 编码 Agent 应先自查自己的 Diff</a>    <span class="score score-high">70</span>
+  </div>
+<p class="summary">文章指出让 AI 编码 Agent 从提示一次性直通完成容易产生代码漂移、遗漏边界情况与违反架构；根本原因是 LLM 单流生成会丢失初始约束，缺少中间反馈回路时会产生幻觉式方案，建议 Agent 先审查自己的 diff。</p><p class="why">直接命中 AI Agent 工程实践核心议题，方法论有实操价值</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI 编码 Agent</span><span class="chip">LLM</span><span class="chip">代码审查</span><span class="chip">反馈回路</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/vatsaai/how-i-built-a-unified-multi-model-ai-gateway-in-browser-sandbox-architecture-deep-dive-dkm">我如何构建统一多模型 AI 网关与浏览器内沙箱（架构深度解析）</a>    <span class="score score-mid">70</span>
+  </div>
+<p class="summary">介绍 Vatsa AI 作为统一多模型工作区与开发者 API 网关的架构：现代 AI 应用需按任务特点选配不同模型，如复杂推理、低延迟、长上下文、结构化输出与高吞吐低成本分类各有合适模型。</p><p class="why">多模型网关架构直接命中 LLM 应用开发核心议题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">LLM 网关</span><span class="chip">多模型路由</span><span class="chip">架构设计</span><span class="chip">AI 应用</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a>    <span class="score score-mid">68</span>
+  </div>
+<p class="summary">开源本地优先 AI 会议笔记工具 anarlog：无机器人、本地 SQLite 存储、自带 API Key，基于 Rust/GPUI 的 Granola 替代方案，当前 10,351 星。</p><p class="why">本地优先 AI 应用结合 SQLite 存储，同时命中 AI 与数据处理兴趣</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI 笔记</span><span class="chip">本地优先</span><span class="chip">Rust</span><span class="chip">开源项目</span><span class="chip">anarlog</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.gr.inc/releases/relic">Relic-Y2K：知识截止日期为 1999 年 12 月 31 日的新模型</a>    <span class="score score-mid">66</span>
+  </div>
+<p class="summary">gr.inc 发布名为 Relic 的新模型，其训练数据知识截止日期被设定为 1999 年 12 月 31 日，可用于研究模型在缺乏 2000 年后知识时的表现。HN 获 112 点、41 条评论。</p><p class="why">大模型发布且知识截止设定罕见，属画像核心的 LLM 动态</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">LLM</span><span class="chip">Relic-Y2K</span><span class="chip">知识截止</span><span class="chip">新模型发布</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（3 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/340.htm">调查显示超九成欧洲受访者支持放缓 AI 发展</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">西班牙 IE 大学变革治理中心发布《2026 年欧洲科技洞察》报告，调查覆盖 10 个欧洲国家 3000 多份样本。92% 受访者认为应主动放缓 AI 发展速度，先落地社会保护措施；仅 8% 认为不应为保护措施牺牲发展速度。90% 认为 AI 投资热潮存在金融泡沫风险，76% 认为 AI 尚未证明有意义的经济价值。</p><p class="why">欧洲公众对 AI 发展态度的大规模民调数据，对判断 AI 行业与投资环境有直接参考价值。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">AI 政策</span><span class="chip">欧洲调查</span><span class="chip">AI 泡沫</span><span class="chip">欧洲科技洞察</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/322.htm">TCL 披露 2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布</a>    <span class="score score-mid">70</span>
+  </div>
+<p class="summary">2026 TCL 全球技术创新大会在广州举办。TCL 披露已上线超 1 万个 AI Agent，全流程 AI 渗透率超 30%，培养约 2000 名 AI 人才，2026 年 Token 消耗量超 14 万亿；2023 至 2025 年 AI 应用累计创造效益超 25 亿元，预计 2026 年达 20 亿元。基于星智大模型，TCL 华星推出全球首款显示研发设计全流程硅基员工，其设计的首款显示器面板 32UD 已发布。</p><p class="why">大型制造企业大规模落地 AI Agent 的量化数据，反映企业级 Agent 应用与算力消耗趋势。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">TCL</span><span class="chip">AI Agent</span><span class="chip">Token 消耗</span><span class="chip">硅基员工</span><span class="chip">显示面板</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/339.htm">OpenCode 母公司开源免费 PDF 编辑器 Darkline，基于 Rust 开发支持多平台</a>    <span class="score score-mid">66</span>
+  </div>
+<p class="summary">OpenCode 母公司 Anomaly 宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供 CLI 和 MCP 服务，方便开发者及 AI Agent 调用。该工具支持 PDF 阅读、搜索、页面编辑、标注、表单填写、电子签名及 OCR 等功能，完全免费无订阅。</p><p class="why">开源且原生提供 MCP 服务供 AI Agent 调用，是 Agent 工具生态值得关注的新工具。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Darkline</span><span class="chip">开源工具</span><span class="chip">PDF 编辑</span><span class="chip">MCP</span><span class="chip">Rust</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">12 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership">英伟达将以每小时 5 美元向客户出租 AI 服务器，替代出售以遏制对华走私</a>    <span class="score score-high">87</span>
+  </div>
+<p class="summary">英伟达正寻求以出租而非出售的方式向数据中心提供商提供 AI 服务器，采用全新商业模式。此举旨在降低硬件被走私到中国的风险，租金为每 GPU 小时 5 美元，属于业务模式的重大转变。</p><p class="why">英伟达供应链与对华出口管制的格局级动作，直接命中半导体主题核心。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">英伟达</span><span class="chip">AI服务器</span><span class="chip">出口管制</span><span class="chip">商业模式</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000">英伟达暂停出货之际，华为要求客户自带 HBM 内存购买其 AI 芯片</a>    <span class="score score-high">86</span>
+  </div>
+<p class="summary">在英伟达暂停供货背景下，华为要求部分购买其 AI 芯片的客户自带 HBM 芯片。国内 HBM 供应依然受限，无法满足华为自身需求，凸显国产存储供应链瓶颈。</p><p class="why">华为 AI 芯片与 HBM 供应链紧张的直接信号，命中半导体主题关键词。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">华为</span><span class="chip">HBM</span><span class="chip">AI芯片</span><span class="chip">存储供应链</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html">美光千亿美元AI芯片豪赌能否重振铁锈地带</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">曾以巧克力、啤酒和汽车零部件闻名的纽约铁锈地带历经数十年衰退后，如今成为AI基建浪潮的中心。美光宣布千亿美元级别的AI芯片投资押注该地区，市场关注其能否带动当地经济复兴。</p><p class="why">存储巨头美光的重大产业投资，直接命中半导体供应链与AI基建主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">美光</span><span class="chip">AI芯片</span><span class="chip">投资</span><span class="chip">铁锈地带</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/341.htm">B站基于华为昇腾 NPU 完成 IndexTTS 2.5 语音模型原生训练</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">哔哩哔哩介绍多语言情感语音模型 IndexTTS 2.5 的训练完全基于华为昇腾 NPU 实现。模型通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练升级；B站面向昇腾 Atlas 800T A2 设计了原生训练方案，训练链路覆盖数据预处理到大规模训练。</p><p class="why">国产 NPU 完成大模型原生训练的落地案例，兼具半导体与 AI 双主题价值。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">华为昇腾</span><span class="chip">B站</span><span class="chip">IndexTTS 2.5</span><span class="chip">国产算力</span><span class="chip">语音模型</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony">美国参议院传唤英伟达董事会成员与总法律顾问就 AI 芯片对华走私作证</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">英伟达多名董事会成员及总法律顾问 Tim Teter 被美国参议院银行委员会邀请出席公开听证，就 AI 芯片走私问题作证，事件与英伟达租赁服务器的反走私举措相呼应。</p><p class="why">对华芯片走私调查升级至国会层面，影响半导体出口政策走向。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">英伟达</span><span class="chip">参议院听证</span><span class="chip">AI芯片走私</span><span class="chip">出口管制</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/252.htm">美光 2027 年 HBM 内存产能已全部售罄，价格与供货规模均已敲定</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">美光科技在 2027 财年第一财季财报及电话会上宣布，2027 日历年 HBM 产能已全部售罄，价格与供货规模均已敲定，新合同价格 2027 年 1 月 1 日起生效，较 2026 年显著上行。美光已向多家客户提供 HBM4E 样品，其基于 1γ EUV DRAM 技术与 32Gb 裸片，容量较 HBM4 的 24Gb 裸片提升 33%。</p><p class="why">HBM 产能售罄且显著涨价，反映 AI 需求下存储供应链格局级变化，直接命中半导体核心主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">美光</span><span class="chip">HBM</span><span class="chip">存储芯片</span><span class="chip">涨价</span><span class="chip">HBM4E</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">文件显示：英伟达正要求AI云服务商监管其客户的客户</a>    <span class="score score-high">78</span>
+  </div>
+<p class="summary">据CNBC获得的文件，英伟达开始要求云服务提供商上报已知或疑似违反出口管制的行为，将合规责任延伸至下游客户层面。此举显示英伟达在AI芯片出口管制执行中的角色进一步强化。</p><p class="why">涉及AI芯片供应链与出口管制政策，跨半导体与宏观政策主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">英伟达</span><span class="chip">出口管制</span><span class="chip">AI云服务</span><span class="chip">合规</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html">卢特尼克国会质询后，英伟达下一步走向何方</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">英伟达股价周四上涨近12%，创自11月黄仁勋回归担任首席执行官消息公布以来最大单日涨幅。此前公司刚经历了卢特尼克在国会接受质询的事件。</p><p class="why">AI芯片龙头英伟达的重大股价变动与管理层动态，命中半导体与AI主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">英伟达</span><span class="chip">股价</span><span class="chip">黄仁勋</span><span class="chip">国会质询</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/338.htm">地平线星空 Starry 6P 舱驾融合芯片量产落地，全新风云 T9L 全球首搭</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">第二届地平线技术生态大会在深圳开幕，地平线创始人余凯与奇瑞副总裁胡伟龙宣布，全新风云 T9L 将成为全球首款量产搭载地平线星空 Starry 6P 舱驾融合芯片与咖咖虾 KKClaw 整车智能体操作系统的车型，号称打造中国首款整车智能体 SUV。</p><p class="why">国产舱驾融合芯片首次量产上车，是半导体与汽车电子领域的标志性进展。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">地平线</span><span class="chip">舱驾融合芯片</span><span class="chip">奇瑞</span><span class="chip">智能汽车</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612183959432089.html">美股存储板块跌幅扩大</a>    <span class="score score-mid">69</span>
+  </div>
+<p class="summary">美股存储板块跌幅扩大：美光科技、闪迪跌超10%，海力士跌超6%，西部数据跌超5%，希捷科技跌超4%，存储产业链股价集体重挫。</p><p class="why">直接命中半导体/存储核心方向，板块性大跌对产业链判断有重要参考价值。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">存储芯片</span><span class="chip">美光科技</span><span class="chip">闪迪</span><span class="chip">美股行情</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（2 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions">中国 AI 超大规模厂商寻求削减长期协议下的内存采购</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">随着长鑫存储和长江存储产能爬坡，中国超大规模厂商对 3D NAND 和 DRAM 的需求走弱，正寻求削减长期协议下的内存采购，这可能导致中国内存价格下行。</p><p class="why">存储供应链与国产替代的关键动态，命中半导体主题的存储方向。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">存储</span><span class="chip">3D NAND</span><span class="chip">DRAM</span><span class="chip">长鑫存储</span><span class="chip">长江存储</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html">美光对 AI 建设给出年末定心丸，但质疑犹存</a>    <span class="score score-mid">70</span>
+  </div>
+<p class="summary">美光预测本季度营收同比增长近三倍，并表示 AI 建设放缓迹象尚不存在；但市场对其乐观表态仍存质疑。CNBC 报道侧重财务前景与 AI 需求持续性。</p><p class="why">存储大厂营收指引大增，同时命中半导体与 AI 需求两条主线</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">美光</span><span class="chip">存储芯片</span><span class="chip">AI 需求</span><span class="chip">财报指引</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">4 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html">纽约联储主席威廉姆斯：AI驱动的通胀可能需要更高的利率</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">纽约联储主席威廉姆斯在接受CNBC直播采访时表示，AI正在经济中创造需求并推高物价，由此带来的通胀压力可能要求美联储维持更高的利率水平。该表态将AI发展与货币政策前景直接关联。</p><p class="why">同时命中AI动态与宏观利率主题，央行官员就AI对通胀影响发声属新进展。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">美联储</span><span class="chip">AI通胀</span><span class="chip">利率</span><span class="chip">Williams</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html">美联储重新考虑利率信号方式，点阵图可能被什么取代？</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">CNBC 报道美联储正在重新考虑其传达利率预期的信号方式，著名的「点阵图」前景不明，面临被替代的可能。摘要仅说明点阵图未来不确定，替代方案细节未展开。</p><p class="why">央行利率信号机制可能的制度性变化，直接命中宏观/利率主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">美联储</span><span class="chip">点阵图</span><span class="chip">利率</span><span class="chip">货币政策</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://xnews.jin10.com/details/238022">纽约联储主席威廉姆斯：美联储很可能还需进一步加息，通胀回到 2% 预期推迟至 2029 年</a>    <span class="score score-high">73</span>
+  </div>
+<p class="summary">纽约联储主席威廉姆斯认为美联储很可能还需进一步加息，并预计其 2028 年才会退休。他将通胀回到 2% 的预期推迟一年至 2029 年，同时预计明年美国经济或增长 2.5%。</p><p class="why">美联储官员释放进一步加息信号且推迟通胀达标预期，属宏观核心主题重要表态。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">美联储</span><span class="chip">威廉姆斯</span><span class="chip">加息</span><span class="chip">通胀预期</span><span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612183959433279.html">美国消费者信心指数升至10个月高点 通胀预期有所降温</a>    <span class="score score-mid">68</span>
+  </div>
+<p class="summary">密歇根大学调查显示，美国12月消费者信心指数终值上升近5点至56.4，高于经济学家预测中值，为十个月高点，家庭财务与经济前景预期改善；通胀预期有所降温，信心指数连续第二个月上升。</p><p class="why">美国消费信心与通胀预期是宏观画像核心指标，直接影响利率与美股预期。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">密歇根大学</span><span class="chip">消费者信心</span><span class="chip">通胀预期</span><span class="chip">美国经济</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/258.htm">德国 30 亿欧元新能源汽车补贴：中国产车型获补数量超德国本土</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">德国政府推出的 30 亿欧元（约合 215.63 亿元人民币）新能源汽车购车补贴，最新统计显示按实际生产地计算，获补贴的中国制造汽车达 36533 辆、占 26.5%，已超过德国本土生产的 35361 辆、占比 25.6%。数据由德国环保组织 Transport &amp; Environment 发布。</p><p class="why">涉及国家产业补贴政策与中德汽车供应链，与政策/产业主题部分相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">德国</span><span class="chip">新能源汽车补贴</span><span class="chip">中国制造</span><span class="chip">产业政策</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/gn/2026/12-18/10751439.shtml">中方回应日本通过新版「安保三文件」：坚决反对，已提出严正交涉</a>    <span class="score score-mid">56</span>
+  </div>
+<p class="summary">针对日本政府通过新版「安保三文件」，中国外交部发言人18日答记者问时表示，中方对此强烈不满、坚决反对，已向日方提出严正交涉。</p><p class="why">属国家政策与外交事务，命中社会政策主题，为涉外重大动态。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">中日关系</span><span class="chip">安保三文件</span><span class="chip">外交部</span><span class="chip">严正交涉</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/unitycatalog/unitycatalog">unitycatalog/unitycatalog</a>    <span class="score score-mid">56</span>
+  </div>
+<p class="summary">GitHub 项目 Unity Catalog：面向数据与 AI 的开放、多模态目录，当前 3,848 星。涉及数据资产编目与 AI 数据治理。</p><p class="why">连接数据治理与 AI 数据目录，沾边数据处理与 AI Agent 主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Unity Catalog</span><span class="chip">数据目录</span><span class="chip">AI</span><span class="chip">开源项目</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959">Libjpeg-Turbo 的未来</a>    <span class="score score-mid">40</span>
+  </div>
+<p class="summary">Hacker News 条目：链接指向 GitHub 上 libjpeg-turbo 项目第 959 号讨论帖，关于该开源 JPEG 图像编解码库的未来走向，获 16 分和 3 条评论。摘要未给出讨论具体内容。</p><p class="why">知名开源数据处理库的维护走向讨论，与数据处理主题沾边，值得关注项目动态者。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">libjpeg-turbo</span><span class="chip">开源库</span><span class="chip">图像编码</span><span class="chip">GitHub 讨论</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion">朝鲜国家级黑客窃取 2026 年全部被盗加密资产的 83%，约 74 亿美元</a>    <span class="score score-mid">48</span>
+  </div>
+<p class="summary">2026 年加密货币被窃损失创历史新高，总额较 2025 年暴增 210%，其中朝鲜国家支持的黑客窃取了约 74 亿美元，占全部被盗加密资产的 83%。</p><p class="why">低相关性，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">加密货币</span><span class="chip">朝鲜黑客</span><span class="chip">网络安全</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://chalmovsky.com/posts/contabo">Contabo 被黑了，情况有多糟？他们自己也想知道</a>    <span class="score score-mid">46</span>
+  </div>
+<p class="summary">Hacker News 条目：文章讨论主机商 Contabo 遭入侵事件，题为 Contabo got pwned，发布于 chalmovsky.com，获 88 分和 16 条评论，引发对其影响范围和安全状况的关注。摘要未披露入侵细节。</p><p class="why">低相关性，云服务商安全事件不在画像主题内，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Contabo</span><span class="chip">数据泄露</span><span class="chip">安全事件</span><span class="chip">云主机</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
