@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-19 10:18</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-19 10:18 · 共 36 条 · 6 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">20 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/481.htm">OpenAI 联手 Etched 芯片，让 DeepSeek-V3.1 解码速度最高提升 116%</a>    <span class="score score-high">91</span>
+  </div>
+<p class="summary">OpenAI 发文宣布联合 AI 推理芯片公司 Etched 优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。研究者只需向模型提供 Etched 编程模型与架构文档，无需额外训练，模型即可自动写出数值精确的内核，与参考结果余弦相似度超过 0（摘要截断）。</p><p class="why">AI 模型与专用推理芯片协同优化的新方法，同时命中大模型与半导体两大画像主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">OpenAI</span><span class="chip">Etched</span><span class="chip">AI 推理芯片</span><span class="chip">DeepSeek</span><span class="chip">性能优化</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.qbitai.com/2026/12/517864.html">谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权</a>    <span class="score score-high">86</span>
+  </div>
+<p class="summary">谷歌元老Jeff Dean离职内幕被曝光，谢尔盖·布林重新掌权，摘要指出核心问题仍是算力。此事关涉谷歌AI研发格局的人事变动。</p><p class="why">头部AI公司重大人事与权力变动，直接影响大模型研发格局。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">谷歌</span><span class="chip">Jeff Dean</span><span class="chip">谢尔盖·布林</span><span class="chip">算力</span><span class="chip chip-src">qbitai</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/cj/2026/12-19/10751652.shtml">机构预计2027年中国智能体市场规模将达337.4亿元</a>    <span class="score score-high">83</span>
+  </div>
+<p class="summary">赛迪顾问在北京举办「2027年IT趋势」发布会，报告数据显示，2027年中国智能体市场规模预计达337.4亿元，同比增长85.3%；到2030年有望突破1200亿元，年均复合增速达71.5%。</p><p class="why">直接命中AI/Agent核心画像，给出智能体市场规模的权威量化预测。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">智能体</span><span class="chip">市场规模</span><span class="chip">赛迪顾问</span><span class="chip">Agent</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/490.htm">《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">英国《金融时报》公布 2026 年度人物，AI 公司 Anthropic 联合创始人、首席执行官达里奥·阿莫迪与其妹妹丹妮拉·阿莫迪共同当选。该评选可追溯至 1970 年，近年多聚焦科技与 AI 领域，乔布斯、纳德拉、马斯克、黄仁勋等曾获此殊荣。</p><p class="why">Anthropic 是 AI 大模型领域头部公司，其创始人当选年度人物反映 AI 行业影响力，与画像核心主题高度相关。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Anthropic</span><span class="chip">Dario Amodei</span><span class="chip">年度人物</span><span class="chip">金融时报</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/536.htm">韩国AI for All上线三天：日均用户203.3万，三企业瓜分1700亿韩元GPU补贴</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">韩国科学技术信息通信部表示，由SK电讯、KT、Kakao三大财团共建的公共AI服务AI for All上线三天累计下载120万次，日均用户203.3万人。2027年计划投入2500亿韩元（约合12.52亿元），其中1700亿韩元GPU租赁预算将依据服务使用数据差异化分配，企业需吸引更多用户才能获得补贴。</p><p class="why">国家级AI服务上线数据与GPU补贴机制披露，属AI产业政策重要进展</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">韩国AI for All</span><span class="chip">GPU补贴</span><span class="chip">公共AI服务</span><span class="chip">SK电讯</span><span class="chip">KT</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/cooleryu/we-audited-1430-chatgpt-background-searches-955-never-repeat-4m6d">我们审计了 1,430 条 ChatGPT 后台搜索查询，95.5% 从不重复</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">基于 780 次完成的商业运行和 1,430 条逐字后台查询，ChatGPT 平均每次运行仅执行 1.83 个查询，每个查询打包约 12.3 个英文单词，而非传闻中的 8 到 20 个短查询。对 71 个提示各重复 10 次的测试显示，95.5%（1,226 条中的 1,171 条）的精确搜索字符串从不重复，直接照搬单次运行的搜索词组是陷阱。</p><p class="why">首次披露的 ChatGPT 后台搜索行为实证数据，刷新对 LLM 检索行为的认知。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">ChatGPT</span><span class="chip">搜索行为审计</span><span class="chip">数据分析</span><span class="chip">LLM</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612193959759131.html">世界人工智能合作组织进入实体化运行新阶段，任命首任秘书长</a>    <span class="score score-mid">70</span>
+  </div>
+<p class="summary">12月19日，世界人工智能合作组织理事会全体会议在上海举行，会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，并围绕2027年合作组织重点工作进行深入交流，形成广泛共识，标志着该组织进入实体化运行的新阶段。</p><p class="why">AI领域国际治理组织实体化运行，属AI主题的重要制度性进展</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">世界人工智能合作组织</span><span class="chip">AI治理</span><span class="chip">国际合作</span><span class="chip">上海</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/techworkslab/a-regression-suite-for-prompts-keeping-the-behavior-you-already-shipped-4f08">提示词的回归测试套件：保住已上线的行为</a>    <span class="score score-mid">68</span>
+  </div>
+<p class="summary">多数提示词与模型改动会破坏原本正常的功能：为修复某类不佳答案修改一条指令并上线，一周后有人报告原本能正确处理的案例现在出错。修复是真实的，破坏同样真实，且无人察觉。回归测试套件正是能发现这类问题的工具。它不是 eval：eval 问的是系统当前有多好，回归测试问的是原有行为是否仍然保留。</p><p class="why">提出提示词回归测试与 eval 的区分，对 LLM 工程实践有参考价值。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">提示工程</span><span class="chip">回归测试</span><span class="chip">LLM</span><span class="chip">质量保障</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/mech_app_ai/9lives-one-test-suite-for-playwright-native-android-and-native-ios-6kn">9lives：一套测试同时覆盖 Playwright、原生 Android 与原生 iOS</a>    <span class="score score-mid">66</span>
+  </div>
+<p class="summary">思路很简单：编写一个 Playwright 测试规格，不经分叉即可在 Chromium、Android 模拟器和 iOS 模拟器上运行。有趣之处在于实现它的抽象层、让 Agent 无需解析日志即可消费结果的结构化追踪格式，以及保持 token 成本低廉的本地 MCP 服务器。</p><p class="why">涉及 MCP 服务器与 Agent 消费测试结果的设计，命中 AI Agent 主题关键词。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Playwright</span><span class="chip">跨端测试</span><span class="chip">MCP</span><span class="chip">Agent工具</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/">网络安全负责人状态堪忧</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">AI 驱动的网络攻击大幅增加，令各企业的 CISO（首席信息安全官）高度警惕，他们对抵御网络犯罪分子和政府背景攻击者的能力感到恐慌和不安。一些人认为最糟糕的情况还在后头。</p><p class="why">涉及 AI 技术带来的安全格局变化，与 AI 动态主题部分相关，可作参考。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI安全</span><span class="chip">网络攻击</span><span class="chip">CISO</span><span class="chip">AI驱动攻击</span><span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.qbitai.com/2026/12/517876.html">对话陈安妮：搞破产了都要做仿生Agent</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">陈安妮接受对话访谈，表示即使破产也要做仿生Agent，其公司Livo致力于打造仿生大脑。摘要仅给出方向性表述，技术细节与进展不明。</p><p class="why">直接涉及Agent方向的创业团队访谈，属AI/Agent主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">仿生Agent</span><span class="chip">Livo</span><span class="chip">仿生大脑</span><span class="chip">创业</span><span class="chip chip-src">qbitai</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.qbitai.com/2026/12/517873.html">两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">两位出身Meta的华人研究者投身仿真RSI方向创业，其机器人弹奏《献给爱丽丝》的演示获得上万点赞。摘要信息不足，具体技术与商业细节无法判断。</p><p class="why">AI领域创业者动态，与AI/Agent画像沾边但偏机器人方向。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Meta</span><span class="chip">机器人</span><span class="chip">RSI</span><span class="chip">创业</span><span class="chip chip-src">qbitai</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（8 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/448.htm">Anthropic 英国员工人均年薪 120 万英镑：103 人薪酬总额 1.2 亿英镑</a>    <span class="score score-mid">68</span>
+  </div>
+<p class="summary">英国卫报援引公司注册处文件报道，Anthropic 2025 年英国员工人均薪酬达 120 万英镑，较 2024 年的 56 万英镑增长 114.29%；103 名员工累计支付 1.208 亿英镑。Anthropic 全球约 5000 名员工，今年 11 月刷新人类史上最大 IPO 纪录，创造了数千名百万富翁。</p><p class="why">头部 AI 公司罕见披露的高薪与 IPO 数据，反映 AI 行业人才与资本热度。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Anthropic</span><span class="chip">薪酬数据</span><span class="chip">IPO</span><span class="chip">英国</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/codestruk_42fd2b79c459070/are-ai-agents-replacing-traditional-saas-1g9i">AI Agent 是否正在取代传统 SaaS？</a>    <span class="score score-mid">65</span>
+  </div>
+<p class="summary">答案是否定的：AI Agent 并未取代传统 SaaS，而是改变了人们使用它的方式。点击、复制和填表等工作如今交给 Agent 代为在同样的软件中完成。这对经营 SaaS 业务、购买大量订阅或决定下一步构建什么的人很重要。数据库、权限和计费不变，变化的是用户每天面对的界面。</p><p class="why">讨论 AI Agent 对 SaaS 产品形态的实质影响，属画像核心主题的方向性观点。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI Agent</span><span class="chip">SaaS</span><span class="chip">产品形态</span><span class="chip">行业观点</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/548.htm">米哈游高明静谈AI创作：始终是辅助工具，无法取代人的灵感与判断</a>    <span class="score score-mid">64</span>
+  </div>
+<p class="summary">在2026年度游戏行业精选案例成果交流会上，米哈游公共事务总监高明静表示AI已从概念层面深度融入内容生产全流程管线，覆盖研发管线多个环节，帮助团队从重复性工作中释放精力。但她强调AI始终是辅助工具，无法取代人的灵感与判断。此前米哈游总裁刘伟表示未来三年计划在AI领域最多投入1000亿元。</p><p class="why">头部游戏公司披露AI深度融入研发管线及千亿级投入计划，属AI应用重要动态</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">米哈游</span><span class="chip">AI创作</span><span class="chip">游戏研发</span><span class="chip">大模型</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/darnio_87fe0a889727331e08/rule-setup-for-an-ai-assistant-practical-ai-agent-instructions-for-safe-automation-5him">AI 助手的规则设置：面向安全自动化的实用 Agent 指令</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">多数团队自动化工作流时会写一个简单的人设提示词并寄希望于模型表现良好。简单聊天尚可，但当助手获得 API、浏览器或代码仓库访问权限后，模糊的提示词就会失效。合理的 AI 助手规则设置能把松散建议转化为可执行的边界，使执行过程可预测、可靠。</p><p class="why">直接讨论 AI Agent 指令设计与安全自动化，命中画像核心主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI Agent</span><span class="chip">提示工程</span><span class="chip">自动化安全</span><span class="chip">Agent指令</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/437.htm">Anthropic CEO 阿莫迪称 Claude AI 像金毛犬</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">Anthropic 首席执行官达里奥·阿莫迪在接受采访时表示，潜意识里把 Claude 想象成一只金毛寻回犬：友好、忠诚、渴望完成任务。谈及 AI 感知能力时，他认为意识尚无科学定论，并以狗类比 AI 的道德地位——与人不对等，但不应被随意对待。</p><p class="why">头部 AI 公司创始人对 Claude 定位与 AI 伦理的个人观点访谈，属 AI 画像主题内的观点性内容。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Anthropic</span><span class="chip">Claude</span><span class="chip">AI 意识</span><span class="chip">访谈</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/519.htm">北京人形熊友军：马拉松是机器人极限测试场景，明年全程不允许跟随</a>    <span class="score score-mid">52</span>
+  </div>
+<p class="summary">北京人形机器人创新中心总经理熊友军在全球生态大会表示，马拉松可一次性检验人形机器人的关节、导航、运动控制与环境感知，是对全产业链能力的检验。赛事规则逐年收紧：第一届基本靠遥操，2026年部分自主，2027年将更多自主甚至全程不允许跟随。他认为赛场全自主与工厂全自主是逐步渗透关系。</p><p class="why">机器人自主控制与AI具身智能进展沾边画像主题，有一定参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">人形机器人</span><span class="chip">北京人形</span><span class="chip">马拉松测试</span><span class="chip">自主运动</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/501.htm">空客今年前 8 个月记录 65 个最高优先级安全漏洞，为去年全年六倍多</a>    <span class="score score-mid">50</span>
+  </div>
+<p class="summary">空客数字化业务执行副总裁透露，今年前 8 个月记录 65 个 P0 级安全漏洞，去年全年仅 10 个，她认为漏洞激增与 AI 有关。攻击者利用漏洞的速度也大幅加快，预计到 2026 年底从披露到利用将缩短至 1 小时以内，公开漏洞数量为去年同期 3 倍。</p><p class="why">涉及 AI 对安全漏洞生态的影响，部分命中 AI 主题，但主体是航空业安全动态。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">空客</span><span class="chip">安全漏洞</span><span class="chip">AI</span><span class="chip">网络安全</span><span class="chip">P0</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.qbitai.com/2026/12/517972.html">MiniMax发布金融AI「终极考卷」，40位专家联手共创</a>    <span class="score score-mid">50</span>
+  </div>
+<p class="summary">摘要仅提及「大Bench理论是对的」，信息不足以判断该金融AI评测基准的具体内容与意义，属信息不足条目，按保守评分处理。</p><p class="why">涉及大模型评测发布，可能相关，但摘要信息不足无法判断实质内容。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">MiniMax</span><span class="chip">金融AI</span><span class="chip">Bench</span><span class="chip chip-src">qbitai</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">9 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612193959754678.html">美股将迎重要调整 Anthropic等五家公司纳入纳指100</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">据纳斯达克交易所公布的纳指100年度重组结果，Anthropic、通用汽车、希尔顿全球、金佰利和Medline五家公司将被纳入，调整于12月21日美股开盘前正式生效。</p><p class="why">AI头部公司Anthropic入纳指100，同时命中美股与AI两大画像主题。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">纳斯达克100</span><span class="chip">Anthropic</span><span class="chip">美股</span><span class="chip">指数调整</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612193959752621.html">美法官裁决要求联邦政府向更多进口商退还关税</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">美国国际贸易法院一名法官18日就关税退款集体诉讼作出裁决，要求海关与边境保护局限期向相关进口商退还被裁定非法的进口关税，涉及退款金额可能超过300亿美元。</p><p class="why">涉及超300亿美元关税退款，对宏观贸易政策与相关企业影响重大。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">关税</span><span class="chip">美国贸易政策</span><span class="chip">法院裁决</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html">各国竞相建设小型核反应堆，但在由谁买单问题上分歧明显</a>    <span class="score score-mid">64</span>
+  </div>
+<p class="summary">核电重新受到青睐，各国政府正转向更便宜、建设更快的小型模块化反应堆（SMR）。然而在融资和成本分摊问题上各方尚未达成一致，谁应该为这类新型核电项目付费成为各国博弈的焦点。</p><p class="why">涉及能源基础设施投资与政策分歧，与宏观财经政策话题相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">小型核反应堆</span><span class="chip">SMR</span><span class="chip">核电政策</span><span class="chip">能源投资</span><span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/507.htm">数据中心成“吞电兽”：美国最大电网运营商警告明年恐轮流停电</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">据The Register报道，美国最大电网运营商PJM希望获得对新建数据中心实施限电的权限，并警告随着电网压力加大，最早2027年夏季可能需要轮流停电。PJM高管表示自2023年起就警告电力供需紧张，当初的风险如今已成电网运行中的现实。</p><p class="why">AI算力扩张引发的电力瓶颈属于产业级问题，兼具宏观与科技产业相关性</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">数据中心</span><span class="chip">PJM电网</span><span class="chip">算力能耗</span><span class="chip">限电风险</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612193959761823.html">「便宜得离谱」！比尔·阿克曼公开喊话优质股或迎投资机会</a>    <span class="score score-mid">61</span>
+  </div>
+<p class="summary">潘兴广场创始人比尔·阿克曼近日在社交平台X上表示，「所有我熟悉的股票都非常便宜，便宜得离谱」。在他看来，当前市场对部分优质企业过于悲观，一些最优秀公司的交易价格已远低于其内在价值，或许正迎来难得的投资机会。</p><p class="why">知名投资人公开看多美股优质资产，属财经主题值得关注的观点信号</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">比尔·阿克曼</span><span class="chip">潘兴广场</span><span class="chip">美股</span><span class="chip">价值投资</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34732706">证监会贯彻中央经济工作会议精神，召开专家企业家座谈会</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">证监会为贯彻中央经济工作会议精神，召开专家与企业家座谈会。摘要未披露具体会议内容与政策方向，信息不足。</p><p class="why">资本市场监管层动向，与财经宏观主题相关但细节缺失。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">证监会</span><span class="chip">中央经济工作会议</span><span class="chip">座谈会</span><span class="chip">资本市场</span><span class="chip chip-src">thepaper</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（3 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612193959756071.html">南非1型口蹄疫纳入今年秋防强制免疫 多家动保上市公司受益</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">近期甘肃、湖北、吉林等多地发布通报，开展SAT1（南非1型）口蹄疫免疫核验工作。自2026年秋防起，南非1型口蹄疫已纳入国家强制免疫范畴，多家动保疫苗上市公司有望受益，业绩或实现增长。</p><p class="why">涉及政策与A股上市公司业绩影响，与财经画像沾边，仅部分相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">口蹄疫</span><span class="chip">强制免疫</span><span class="chip">动保上市公司</span><span class="chip">政策</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612193959753684.html">金融监管总局局长丁向群带队赴山东调研</a>    <span class="score score-mid">52</span>
+  </div>
+<p class="summary">12月17日至18日，金融监管总局局长丁向群赴山东调研防范和打击非法金融活动工作，并主持座谈会，围绕中央经济工作会议精神谋划明年防风险、强监管、促高质量发展重点工作。</p><p class="why">金融监管政策动态，与财经宏观画像相关但非核心方向。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">金融监管</span><span class="chip">丁向群</span><span class="chip">政策调研</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612193959752510.html">聿凡领光获近亿元融资 广州、合肥国资及航天科工系基金联合押注</a>    <span class="score score-mid">48</span>
+  </div>
+<p class="summary">聚焦星上激光通信单机、光传输子系统及硅光异质集成的商业航天企业上海聿凡领光通信完成Pre-A+连续多轮融资，累计获近亿元资金支持，广州、合肥国资及航天科工系基金参与。</p><p class="why">科技产业融资动态，与半导体科技画像沾边但非核心。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">融资</span><span class="chip">商业航天</span><span class="chip">激光通信</span><span class="chip">硅光</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/529.htm">高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合</a>    <span class="score score-high">70</span>
+  </div>
+<p class="summary">高通于12月15日宣布完成对自动驾驶技术公司aiMotive的收购，将为其Snapdragon Ride ADAS平台引入自动驾驶软件、仿真、数据处理和AI能力。aiMotive原属Stellantis集团，产品包括仿真工具aiSim、数据处理工具aiData及芯片AI技术aiWare，高通希望借此加快自动驾驶功能量产部署。</p><p class="why">半导体头部公司重大并购，直接影响汽车芯片与自动驾驶供应链格局</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">高通</span><span class="chip">aiMotive</span><span class="chip">自动驾驶</span><span class="chip">芯片</span><span class="chip">并购</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.qbitai.com/2026/12/517852.html">L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费</a>    <span class="score score-mid">49</span>
+  </div>
+<p class="summary">智己发布最新旗舰车型，起售价31.98万元，将L3级硬件做成标配，并承诺智驾和Token终身免费，还可兼容92号汽油。摘要为发布信息罗列。</p><p class="why">智能汽车与L3硬件落地，与半导体/消费电子画像部分相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">智己</span><span class="chip">L3级</span><span class="chip">智能驾驶</span><span class="chip">新车发布</span><span class="chip chip-src">qbitai</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612193959756162.html">国家级物流大数据平台「物流有数」正式发布</a>    <span class="score score-mid">64</span>
+  </div>
+<p class="summary">12月19日，在中国数联第二届科技创新暨生态伙伴大会上，国家级物流大数据平台「物流有数」正式发布。作为物流供应链行业国家数据公共基础设施，平台承担国家物流一张网的数据联接中枢和标准规范接口职能，推动公共数据资源开发利用。</p><p class="why">国家级数据基础设施发布，与数据工程和公共数据开发利用主题相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">物流大数据</span><span class="chip">数据基础设施</span><span class="chip">物流有数</span><span class="chip">公共数据</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34734069">外交部回应日方连用4个严重</a>    <span class="score score-mid">56</span>
+  </div>
+<p class="summary">外交部回应日方相关行为，指出其严重背离日方承诺的「专守防卫」原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，并严重威胁地区和平稳定。</p><p class="why">涉及国家外交政策表态，属社会政策类较低权重主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">外交部</span><span class="chip">中日关系</span><span class="chip">专守防卫</span><span class="chip">国际秩序</span><span class="chip chip-src">thepaper</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/cj/2026/12-19/10751643.shtml">11月中国用电量增速回升</a>    <span class="score score-mid">48</span>
+  </div>
+<p class="summary">国家能源局12月19日发布数据显示，11月全社会用电量达8720亿千瓦时，同比增长4.3%，较9月、10月分别提高3.1和2.8个百分点，为下半年来最高增速。</p><p class="why">用电量是观察宏观经济的指标，与财经/宏观主题沾边。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">用电量</span><span class="chip">能源数据</span><span class="chip">宏观经济</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/525.htm">全球首例！众擎量产版人形机器人 T800 完成三周空翻特技</a>    <span class="score score-mid">50</span>
+  </div>
+<p class="summary">众擎机器人宣布，量产版人形机器人T800成功完成全球首例三周空翻特技。CEO赵同阳转发视频称，T800身高1.73米、重75-80公斤，原地空翻三圈达1080度，全球无第二家，并称其比液压方案更加强悍。</p><p class="why">机器人领域首次突破性演示，与AI/科技画像部分相关但非核心方向</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">人形机器人</span><span class="chip">众擎机器人</span><span class="chip">T800</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34740547">国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞</a>    <span class="score score-mid">42</span>
+  </div>
+<p class="summary">摘要信息不足。据标题，国产大飞机C919新开上海至澳门航线，首航由全球首架空地互联版C919执飞，属国产民航客机商业化运营的新进展。</p><p class="why">低相关性，与画像中半导体供应链仅沾边，仅备查。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">C919</span><span class="chip">国产大飞机</span><span class="chip">民航航线</span><span class="chip chip-src">thepaper</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
