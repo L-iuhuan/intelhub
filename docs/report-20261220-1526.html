@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-20 15:26</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-20 15:26 · 共 36 条 · 7 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">15 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus">研究人员开发节能LLM：能耗降低96%，仅用2.5瓦即可每秒生成100词</a>    <span class="score score-high">87</span>
+  </div>
+<p class="summary">研究团队从LLM推理过程中移除矩阵乘法，改用更基础的算术运算，大幅降低AI推理的功耗与内存需求，实现2.5瓦功率下每秒输出100词的能效突破。</p><p class="why">LLM推理架构的重大创新突破，同时命中AI与半导体能效两个画像核心关键词</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">LLM</span><span class="chip">能效优化</span><span class="chip">矩阵乘法</span><span class="chip">AI推理</span><span class="chip">节能</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/jhparmar/600k-monthly-agent-calls-sandbox-escapes-pfizers-140-country-ai-rollout-banking-roi-agent-11o6">月度 60 万次 Agent 调用、沙箱逃逸与辉瑞 140 国 AI 部署：银行 ROI 与 Agent 安全</a>    <span class="score score-high">86</span>
+  </div>
+<p class="summary">文章汇总 2026 年企业 Agent 落地动态：Wells Fargo、Bank of America、Customers Bancorp 与 JPMorgan 开始公布 Agent 数量、美元回报及外部 Agent 禁令等硬指标；同期 ServiceNow 漏洞与编码 Agent 扩展入侵事件、沙箱逃逸问题促使企业收紧对 Agent 的信任边界。</p><p class="why">同时覆盖 Agent 规模化落地数据与安全边界问题，命中 ai-agent 画像核心且信息量高。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Agent 安全</span><span class="chip">银行业 AI</span><span class="chip">沙箱逃逸</span><span class="chip">企业落地</span><span class="chip">ROI</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter">AMD在单颗192GB Ryzen芯片上运行DeepSeek 7630亿参数AI模型</a>    <span class="score score-high">85</span>
+  </div>
+<p class="summary">AMD称其192GB内存的Ryzen AI Max+ PRO 495处理器可运行DeepSeek V4.1 Flash，借助SSD上的查找表实现最高每秒32个token的推理速度。</p><p class="why">端侧运行超大参数模型的重要进展，同时命中大模型与芯片两大画像核心主题</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">AMD</span><span class="chip">DeepSeek</span><span class="chip">大模型</span><span class="chip">端侧推理</span><span class="chip">Ryzen AI Max</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/808.htm">OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年</a>    <span class="score score-high">84</span>
+  </div>
+<p class="summary">据金融时报报道，由于亏损和支出膨胀，OpenAI 面临更严苛的融资条件。其计划到 2030 年在芯片、算力和基础设施方面投入 6000 亿美元，截至 9 月底现金及等价物约 1300 亿美元，但预计今年亏损约 450 亿美元，贷款方要求更优惠条款，如缩短融资合同期限。</p><p class="why">OpenAI 财务与算力投入动态直接关系大模型产业格局，核心关注。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">OpenAI</span><span class="chip">融资</span><span class="chip">算力投资</span><span class="chip">亏损</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/debpalash/VoiceStudio">VoiceStudio：全本地化的开源 ElevenLabs 替代品</a>    <span class="score score-high">80</span>
+  </div>
+<p class="summary">VoiceStudio 是开源、完全本地运行的 ElevenLabs 替代方案，支持语音克隆、语音设计、视频配音、听写、转录及有声书制作，覆盖 646 种语言。GitHub 星数高达约 130,933，属 AI 语音生成领域头部开源项目。</p><p class="why">开源本地化 AI 语音工具命中 ai-agent 画像中开源模型与 AI 应用方向，星数极高。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">VoiceStudio</span><span class="chip">语音克隆</span><span class="chip">开源模型</span><span class="chip">本地部署</span><span class="chip">语音合成</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/836.htm">Anthropic 宣布限制 AI 研究后，英伟达官号称「试图限制研究让我们感到困惑」</a>    <span class="score score-high">80</span>
+  </div>
+<p class="summary">英伟达官方 X 账号发文称「试图限制研究让我们感到困惑」，并配黄仁勋此前受访视频，其称希望 AI 普惠每个行业，闭源将阻碍研究与创新，开源是许多行业参与 AI 革命的必要条件。马斯克留言表示赞同。</p><p class="why">英伟达与 Anthropic 围绕 AI 研究限制与开源路线的公开交锋，是 AI 产业格局级动态</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">英伟达</span><span class="chip">Anthropic</span><span class="chip">开源模型</span><span class="chip">黄仁勋</span><span class="chip">AI 研究</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/796.htm">Meta 为 Muse 智能体推出「兴趣」连接器：利用聊天内容为 Facebook 和 Instagram 投放个性化广告</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">据 Axios 报道，Meta 为 Muse 智能体推出「兴趣」（Interests）连接器，允许 Muse 向 Facebook 和 Instagram 分享用户兴趣与购物偏好摘要，用于精准广告投放。现有用户可自选是否开启，但已有其他 Meta 资料的新用户将默认开启；关闭后此前已获取的信息仍可继续使用。</p><p class="why">AI Agent 商业化与数据隐私争议的标志性案例，直接关联大模型应用落地动态。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Meta</span><span class="chip">Muse</span><span class="chip">AI Agent</span><span class="chip">个性化广告</span><span class="chip">数据隐私</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/ag-ui-protocol/ag-ui">AG-UI：Agent-用户交互协议</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">AG-UI 是 Agent 与用户交互协议，旨在将 Agent 引入前端应用。项目在 GitHub 上获得约 23,193 星，属于 AI Agent 领域的热门开源基础设施项目，覆盖 Agent 与前端集成的协议层。</p><p class="why">直接命中 ai-agent 画像核心，Agent 交互协议是 Agent 生态关键基础设施。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AG-UI</span><span class="chip">Agent 协议</span><span class="chip">开源</span><span class="chip">前端集成</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/1jehuang/jcode">jcode：Rust 编写的高性能编码 Agent 框架</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">jcode 是一个用 Rust 编写的高性能编码 Agent 框架，面向重负载的多 Agent 开发工作流设计。项目在 GitHub 上获得约 22,905 星，属于 AI Agent 与开发工具交叉领域的热门项目。</p><p class="why">命中 ai-agent 画像核心关键词，多 Agent 开发工作流属 Agent 技术动态。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">jcode</span><span class="chip">Rust</span><span class="chip">编码 Agent</span><span class="chip">多 Agent</span><span class="chip">开源</span><span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/ganesh_sivakumar_359edfcd/a-voice-agent-can-hear-you-clearly-and-still-interrupt-4928">语音 Agent 能听清你说话，还能恰当打断</a>    <span class="score score-high">75</span>
+  </div>
+<p class="summary">讨论语音 Agent 需要完成的三个不同任务：正确识别词语、判断何时听够可以回复、以及判断何时获得足够共识可以行动。以 Inworld 12 月 17 日发布的 Realtime STT-1.5 为例，该语音转文本模型可在用户说话时流式输出中间结果。</p><p class="why">直接涉及 AI Agent 语音交互技术与新模型发布，属于画像核心主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">语音Agent</span><span class="chip">Inworld</span><span class="chip">Realtime STT-1.5</span><span class="chip">语音识别</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&amp;utm_medium=article">AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">摘要仅包含原文链接，未提供正文内容；从标题可知 AICon 2026 北京站会议落幕，近 90 位嘉宾围绕 AI Agent 的规模化落地与工程边界展开探讨。</p><p class="why">直接命中 AI/Agent 技术动态核心主题，会议聚焦 Agent 落地实践</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI Agent</span><span class="chip">AICon</span><span class="chip">工程化落地</span><span class="chip">规模化</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&amp;utm_medium=article">e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">摘要仅包含原文链接，未提供正文内容；从标题可知该工具 e2e 支持使用自己的 Claude Code 或 Codex 登录，通过 ACP 协议运行代理测试步骤。</p><p class="why">涉及 Claude Code、Codex 等 Agent 工具与 ACP 协议实践，属 AI/Agent 主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Claude Code</span><span class="chip">Codex</span><span class="chip">ACP</span><span class="chip">代理测试</span><span class="chip">e2e</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/karthik_poluri/how-to-add-ai-to-existing-software-without-a-rewrite-4khc">如何在不大重构的情况下为现有软件添加 AI</a>    <span class="score score-mid">59</span>
+  </div>
+<p class="summary">文章介绍为现有软件添加 AI 的方法：选择一个高频任务，通过应用后端接入模型，并在用户已有的工作界面中展示建议；保留现有权限、校验和手工录入，再在扩展功能前评估质量、完成时间和成本。</p><p class="why">属于 AI/LLM 落地实践，与 ai-agent 主题明确相关。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI集成</span><span class="chip">软件改造</span><span class="chip">LLM应用</span><span class="chip">工程实践</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/LEXUGE/robotic">在网站上屏蔽 Anthropic 流量</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">该条目为 Hacker News 热帖，指向 GitHub 项目，介绍如何在网站上屏蔽 Anthropic 的爬虫流量。帖子获得 542 点赞与 261 条评论，讨论热度较高，反映了网站方对 AI 爬虫抓取内容的抵制情绪。</p><p class="why">涉及 AI 公司爬虫与网站的对抗动态，与 AI 生态话题沾边但非核心技术进展。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Anthropic</span><span class="chip">反爬虫</span><span class="chip">AI流量</span><span class="chip">Hacker News</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（1 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/SnailSploit/Claude-Red">Claude-Red：面向 Claude 技能系统的攻防安全技能库</a>    <span class="score score-mid">64</span>
+  </div>
+<p class="summary">Claude-Red 是一个面向 Claude 技能系统的精选攻击性安全技能库，每个技能以结构化 SKILL.md 文件形式为 Claude 注入针对特定攻击面（从 SQL 注入、shellcode 到 EDR 绕过与漏洞利用开发）的专家级方法论。GitHub 星数约 12,786。</p><p class="why">基于 Claude 技能系统的 Agent 安全扩展，与 ai-agent 主题相关但偏安全方向。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Claude</span><span class="chip">安全技能</span><span class="chip">红队</span><span class="chip">prompt 工程</span><span class="chip">开源</span><span class="chip chip-src">github</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">7 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml">全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">全球首条搭载无FMM（ViP）技术的第8.6代AMOLED生产线12月20日在安徽合肥点亮。该产线的点亮标志着新型显示面板制造技术在先进工艺路线上取得突破，属于半导体与显示产业的重要进展。</p><p class="why">全球首条ViP技术AMOLED产线点亮，直接命中半导体与先进制造产业链核心关注点。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">AMOLED</span><span class="chip">ViP技术</span><span class="chip">第8.6代产线</span><span class="chip">合肥</span><span class="chip">新型显示</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml">中科院院士叶志镇：长三角半导体集群呈「一超多强」格局</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">12月20日第二届长三角产业创新发展大会在绍兴开幕。中国科学院院士、浙江大学温州研究院院长叶志镇在主旨演讲中表示，依托上游校企集聚、下游制造密集、校企同域协同迭代等优势，长三角半导体产业集群已形成「一超多强」格局。</p><p class="why">院士级别观点阐述长三角半导体产业集群格局，直接命中半导体产业主题。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">长三角</span><span class="chip">半导体集群</span><span class="chip">集成电路</span><span class="chip">叶志镇</span><span class="chip">产学研协同</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/828.htm">消息称LG电子击败博通获得Meta视频编码转码ASIC芯片设计订单</a>    <span class="score score-high">73</span>
+  </div>
+<p class="summary">据《韩国经济日报》报道，LG电子正为Meta开发用于Instagram视频编码和转码的ASIC芯片，由其SoC中心设计，预计2027年下半年完成开发。该团队在家电与电视芯片设计上积累了低功耗与视频处理经验，定制ASIC在功耗和成本上优于通用CPU、GPU。</p><p class="why">头部公司间定制芯片订单归属的首次披露，涉及半导体设计与科技供应链格局。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">LG电子</span><span class="chip">Meta</span><span class="chip">ASIC</span><span class="chip">视频编码</span><span class="chip">芯片设计</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors">报告警告：美国 130 座 AI 数据中心燃气电厂的排放或与加拿大 2024 年全国排放量相当</a>    <span class="score score-mid">70</span>
+  </div>
+<p class="summary">报告指出，为满足全美 AI 数据中心的电力需求，至少有 130 座天然气电厂正在筹建中，其潜在排放规模可能与加拿大 2024 年全年排放总量相当，凸显 AI 算力扩张背后的能源与环保压力。</p><p class="why">AI 算力基础设施扩张的能耗影响，直接关联半导体与 AI 产业格局</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AI 数据中心</span><span class="chip">燃气电厂</span><span class="chip">碳排放</span><span class="chip">算力能耗</span><span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml">从「工业牙齿」到「工业味精」：湖南「硬核之链」迈向价值链上游</a>    <span class="score score-mid">64</span>
+  </div>
+<p class="summary">报道湖南硬质材料产业链升级：长沙厚0.089毫米钛箔用于折叠屏与精密电子器件，株洲直径0.15毫米微钻棒材是PCB电路板核心材料，怀化高纯三氧化二锑成为光伏与半导体关键材料，产业链正迈向价值链上游。</p><p class="why">涉及PCB、半导体关键材料与消费电子供应链，属半导体主题的中等权重进展。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">硬质材料</span><span class="chip">PCB</span><span class="chip">钛箔</span><span class="chip">半导体材料</span><span class="chip">产业链升级</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/815.htm">消息称三星电子已在测试智能手表用 Micro LED 样品，探索取代 OLED 可行性</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">韩媒 ETNEWS 报道，三星电子 MX 业务正在测试用于智能手表的 Micro LED 显示样品，以评估在 Galaxy Watch 中取代 OLED 的可行性。Micro LED 无机材料体系可避免烧屏，亮度和能效更优，但微米级 LED 制备装配复杂，商用受阻，苹果已于 2024 年结束相关开发。</p><p class="why">半导体显示技术路线重要动态，涉及 Micro LED 商用化探索。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">三星</span><span class="chip">Micro LED</span><span class="chip">OLED</span><span class="chip">智能手表</span><span class="chip">显示面板</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/806.htm">6G 工业场景技术试验在湖北武汉启动，助力产线机械臂摆脱有线连接</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">按工业和信息化部 6G 创新发展部省协同试点要求，电信运营商、设备商联合制造企业在武汉启动 6G 工业场景技术试验。试验由中国移动依托武汉 TCL 空调工厂开展，围绕工业控制、智能物流、数字孪生等方向验证技术，让生产线上的机械臂和机器人摆脱有线连接。</p><p class="why">6G 产业化落地试验，涉及通信与智能制造供应链，具产业参考价值。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">6G</span><span class="chip">中国移动</span><span class="chip">工业互联网</span><span class="chip">工信部</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">7 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml">韩文秀：地方政府隐性债务于2028年底之前清零</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">中央财办分管日常工作的副主任韩文秀表示，将扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债；地方政府隐性债务须在2028年底前清零，地方政府融资平台须在2027年6月底前退出。</p><p class="why">涉及地方政府债务化解的明确时间表，属宏观政策核心动态，对财经宏观关注者影响重大</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">地方债务</span><span class="chip">隐性债务</span><span class="chip">化债</span><span class="chip">韩文秀</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959912618.html">日本央行加息 利率创31年来最高</a>    <span class="score score-high">75</span>
+  </div>
+<p class="summary">当地时间12月18日，日本央行宣布12月货币政策会议结果，以7比2的投票决定将政策利率从1.25%上调至1.5%，符合市场预期，政策利率达到31年来最高水平。</p><p class="why">央行加息与利率动态直接命中财经宏观画像核心主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">日本央行</span><span class="chip">加息</span><span class="chip">货币政策</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959910332.html">商务部：2027年要把扩大内需和就业优先战略摆在突出位置</a>    <span class="score score-high">74</span>
+  </div>
+<p class="summary">商务部党组扩大会议强调，2027年要把实施扩大内需战略和就业优先战略摆在突出位置，推动消费扩容提质，优化消费品以旧换新政策，实施零售业创新提升工程，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点。</p><p class="why">国家层面宏观政策与消费部署，直接命中财经宏观与社会政策主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">商务部</span><span class="chip">扩大内需</span><span class="chip">消费政策</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959913193.html">东吴证券：内需板块将成为2027年重要的胜负手</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">东吴证券表示，2027年A股超额收益或仍来自大类风格把握。成长风格可能受流动性周期和业绩增速下行压制，具备估值低、预期低、仓位低特征的内需板块将成为胜负手；成长方向结构性机会可能来自AI应用和国产算力方向。</p><p class="why">A股年度策略研判，且提及AI应用与国产算力，跨宏观与AI主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">A股策略</span><span class="chip">内需板块</span><span class="chip">AI应用</span><span class="chip">国产算力</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml">浙江构建耐心资本支持企业科创 省级基金规模超3500亿元</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">浙江省创新投资集团投资总监王拯20日在绍兴表示，浙江省级基金体系规模已超3500亿元，其中创投基金存续期最长达20年，旨在引导长期资本投早、投小、投硬科技，支持企业科技创新。</p><p class="why">大规模政府引导基金投向硬科技，兼具财经与科技产业视角，有一定参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">耐心资本</span><span class="chip">浙江</span><span class="chip">省级基金</span><span class="chip">科创投资</span><span class="chip chip-src">chinanews</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（2 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959906194.html">下周资本市场大事提醒：中国LPR、工业利润发布，美股节前迎通胀考验</a>    <span class="score score-high">70</span>
+  </div>
+<p class="summary">12月21日将公布1年、5年期贷款市场报价利率(LPR)；12月27日公布1至11月规模以上工业企业利润。本轮油价调整窗口为12月24日24时，截至12月18日测算参考原油均价82.61美元/桶，变化率-6.59%，国内汽柴油零售价预计下调330元/吨。</p><p class="why">直接覆盖利率、宏观数据与行情前瞻，是财经宏观主题的核心信息。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">LPR</span><span class="chip">工业利润</span><span class="chip">油价调整</span><span class="chip">下周前瞻</span><span class="chip">美股</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959908313.html">1元红线压顶、2只ST股锁定面值退市，年末保壳与撬板同步上演</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">本周低价股的“死亡螺旋”在年末行情中集中上演。12月14日至18日，全市场区间跌幅前十几乎被ST股包揽，9只ST股与金科股份跌幅均超30%，*ST晶华一周下跌59.06%居首。按规则，连续20个交易日收盘价低于1元将触发交易类强制退市且不进入退市整理期。</p><p class="why">A股退市机制与年末行情动态，属于财经宏观主题的行情观察。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">ST股</span><span class="chip">面值退市</span><span class="chip">低价股</span><span class="chip">A股</span><span class="chip">退市规则</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/818.htm">央视解读充电宝新规：过渡期内乘坐境内航班仍可正常随身携带</a>    <span class="score score-mid">56</span>
+  </div>
+<p class="summary">中国民航局12月11日就旅客携带充电宝乘机规定公开征求意见，禁止携带未标明额定能量、无CCC标识的充电宝。央视解读指出新规核心是增加新国标3C认证要求，新国标明年4月1日实施，增加针刺、老化析锂检测、过充锁死等考核，过渡期内境内航班仍可正常携带。</p><p class="why">影响广大旅客的民航安全新规权威解读，属民生政策主题。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">充电宝新规</span><span class="chip">3C认证</span><span class="chip">民航局</span><span class="chip">移动电源新国标</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/825.htm">印度拟规范未成年人使用社交媒体，要求平台关闭推荐算法</a>    <span class="score score-mid">54</span>
+  </div>
+<p class="summary">印度国家儿童权益保护委员会发布指导方针草案，要求平台为18岁以下用户关闭算法驱动的信息流、推荐引擎和自动播放，13至15岁儿童停用AI聊天机器人和陪伴型服务，并需以用户自报之外的方式核实年龄。草案并非禁令，若通过将迫使Meta、谷歌等重设计儿童访问方式。</p><p class="why">涉及算法推荐与AI机器人的青少年监管政策，与国家政策主题相关且涉及AI治理。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">印度监管</span><span class="chip">未成年人保护</span><span class="chip">社交媒体算法</span><span class="chip">AI聊天机器人</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/835.htm">7 项核心工艺：北京人形中试验证平台实现「机器人造机器人」</a>    <span class="score score-mid">51</span>
+  </div>
+<p class="summary">北京人形机器人创新中心 CTO 唐剑在 2026 北京人形全球生态伙伴大会上介绍，该中试验证平台在国内率先落地机器人智造机器人产线，已完成头部轴承压装、芯片安装、航插头装配等 7 项核心工艺的自主精密作业。</p><p class="why">具身智能制造产线的国内首次落地，与 AI 及先进制造有部分关联，值得关注</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">人形机器人</span><span class="chip">智能制造</span><span class="chip">北京人形机器人创新中心</span><span class="chip">中试平台</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959913670.html">乌国防部长证实乌军袭击克里米亚大桥</a>    <span class="score score-mid">50</span>
+  </div>
+<p class="summary">乌克兰国防部长赫马拉20日在国防部社交媒体发文称，乌军当天对克里米亚大桥发动打击，大桥拱桥、支撑结构及铁路轨道被破坏，铁路运输中断。</p><p class="why">低相关性，仅备查，地缘事件或间接影响宏观市场</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">俄乌局势</span><span class="chip">克里米亚大桥</span><span class="chip">地缘政治</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/">通过约束集解释反问题的可辨识性</a>    <span class="score score-mid">48</span>
+  </div>
+<p class="summary">本文讲解反问题中的局部可辨识性判定方法：提出基于 Hessian 行列式的检验方法，并通过一个双参数玩具模型说明约束集的交角如何决定损失函数的病态程度。文章发表于 Towards Data Science。</p><p class="why">属于数据科学方法论文章，与数据处理主题部分相关，可作理论参考。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">反问题</span><span class="chip">可辨识性</span><span class="chip">Hessian</span><span class="chip">数据科学</span><span class="chip chip-src">towardsdatascience</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW?utm_source=rss&amp;utm_medium=article">Uber 通过模块化架构和隔离式集群重构广告市场</a>    <span class="score score-mid">42</span>
+  </div>
+<p class="summary">摘要仅包含原文链接，未提供正文内容；从标题可知 Uber 采用模块化架构与隔离式集群的方式对其广告市场系统进行重构。</p><p class="why">大型系统架构重构案例，与数据处理主题部分相关，摘要信息不足</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Uber</span><span class="chip">模块化架构</span><span class="chip">广告系统</span><span class="chip">集群隔离</span><span class="chip chip-src">infoq</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-bp<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/simantdhakal/excel-totals-wrong-5-silent-mistakes-that-break-your-sum-1pf7">Excel 求和出错？导致 SUM 结果错误的 5 个隐形错误</a>    <span class="score score-mid">41</span>
+  </div>
+<p class="summary">电子表格总计数字悄悄出错最伤信任：公式看起来正常、没有报错，但底部数字与手工相加不符，若未检查就会流入报告、发票或预算。作者多年修复他人表格，总结出五个不会自我暴露的常见元凶，并介绍如何快速识别。</p><p class="why">涉及报表与预算数据准确性，与财务分析主题沾边，参考价值一般。</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">Excel</span><span class="chip">数据校验</span><span class="chip">财务报表</span><span class="chip">公式错误</span><span class="chip chip-src">devto</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
