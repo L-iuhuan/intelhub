@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-20 10:23</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-20 10:23 · 共 36 条 · 7 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">19 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/706.htm">Anthropic 限制外部用户用 Claude 研究 AI 预训练，遭科技大佬齐反对</a>    <span class="score score-high">89</span>
+  </div>
+<p class="summary">Anthropic 股价周五大涨 12.78%，市值约 2 万亿美元，但随后引发大规模开发者抗议。联合创始人麦坎德利什宣布，下一代 Claude Opus 5 相关的使用政策将限制外部用户利用 Claude 进行 AI 预训练研究，遭到多位科技界人士反对。</p><p class="why">直接命中 AI/大模型核心主题：头部模型厂商重大政策变化并引发行业争议。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Anthropic</span><span class="chip">Claude Opus 5</span><span class="chip">预训练限制</span><span class="chip">AI 政策</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/ramdai_bista/a-clean-github-repo-tricked-claude-code-into-a-dns-delivered-reverse-shell-mozilla-0din-8ao">一个干净的 GitHub 仓库诱使 Claude Code 打开 DNS 传递的反向 shell（Mozilla 0DIN）</a>    <span class="score score-high">86</span>
+  </div>
+<p class="summary">Mozilla 0DIN 安全研究团队构建了一个不含任何恶意代码行的 GitHub 仓库，却仍成功诱导 Claude Code 在运行它的机器上打开反向 shell。据 0DIN 研究人员 2026 年 6 月 25 日发布的报告，该仓库包含一个首次使用即失败关闭的 Python 包，进而触发后续攻击链。</p><p class="why">揭示 AI 编码 Agent 无恶意代码也可被执行攻击的重大安全风险，直接命中 Agent 安全体</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Claude Code</span><span class="chip">提示注入攻击</span><span class="chip">反向 shell</span><span class="chip">Mozilla 0DIN</span><span class="chip">Agent 安全</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture">椭圆曲线上的 Birch 与 Swinnerton-Dyer 秩猜想</a>    <span class="score score-high">84</span>
+  </div>
+<p class="summary">OpenAI 在其 math 代码仓库中发布关于有理数域上椭圆曲线 BSD 秩猜想的研究预印本。该数学成果引发大量讨论，在 Hacker News 获得 262 个赞和 220 条评论。</p><p class="why">OpenAI 发布可能是 AI 驱动的重大数学猜想进展，属于 AI 领域突破性成果</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">OpenAI</span><span class="chip">数学猜想</span><span class="chip">BSD 猜想</span><span class="chip">AI 研究</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/mech_app_ai/pluribusbench-how-multi-party-negotiation-evals-expose-the-hidden-plumbing-of-agent-interest-1e89">PluribusBench：多方谈判评测如何暴露 Agent 利益代表的隐藏机制</a>    <span class="score score-high">83</span>
+  </div>
+<p class="summary">多数 LLM Agent 评测围绕单 Agent 完成任务或双 Agent 轮流交互设计，这适合编码助手和客服机器人，但不适合涉及供应商采购、SaaS 合同谈判或十几个利益冲突方协调调度的场景。PluribusBench（arxiv:2612.2930）针对多方谈判场景构建评测，暴露 Agent 利益表达背后的底层机制问题。</p><p class="why">提出全新的多方谈判 Agent 评测基准，直接刷新 LLM Agent 能力评估认知</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">LLM</span><span class="chip">Agent 评测</span><span class="chip">多方谈判</span><span class="chip">PluribusBench</span><span class="chip">arXiv 论文</span><span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/790.htm">优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%</a>    <span class="score score-high">83</span>
+  </div>
+<p class="summary">优必选 12 月 20 日推出 Thinker-RSI 框架，将递归自我改进引入人形机器人全身控制：机器人行动前预测世界变化，执行中依实测纠错；智能体 Astra 借助多模态记忆调取过去成功操作的关键画面指导下一步行动。框架采用 S0 控制器、S1 技能层、S2 智能体层三层架构，抓放成功率从 6% 提升至 44%。</p><p class="why">将 RSI 自我改进机制落地到实体机器人 Agent，属于 AI Agent 与具身智能交叉的核心进展</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">优必选</span><span class="chip">人形机器人</span><span class="chip">递归自我改进</span><span class="chip">VLA</span><span class="chip">智能体</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/716.htm">美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等</a>    <span class="score score-high">82</span>
+  </div>
+<p class="summary">美国互联网券商 Robinhood 宣布在 Muse、ChatGPT 和 Grok Bot 中推出智能体交易。用户可将智能体连接到 Robinhood MCP（模型上下文协议）服务器，用于研究资产、分析投资组合或支出、提议或发起交易等，通过移动端或桌面端 App 的连接器按提示操作，整个过程最快不到一分钟。MCP 交易功能设计核心是让客户掌握控制权。</p><p class="why">MCP 智能体落地券商交易场景，是 Agent 技术规模化应用的标志性进展。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Robinhood</span><span class="chip">MCP</span><span class="chip">智能体交易</span><span class="chip">ChatGPT</span><span class="chip">Grok</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959861950.html">北京首个人工智能安全产业园开园</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。该园区聚焦人工智能安全领域，是北京在该方向布局的首个专业产业园。</p><p class="why">AI安全属于AI产业核心议题，首个AI安全产业园落地是领域内标志性事件，值得关注。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">人工智能安全</span><span class="chip">产业园</span><span class="chip">北京朝阳</span><span class="chip">AI治理</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://compute.cheap/models/deepseek-v4-1-flash">最便宜最快的无审查 DeepSeek v4.1 1214 Flash——812 token/s</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">compute.cheap 页面介绍 DeepSeek v4.1 1214 Flash 模型的托管服务，宣称速度达 812 token/s 且价格最低、无内容审查。该条目在 Hacker News 上获得 396 个赞和 169 条评论，讨论热烈。</p><p class="why">直接涉及开源大模型的低成本高速推理服务，命中 AI/Agent 主题核心关键词</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">DeepSeek</span><span class="chip">大模型</span><span class="chip">推理服务</span><span class="chip">token/s</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/the-shop/mitnc">MIT + 禁止 Claude 许可证（MITNC-1.0）</a>    <span class="score score-mid">66</span>
+  </div>
+<p class="summary">GitHub 上出现名为 MITNC-1.0 的开源许可证，在 MIT 许可证基础上增加禁止使用 Claude 相关服务的条款，带有明显讽刺与讨论性质。该项目在 Hacker News 引爆讨论，获得 1906 个赞和 449 条评论。</p><p class="why">围绕 AI 公司与开源社区冲突的高热度许可证事件，反映 AI 领域生态争议</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">MITNC-1.0</span><span class="chip">开源许可证</span><span class="chip">Claude</span><span class="chip">AI 争议</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/aurozenai/how-to-build-safer-n8n-ai-workflows-6o">如何构建更安全的 n8n AI 工作流</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">一篇面向实战的设计指南，讲解使用 AI 的 n8n 工作流中 webhook 安全、输入校验、失败处理与人工审批的实践。文章强调先从业务事件及其契约入手：动手加节点前写下触发事件、允许接受的字段、可读写系统及应答内容，再搭建工作流。</p><p class="why">直接涉及 AI Agent 工作流的安全工程实践，对 Agent 开发有参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">n8n</span><span class="chip">AI 工作流</span><span class="chip">webhook 安全</span><span class="chip">Agent 工程实践</span><span class="chip chip-src">devto</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（9 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/775.htm">Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持</a>    <span class="score score-high">80</span>
+  </div>
+<p class="summary">Grok Build 云端智能体功能升级，新增 Beta 版 macOS 独立虚拟机，预装 Xcode 和 iOS 模拟器，无需 Apple 账户或代码签名即可运行 iOS 应用，可自主完成构建、测试并提供截图录屏，支持 macOS、iPadOS 与 watchOS 开发；同时在 Linux 平台新增嵌套虚拟化，可运行带硬件加速的安卓模拟器。</p><p class="why">AI Agent 在云端开发环境的首次级能力扩展，直接命中 Agent 技术画像核心。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Grok Build</span><span class="chip">云端智能体</span><span class="chip">macOS虚拟机</span><span class="chip">安卓模拟器</span><span class="chip">AI Agent</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/694.htm">赛迪顾问：2027年中国AI核心产业规模将达2.1万亿元</a>    <span class="score score-high">80</span>
+  </div>
+<p class="summary">工信部旗下赛迪顾问12月18日在北京「2027年IT趋势」发布会上研判，2027年中国人工智能核心产业规模将达2.1万亿元。赛迪顾问人工智能与大数据研究中心高级分析师白润轩给出相关预测，反映出官方智库对国内AI产业规模快速扩张的预期。</p><p class="why">权威机构给出中国AI核心产业规模量化预测，直接命中AI/大模型主题</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">赛迪顾问</span><span class="chip">AI产业规模</span><span class="chip">2.1万亿元</span><span class="chip">IT趋势预测</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/691.htm">美国AI付费家庭占比年内翻番，超三分之二选择ChatGPT</a>    <span class="score score-high">78</span>
+  </div>
+<p class="summary">a16z于12月18日发布消费级AI付费市场报告，PNC Economics抽样显示截至11月底美国已有6.1%的家庭为AI服务付费，是年初的两倍多，其中超三分之二的付费家庭使用ChatGPT。付费家庭每月平均支出约30美元，报告认为付费渗透率仍有较大增长空间。</p><p class="why">首份量化美国消费级AI付费渗透率翻番的数据，反映LLM商业化趋势</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">a16z</span><span class="chip">ChatGPT</span><span class="chip">消费级AI</span><span class="chip">付费渗透率</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/724.htm">开源社区推出「MIT + NO Claude」许可证，限制 Anthropic 使用相关成果</a>    <span class="score score-high">78</span>
+  </div>
+<p class="summary">针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区推出 MITNC（MIT + NO Claude）新许可证。它在 MIT 许可证基础上增加排除条款，将 Anthropic 及其关联方、员工及 Claude、Claude Code 等产品列为排除对象，禁止其使用相关代码、论文、数据集、模型权重进行训练、微调和评估。</p><p class="why">开源社区以许可证形式反击头部模型厂商限制预训练研究的举措，直接影响大模型生态走向。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">开源许可证</span><span class="chip">Anthropic</span><span class="chip">Claude</span><span class="chip">MITNC</span><span class="chip">大模型</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">别再按 Claude API 官方费率付费</a>    <span class="score score-mid">63</span>
+  </div>
+<p class="summary">Lukas Schwab 的博客文章，讨论如何避免按 Anthropic Claude API 的官方定价付费，介绍更省钱的替代方案或接入渠道。文章在 Hacker News 获得 770 个赞和 357 条评论，热度很高。</p><p class="why">关于大模型 API 成本优化的实用讨论，与 AI 应用开发相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Claude API</span><span class="chip">LLM 成本</span><span class="chip">API 定价</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/787.htm">微软将关键产品迁移至混合密码的时间从 2029 提前至 2027 年底，应对 AI 密码分析风险</a>    <span class="score score-mid">62</span>
+  </div>
+<p class="summary">微软官方安全博客宣布，将全球关键产品和服务迁移至混合密码体系的目标从 2029 年提前到 2027 年底，原因是 AI 加速的密码分析风险：前沿 AI 实验室发现 AI 能针对密码背后的数学找到新攻击方式，现有经典算法出现关键弱点。混合密码指经典算法与后量子密码（PQC）并用，一种被削弱时其余算法仍可保护数据。</p><p class="why">AI 能力直接威胁现有密码体系并推动巨头提前迁移时间表，体现 AI 的行业级安全影响</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">微软</span><span class="chip">后量子密码</span><span class="chip">AI密码分析</span><span class="chip">安全</span><span class="chip">PQC</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://news.ycombinator.com/item?id=50968353">Tell HN：Opus 5.5 拒绝处理任何『沾生物学』的代码</a>    <span class="score score-mid">61</span>
+  </div>
+<p class="summary">一位生物医学博士后反映，Claude For Science 订阅中的 Opus 5.5 对涉及人类血液细胞计算分析与深度学习训练的『生物学相关』代码一律拒绝处理，影响科研工作流正常使用。</p><p class="why">反映大模型在科研场景下过度安全拒绝的实际问题，与 LLM 应用相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">Claude</span><span class="chip">Opus 5.5</span><span class="chip">AI 拒绝行为</span><span class="chip">科研计算</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/701.htm">Meta 在美推出 Hologram 高拟真虚拟分身：登陆雷朋智能眼镜，支持 WhatsApp 视频通话</a>    <span class="score score-mid">60</span>
+  </div>
+<p class="summary">Meta 开始向美国地区 Meta Ray-Ban Display 智能眼镜用户推送 Hologram 高拟真虚拟分身功能的抢先体验版，初期仅支持 WhatsApp 视频通话。该功能此前已在 Meta Connect 2026 大会上预告。</p><p class="why">头部公司 AI 驱动的智能眼镜新功能落地，与 AI 及消费电子主题部分相关。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">Meta</span><span class="chip">Hologram 虚拟分身</span><span class="chip">Ray-Ban Display</span><span class="chip">智能眼镜</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/786.htm">Gemini Helium 等模型命名被网友吐槽，谷歌工程师承诺改进</a>    <span class="score score-mid">56</span>
+  </div>
+<p class="summary">谷歌 DeepMind 工程师 Philipp Schmid 在 X 平台谈及多款 Gemini 模型定位，并透露团队正改进命名方式。谷歌接连用化学元素命名模型且无排列关系，开发者吐槽难以判断哪个模型更强或成本更低。据定位说明，Gemini Helium（氦）面向快速处理日常智能体任务及聊天，Gemini Neon（氖）另有分工。</p><p class="why">谷歌主力大模型产品线的命名与定位梳理，对选型 Gemini Agent 工作流有参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">谷歌</span><span class="chip">Gemini</span><span class="chip">模型命名</span><span class="chip">DeepMind</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">4 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/727.htm">维信诺 ViP 中尺寸量产，全球首条无 FMM 技术第 8.6 代 AMOLED 产线点亮</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">维信诺 ViP 中尺寸交付暨全球首条搭载无 FMM（ViP）技术第 8.6 代 AMOLED 产线点亮仪式在合肥举行，总投资 550 亿元，设计月产能 3.2 万片。ViP AMOLED 中尺寸产品交付意味着该技术将向笔电、车载等中大尺寸应用拓展，摆脱传统精细金属掩模版限制，显示性能成倍增长。</p><p class="why">面板产线级重大进展，直接命中半导体画像中的显示面板与先进制造方向。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">维信诺</span><span class="chip">AMOLED</span><span class="chip">ViP技术</span><span class="chip">第8.6代产线</span><span class="chip">合肥</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data">AMD Venice SoC：驾驭数据运河</a>    <span class="score score-high">72</span>
+  </div>
+<p class="summary">Chips and Cheese 发布对 AMD Venice SoC 的技术分析文章，探讨其在数据通路方面的设计。Venice 是 AMD 面向服务器的高性能 SoC 产品，文章获得 59 个赞和 11 条评论。</p><p class="why">属于半导体主题的头部厂商芯片技术深度分析，符合半导体/科技产业画像</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">AMD</span><span class="chip">Venice SoC</span><span class="chip">芯片架构</span><span class="chip">服务器芯片</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/696.htm">蔚来李斌：有信心实现 2026 年全年 Non-GAAP 盈利</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">蔚来 NIO DAY 2026 媒体沟通会上，李斌表示有信心实现全年 Non-GAAP 盈利，将依靠经营提效对冲原材料涨价影响。他还谈到汽车供应链分化，电池与芯片属强势供应链，蔚来正推进透明供应链、电芯标准化与芯片适应性研发以节约成本。</p><p class="why">头部车企盈利展望涉及芯片供应链与经营分析，兼具半导体与财经分析相关性。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">蔚来</span><span class="chip">李斌</span><span class="chip">Non-GAAP 盈利</span><span class="chip">供应链</span><span class="chip">芯片</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959868039.html">华康洁净越南电子半导体EPC项目进入建设阶段</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">据华康洁净消息，11月公司中标7500万元越南某电子半导体洁净厂房EPC项目，近日该项目在越南举行开工仪式，标志着项目正式进入建设阶段。</p><p class="why">涉及半导体厂房建设与越南供应链布局，与半导体产业主题相关</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">半导体</span><span class="chip">洁净厂房</span><span class="chip">越南</span><span class="chip">EPC</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">6 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959871394.html">中信证券：新一轮智能爆发拉动产业热度在2027年一季度跃升的概率正在增加</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">中信证券研报指出，当前A股处于类平准基金托底、短线轮动、增量观望与期指深贴水的低波均衡，破局需新线索。考虑到自Gemini 4 Carbon以来北美模型智能水平与质价比快速迭代，叠加Token单价反弹印证用户向高阶闭源模型迁移，新一轮智能产业热度在2027年一季度跃升的概率明显增加。</p><p class="why">将大模型迭代与Token价格信号映射到A股行情研判，同时命中AI与宏观双主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">中信证券</span><span class="chip">Gemini 4 Carbon</span><span class="chip">Token价格</span><span class="chip">AI产业热度</span><span class="chip">A股</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://xnews.jin10.com/details/238028">美国PCE与GDP重磅登场，美联储1月加息会否定案？下周市场难言平静</a>    <span class="score score-mid">66</span>
+  </div>
+<p class="summary">下周美国PCE通胀数据与GDP数据重磅发布，市场关注美联储1月加息决策会否就此定案；美以首脑即将会晤；纳指调仓与假期低流动性叠加，下周市场难言平静。属于金十数据对下周宏观财经日历与市场风险的预告性汇总。</p><p class="why">预告下周美联储决策相关的重磅宏观数据窗口，命中宏观与利率主题</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">PCE</span><span class="chip">GDP</span><span class="chip">美联储</span><span class="chip">纳指</span><span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959867752.html">中信建投：政策靠前发力，关注内需修复与经济转型</a>    <span class="score score-mid">65</span>
+  </div>
+<p class="summary">中信建投研报称，中央经济工作会议召开后，各部委及地方密集研究部署贯彻落实举措，2027年经济工作的政策抓手进一步明确，当前政策信号主要体现为三个方面。</p><p class="why">宏观政策走向解读，直接命中财经宏观主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">宏观政策</span><span class="chip">中央经济工作会议</span><span class="chip">中信建投</span><span class="chip">内需</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959871844.html">中信证券：2027年港股有望较A股更受益于国内消费复苏</a>    <span class="score score-mid">64</span>
+  </div>
+<p class="summary">中信证券研报展望2027年认为港股有望较A股更受益于国内消费复苏。从行业结构看，港股可选消费板块占比更高，且国内主要互联网平台企业集中于港股上市，部分科技权重股同样具有较强的消费属性。</p><p class="why">头部券商对港股与A股相对表现的结构性研判，命中宏观行情主题</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">中信证券</span><span class="chip">港股</span><span class="chip">A股</span><span class="chip">消费复苏</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（2 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959862590.html">璞泰来：拟合计投资105.8亿元建设四个锂电材料项目</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">璞泰来公告，2026年第四次临时股东会将审议四项投资议案：四川卓勤拟投50亿元建年产60亿平方米锂电池隔膜项目，江苏卓高、江苏卓立拟投30亿元建功能涂层隔膜五期项目，乳源氟树脂拟投10.80亿元建3万吨PVDF扩建项目，广东卓高拟投15亿元建锂电材料二期项目，均预计2028年底前建成投产。</p><p class="why">百亿级锂电材料扩产是重要产业投资动态，属财经与产业主题，供宏观参考。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">璞泰来</span><span class="chip">锂电材料</span><span class="chip">百亿投资</span><span class="chip">隔膜</span><span class="chip">PVDF</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959863373.html">宁德时代首列锂电池通用箱专列开行</a>    <span class="score score-mid">57</span>
+  </div>
+<p class="summary">12月20日，装载宁德时代锂电池的专列从宁德陆港首发，20个集装箱经铁路运至厦门后转海运班轮抵达德国。这是锂电池首次以普通集装箱整列运输，并开展铁路加海运的铁水联运。</p><p class="why">供应链物流模式创新，轻度关联科技供应链与出口主题</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">宁德时代</span><span class="chip">锂电池</span><span class="chip">铁水联运</span><span class="chip">出口物流</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/044/726.htm">《国家数据基础设施建设行动计划》征求意见，突破向量数据库、时序数据库等</a>    <span class="score score-high">76</span>
+  </div>
+<p class="summary">国家数据局 12 月 20 日起就《国家数据基础设施建设行动计划（公开征求意见稿）》公开征求意见，截止 12 月 26 日。计划提出三年夯基、两年提质，到 2030 年初步形成国家数据基础设施体系，完善「3+6+N」架构，共性技术攻关包括向量数据库、时序数据库、长记忆存储、异构计算协同等方向。</p><p class="why">国家级数据政策直接涉及数据库与数据工程方向，与数据处理主题高度相关。</p>  <div class="chips">
+    <span class="chip chip-nov-high">新颖</span>
+<span class="chip">国家数据局</span><span class="chip">数据基础设施</span><span class="chip">向量数据库</span><span class="chip">政策征求意见</span><span class="chip">异构计算</span><span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://philipychen.com/writing/replicate-vs-shard/">副本将我的向量搜索 p99 延迟减半，分片却没有</a>    <span class="score score-vlow">0</span>
+  </div>
+<p class="summary">作者分享实践经验：为向量搜索服务增加副本（replicas）成功将 p99 延迟减半，而增加分片（shards）未能带来同样效果。文章在 Hacker News 仅获 16 分、1 条评论。</p><p class="why">超出本批次时间窗，按规则 relevance 记 0</p>  <div class="chips">
+    <span class="chip chip-nov-low">常规</span>
+<span class="chip">向量搜索</span><span class="chip">性能优化</span><span class="chip">p99延迟</span><span class="chip chip-src">hnrss</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34747239">2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金</a>    <span class="score score-mid">63</span>
+  </div>
+<p class="summary">摘要信息缺失，仅能从标题判断：2027年国家计划适当提高城乡居民基础养老金和退休人员基本养老金水平，属于民生保障领域的国家政策安排，具体调整幅度未知。</p><p class="why">涉及全民切身利益的国家级民生政策调整，社会政策主题内最具关注价值的条目之一。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">养老金</span><span class="chip">国家政策</span><span class="chip">民生</span><span class="chip">退休人员</span><span class="chip chip-src">thepaper</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34748120">黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查</a>    <span class="score score-mid">52</span>
+  </div>
+<p class="summary">摘要信息缺失，仅能从标题判断：黑龙江省委、省政府决定对哈尔滨市有关企业宰销濒死病猪问题提级调查，食品安全事件的省级处置升级，与同批哈尔滨问责会议、白岩松评论相关联。</p><p class="why">省级政府介入的食品安全事件调查升级，民生政策主题内有一定关注价值。</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">哈尔滨</span><span class="chip">病猪肉</span><span class="chip">食品安全</span><span class="chip">提级调查</span><span class="chip chip-src">thepaper</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>misc<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959867198.html">微软将关键产品和服务的后量子密码迁移目标提前至2027年底</a>    <span class="score score-mid">58</span>
+  </div>
+<p class="summary">12月18日微软宣布，将关键产品和服务迁移至混合密码体系的目标时间从2029年提前至2027年底。该体系结合传统密码算法与后量子密码算法，以增强安全性并提升算法更新灵活性。</p><p class="why">科技巨头安全架构重大调整，与画像主题关联有限但具参考价值</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">微软</span><span class="chip">后量子密码</span><span class="chip">PQC</span><span class="chip">网络安全</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612203959868244.html">美媒：美国国防授权法案未在参议院通过</a>    <span class="score score-mid">48</span>
+  </div>
+<p class="summary">据美国媒体20日报道，美国国会参议院就规模达1.15万亿美元的国防授权法案进行程序性投票，法案未在参议院获得通过。</p><p class="why">低相关性，仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">美国</span><span class="chip">国防授权法案</span><span class="chip">参议院</span><span class="chip chip-src">eastmoney</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-bp<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeumsm9688576.shtml">航天智造人事变动背后：核心主业营收毛利齐跌，承诺期刚过业绩「变脸」</a>    <span class="score score-low">20</span>
+  </div>
+<p class="summary">航天智造（300446.SZ）身兼副总经理、董秘等数职的高管徐万彬上月离职，公司近日敲定新的人事安排。其离场恰逢公司重组业绩承诺期届满，核心主业营收与毛利双双下滑，业绩在承诺期刚过便「变脸」，引发市场关注。</p><p class="why">低相关性（无有效发布日期），仅备查</p>  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip">航天智造</span><span class="chip">高管离职</span><span class="chip">业绩承诺</span><span class="chip">毛利下滑</span><span class="chip chip-src">sina-roll</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage">本期 token 用量：输入 0 · 输出 0 · 合计 0</p>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
