@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-23 16:51</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-23 16:51 · 共 36 条 · 3 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">23 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://huggingface.co/zai-org/GLM-5.4">GLM-5.4 Weights Released</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://mattmahoney.net/dc/calgary.html">Calgary Compression Challenge</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://compilecad.com/claude-3d-builds">What Claude 3D Builds produces</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">hnrss</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/dampoostudio/web-novel-webtoon-emoticon-author-rsmg-recoupment-waterfall-in-js-platform-fee-cp-share-2c21">Web novel, webtoon &amp; emoticon author RS/MG recoupment waterfall in JS: platform </a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/muhammadahsanali/fractional-cto-cost-in-2026-what-startups-actually-pay-4lkm">Fractional CTO Cost in 2026: What Startups Actually Pay</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/muhammadahsanali/is-laravel-8-still-supported-what-that-actually-means-for-your-app-2akn">Is Laravel 8 Still Supported? What That Actually Means for Your App</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">Cloudflare reports 3,000% jump in cyberattack response calls in December as AI h</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/">Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/">US AI regulations, from principles to (a lack of) actions</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/">Starship’s triumph in Texas this week is a victory for NASA, too</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/">We found the crypto wallets used to funnel hundreds of millions to Trump and his</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">arstechnica</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（12 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/mayanotesdev/debugging-gohighlevel-missed-call-text-back-a-logical-troubleshooting-flow-4oid">Debugging GoHighLevel Missed Call Text Back: A Logical Troubleshooting Flow</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/bradley_johnson/how-to-turn-150-webinar-signup-emails-into-cited-company-research-using-remote-mcp-or-python-511">How to Turn 150 Webinar Signup Emails Into Cited Company Research Using Remote M</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/abhishek_br/my-wedding-agent-got-0-of-30-answers-right-and-almost-every-span-was-green-40de">My wedding agent got 0 of 30 answers right, and almost every span was green</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/quantumbreakz/detecting-a-reused-id-without-storing-the-id-device-keyed-nullifiers-in-python-4741">Detecting a reused ID without storing the ID: device-keyed nullifiers in Python</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/chinshankeh/oddglue-threads-v102-save-threads-photos-and-videos-in-highest-quality-ios-shortcut-5el1">OddGlue Threads v1.0.2: Save Threads Photos and Videos in Highest Quality (iOS S</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/mouseannoying/running-a-35b-llm-on-a-mini-pc-part-two-introducing-strata-589k">Running a 35B LLM on a Mini PC, Part Two: Introducing Strata</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/diansou/shi-ce-338-mo-tg-pin-dao-zhong-wen-jin-zhan-94-que-bao-lan-52160380-ge-zha-pian-hao-2-xiao-shi-xiu-wan-pai-xu-bing-kai-yuan-50-ci-mang-ce-huan-ying-tiao-ci-zhuo-chong-song-90-tian-vip-3094">实测 338 万 TG 频道：中文仅占 9.4% 却包揽 52.1%（60,380 个）诈骗号——2 小时修完排序并开源 50 词盲测，欢迎挑刺捉虫送 90 天</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/nexora_1/nexora-1o0o">NEXORA</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/ryantconnelly/give-ai-a-smaller-job-and-get-a-better-answer-372e">Give AI a Smaller Job and Get a Better Answer</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/">Slate starts truck production, says deliveries will start in 2026</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/">Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/">Ars Technica&#39;s top video games of 2026</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">arstechnica</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">9 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls">Chinese firms signed deals for over $512 million of restricted Nvidia chips from</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity">Power grid bottlenecks are already slowing China&#39;s massive 34-gigawatt AI data c</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet">PewDiePie&#39;s &#39;uncensored&#39; Odysseus AI agent hit by critical prompt injection flaw</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/">Breaking the 2Mbps Ceiling: Bluetooth HDT &amp; Telink TL753X Unlock Four Major Scen</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eetimes</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/">Canada’s FABrIC Funding Pushes Projects from Prototype to Production</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eetimes</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/046/606.htm">华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/046/605.htm">Epic 喜加一：《Fortune Seller》游戏免费领取</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">ithome</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/046/604.htm">索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">ithome</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（1 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/046/603.htm">微信鸿蒙版 App 获 8.0.25.32 邀测升级，观看竖屏视频阔直板设备支持沉浸显示</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">ithome</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">4 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/23/pce-inflation-november.html">Core inflation accelerated to a three-year high, Fed’s preferred measure shows</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html">Republicans are losing faith in the economy under Trump, surveys show</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html">States launch home energy rebates after hiatus — some consumers can get $14,000 </a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612243962662737.html">Meta将于2月为青少年账户在Instagram上设置默认每日2小时使用上限 Meta称该调整源于与52个州总检察长达成的协议</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
