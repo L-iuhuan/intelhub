@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-25 03:24</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-25 03:24 · 共 36 条 · 4 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/">In defense of OpenAI’s anti-capitalist poet AI agents</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">techcrunch</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/devgo_5325/a-model-editor-diff-is-not-an-access-diff-a-hand-check-612">A Model Editor Diff Is Not an Access Diff: A Hand-Check</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/ilya_mozerov_867dbdd91feb/the-host-read-452-seconds-of-io-stall-a-minute-and-the-global-line-could-not-say-whose-slice-it-4c3c">The host read 4.52 seconds of I/O stall a minute, and the global line could not </a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.eetimes.com/what-do-you-want-to-build-this-holiday/">What Do You Want to Build This Holiday?</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eetimes</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers">Nvidia AI chips hit glut in the wake of fresh US government restrictions — used </a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips">AI tech companies now seek up to 7-year long-term memory supply agreements, repo</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">27 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964231025.html">农业银行成功向特定对象发行A股股票</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612243963507466.html">“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html">UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, sour</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html">Copper faces a $332 billion mining investment gap even as prices slide</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html">Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964230994.html">恒大青岛金沙滩一宗地块将变卖 价格下调至1.5亿元</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://xnews.jin10.com/details/238503">特朗普暂无进一步对伊动武的计划，油价回吐部分地缘风险溢价。高盛指出，油轮“暗航”及替代出口路线正在弥补部分运输缺口，航运追踪数据可能高估了实际供应损失...</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://xnews.jin10.com/details/238502">伦敦金属交易所（LME）一个月内第四次调整交易规则，试图缓解铝市场的挤仓压力。但可交割供应不足，连续出台干预措施仍难化解危机，其全球定价影响力正被削弱。...</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0869323.shtml">印度银行暂停资金转账功能 此前检测到未遂网络攻击事件</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-25/doc-inkfieph7172177.shtml">农尚环境（300536）投资者索赔案收到一批胜诉判决</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（17 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964231667.html">北京：持普通小客车指标市民 可不限次数切换购置燃油车或新能源车</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964231322.html">通源量智完成数千万元天使轮融资</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964231295.html">中北大学“星问”卫星系统正式上线</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964230664.html">特朗普：将通过北约向乌克兰提供“爱国者”拦截弹</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964228459.html">净利润同比增长超100% 股价却较年内高点“腰斩”！这家公司面临的是“估值杀”还是“逻辑杀”？</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964230753.html">伊拉克领海内油轮连遭无人机袭击 损失数亿美元</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964229859.html">苏宁易购与苏粮集团达成战略合作意向，共建粮油消费新场景</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964229960.html">越南国家石油天然气公司寻求采购300万百万英热单位的现货液化天然气船货</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964229552.html">苹果市值逼近德国全年GDP 有望2027年8月成全球首家6万亿美元公司</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964224578.html">固废企业的下一个风口会是绿电直连吗？</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964228263.html">台积电先进制程产能利用率飙至97% 计划2027年提价5%~10%</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964226735.html">NAND闪存现货价格两周内下跌约20%</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964227019.html">国家计算机病毒应急处理中心：微软.NET Framework远程代码执行漏洞已被蠕虫病毒利用</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964225133.html">固态电池概念再度拉升 科恒股份20cm涨停</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964224388.html">美国收紧芯片出口管制后 二级GPU市场迎来供应冲击</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964224919.html">GENMA获印尼客户4台门座机及4台料斗订单</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202612253964224410.html">马斯克最新警告：日本正在走向衰亡</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/gn/2026/12-25/10754634.shtml">国防大学军事管理学院某教研室主任范汉杰——“科研就要服务最急需”</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/sh/2026/12-25/10754630.shtml">元旦假期机票预订进入冲刺阶段 这些热门航线仍有“捡漏”机会</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/jk/2026/12-25/10754628.shtml">“前额叶训练”到底练什么？ 专家解读：适度尝试可当益智活动，不必夸大效果</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">chinanews</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
