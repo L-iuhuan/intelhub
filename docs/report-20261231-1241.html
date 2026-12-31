@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2026-12-31 12:41</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2026-12-31 12:41 · 共 36 条 · 4 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/soxoj/maigret">soxoj/maigret</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">github</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/hatchet-dev/hatchet">hatchet-dev/hatchet</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">github</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/">Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eetimes</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock">Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gem</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored">Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html">Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads </a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html">China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html">You may qualify for more student loan assistance at work in 2027. Here&#39;s how</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">27 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c458474-40494449.html">“阿大葱油饼”焕新记（干部状态新观察·走进一线探作风）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494898.html">学习卡丨“人不负青山，青山定不负人”</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494899.html">镜观·足迹｜呵护千山万水 擘画永续发展</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（24 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494900.html">学习手记 | “环境就是民生”</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494881.html">刘国中在安徽调研时强调 全力以赴夺取夏粮丰收 全面打牢秋粮生产基础</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494879.html">韩正会见中美高级别二轨对话美方代表团</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494878.html">国务院印发《关于开展第四次全国农业普查的通知》</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1024-40494849.html">中央军委主席习近平签署命令 发布《军事设施建设条例》</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1024-40494847.html">丁薛祥在山西调研时强调 守好公平公正“生命线” 确保实现“平安高考”目标</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494813.html">中共中央办公厅印发《党组讨论和决定党员处分事项工作程序规定》</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494812.html">全国人大常委会启动节约能源法执法检查</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494792.html">【文脉华章】非遗焕新 生生不息丨用太极招式来炒茶！西湖龙井如何“撩”动全世界的心？</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494795.html">天天学习丨中南海月刊（2025.05）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494806.html">习语丨“人不负青山，青山定不负人”</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494772.html">韩正将赴法国出席联合国海洋大会并访问西班牙</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494642.html">美丽中国我先行｜“植”此青绿</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494643.html">微视频｜共建清洁美丽世界</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494645.html">学习新语·中华文明丨泱泱中华的文明曙光</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c458474-40494480.html">多地升级信用修复服务 助力经营主体重塑良好信用</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c458474-40494470.html">河南卢氏：“小议事”撬动“大治理”</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c458474-40494468.html">聚力为民解难题办实事</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c458474-40494457.html">北京发布14项举措保障新就业群体权益</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c458474-40494455.html">北京出台举措优化入境旅游服务</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c458474-40494441.html">优化口岸营商环境没有最好，只有更好（快评）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c458474-40494428.html">将适老化理念融入“诗与远方”（专家点评）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c458474-40494424.html">银发旅游，如何适老又悦老？（深阅读·文旅新观察）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0605/c1001-40494460.html">习近平总书记关切事｜我们的名字叫“长江”——三个沿江村庄的变迁故事</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+  </details>
+</section>
+</main>
+<footer>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
