@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2027-01-01 13:08</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2027-01-01 13:08 · 共 36 条 · 4 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">15 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/">Strange prehistoric squid was the chunkiest of its kind</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/">Physical AI’s big year came with warning signs of a possible slowdown</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">arstechnica</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/dukeonai/claude-sent-chat-titles-to-its-fraud-vendor-by-mistake-what-to-do-2l06">Claude sent chat titles to its fraud vendor by mistake: what to do</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/zubair933/caching-deterministic-mcp-resource-reads-in-redis-and-in-memory-lru-58ao">Caching Deterministic MCP Resource Reads in Redis and In-Memory LRU</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/evayde/ai-prompt-monitoring-why-visibility-scores-alone-rarely-tell-you-what-to-fix-3a2">AI Prompt Monitoring: Why Visibility Scores Alone Rarely Tell You What to Fix</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://github.com/t8y2/motty">t8y2/motty</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">github</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（9 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/saifuddin/if-i-were-starting-in-tech-on-1-january-2027-2hi7">If I were starting in tech on 1 January 2027</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/neel_shah/your-git-repository-can-be-an-attack-surface-57b4">Your Git Repository Can Be an Attack Surface</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/phongdesigns/claude-design-write-down-what-you-wont-take-from-each-reference-5d67">Claude Design: write down what you won&#39;t take from each reference</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/younesa/i-read-234-insider-filings-in-python-most-of-the-sales-werent-fresh-decisions-to-sell-4lni">I read 234 insider filings in Python. Most of the “sales” weren’t fresh decision</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/daytourguides/nextjs-image-optimization-for-heavy-tour-galleries-369b">Next.js Image Optimization for Heavy Tour Galleries</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/yapsgg/i-built-a-sponsor-treemap-for-my-hackathon-its-40-lines-of-recursion-1b15">i built a sponsor treemap for my hackathon. it&#39;s 40 lines of recursion.</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/edwardlorian/zero-blur-bayer-4x4-pixel-dissolve-and-hitstop-safe-camera2d-punch-in-godot-43-bb0">Zero-Blur Bayer 4x4 Pixel Dissolve and Hitstop-Safe Camera2D Punch in Godot 4.3</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/mosaddik-dev/using-ai-with-customer-data-whats-safe-to-send-and-how-to-protect-it-3gio">Using AI with customer data: what’s safe to send, and how to protect it</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/wayphantomme/turning-fireflies-meeting-transcripts-into-mondaycom-action-items-with-n8n-and-gemini-4nid">Turning Fireflies Meeting Transcripts into Monday.com Action Items with n8n and </a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.eetimes.com/lab-device-manufacturer-replaces-outdated-erp-gains-better-control/">Lab Device Manufacturer Replaces Outdated ERP, Gains Better Control</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eetimes</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says">Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief">User details conning AI spambots out of about $960 in crypto after posing as the</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html">OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under N</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html">The strongest El Niño in decades is set to push up shipping and food prices in 2</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html">Will the Iran war end in 2027? Why experts see a prolonged standoff</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">15 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c458474-40492818.html">用数字动能激活服务效能</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c458474-40492817.html">从烟火气里寻找基层治理良方（一线行走）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c458474-40492815.html">把更多“问题清单”变为“履职清单”（干部感言）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（12 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c458474-40492814.html">两年后，“办不成事”反映窗口变“冷清”了（干部状态新观察·走进一线探作风）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c458474-40492803.html">去年发放住房公积金贷款超1.3万亿元</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c458474-40492781.html">老百姓盼的，就是我们要干的（锲而不舍落实中央八项规定精神）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c1001-40492772.html">经纬线·古今接力赓续中华文脉</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c1001-40492775.html">学习新语｜“树立远大志向，珍惜美好时光”</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c1001-40492800.html">【文脉华章】习言道｜在心愿树旁，习近平说出自己的心愿</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c1001-40492511.html">橘花香里的治理密码（党旗在基层一线高高飘扬）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c1001-40492510.html">蹊跷的社保（监督哨）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c1001-40492509.html">调研要立足解决问题（金台潮声·作风建设系列谈⑩）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c1001-40492508.html">丘陵沟壑间的蝶变（前沿观察）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c1001-40492493.html">在白山黑水间吹响抗战号角（山河显影）</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://politics.people.com.cn/n1/2025/0603/c1001-40492492.html">四川高县筑牢社会救助“廉洁网”</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">people</span>  </div>
+</article>
+  </details>
+</section>
+</main>
+<footer>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
