@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2027-01-01 17:42</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2027-01-01 17:42 · 共 36 条 · 5 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/web-tools-realm/3-chrome-connection-errors-that-look-the-same-and-mean-completely-different-things-1p3n">3 Chrome Connection Errors That Look the Same (and Mean Completely Different Thi</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/renelaertes/cutting-coding-agent-cloud-tokens-by-91-with-06b-and-15b-local-models-47pe">Cutting coding-agent cloud tokens by 91% with 0.6B and 1.5B local models</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/paullovelace/best-ai-receptionist-for-small-business-cytracom-bundles-the-front-desk-into-your-phone-bill-3loj">Best AI Receptionist for Small Business: Cytracom Bundles the Front Desk Into Yo</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/">Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eetimes</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models">Anthropic&#39;s ongoing privacy firestorm tests the case for locally run AI</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab">Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS </a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">26 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270102011141957800">联黎部队在任务期限结束后开始分阶段撤离</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270102003130634800">马斯克：机器人AI真正难题在于海量视觉信息的实时处理</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270102013453577800">特朗普与以色列总理通话讨论伊朗 白宫拟于元旦继续评估军事选项</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969902146.html">印控克什米尔地区雪崩已累计造成72人死亡</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701013969883649.html">国内品牌金饰克价集体上调！2027年金价还能重回巅峰吗？</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701013969892188.html">突然大涨！机器人利好来了</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（20 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270102013144132800">据Axios：美国总统特朗普周四与以色列总理埃森科特通话，讨论了伊朗问题。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270102012834210800">哥伦比亚一军营遭爆炸袭击致2死4伤</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270102010154583800">初步报道称，纽约曼哈顿一辆厢式货车发生爆炸，造成多人受伤，另有人员被困。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270102005005106800">据伊朗媒体FarsNews：初步报告显示，一架直升机在伊朗亚兹德省梅赫里兹偏远山区失踪。知情人士称，这架直升机的通讯在几小时前已中断，救援人员正在进行搜寻。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270102004027930800">据华尔街日报：美国加州最高法院驳回州长纽森提出的减刑请求。该请求涉及数百名拥有两项或以上重罪定罪记录的死刑犯。此举打击了纽森在离任前废除所有死刑判决的...</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270102001910853800">候任美众院议长呼吁暂停先进AI模型开发</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101235955576800">土耳其国防部：采用国产自主技术研发、部署于多用途两栖攻击舰阿纳多卢号上的拜拉克塔尔TB-3，于2026年12月21日至25日在阿克萨兹附近海域进行了测试和试验。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101234503762800">特朗普高级顾问库什纳：2027年仍有大量工作要做，以巩固这一进展，使其成为持久成果，并共同建设一个未来，让以色列和巴勒斯坦儿童都能在没有恐惧的环境中成长，...</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101234459380800">特朗普高级顾问库什纳：25年多来，首次出现加沙全年没有一枚火箭弹越境进入以色列的情况。这是经历多年苦难后取得的一项令人鼓舞的阶段性成果。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101233446873800">美国解密涉古巴情报 无人机项目成为关注焦点</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101233100433800">美国解密的一份无人机情报评估报告称，古巴很可能已测试无人水面艇和无人潜航器超过一年。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101232645770800">据路透社：古巴官员证实，美国政府流传的无人机照片属实。被美国炸弹摧毁的建筑中至少有一栋用于制造无人机，但无人机严格用于防御目的。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101232508532800">古巴外交部：古巴永远不会放弃捍卫独立和主权的权利。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101232012085800">据伊朗媒体报道，伊朗萨韦市逮捕33名涉嫌参与2023年12月骚乱的人员。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101231318222800">法国总理：下届总统任期或面临史上最严峻执政环境。</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://flash.jin10.com/detail/20270101230153968800">伊朗副总统贾法尔：无论信仰何种宗教、奉行何种习俗，我们都是平等的伊朗人，在这片土地上享有同等的权利。祝我信仰基督教的同胞新年快乐！伊朗属于所有伊朗人民...</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">jin10</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701013969892853.html">股市“吹哨人”突然发声！</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701013969897261.html">车企2026年“成绩单”重磅出炉！车圈刷屏了</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701013969894642.html">美国已有5个州因网络攻击宣布进入紧急状态</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701013969893677.html">香港高院驳回夏海钧剔除恒大清盘人起诉申请以及丁玉梅撤销资产冻结禁制令申请</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html">科技爱好者周刊（第 425 期）：数学末日</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">ruanyifeng</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">科技爱好者周刊（第 423 期）：密码学发生了什么事</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">ruanyifeng</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml">长安一杆启新岁 斯诺克赛事东风渐盛</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">chinanews</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml">最大回撤约39%！2027年金价怎么走？最新研判→</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">chinanews</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
