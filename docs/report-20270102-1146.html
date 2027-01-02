@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情报报告 · 2027-01-02 11:46</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-tint: #eef2ff;
+  --ok: #10b981;
+  --ok-dark: #047857;
+  --ok-tint: #ecfdf5;
+  --warn: #f59e0b;
+  --warn-dark: #b45309;
+  --warn-tint: #fffbeb;
+  --bad: #ef4444;
+  --bad-dark: #b91c1c;
+  --bad-tint: #fef2f2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.page-head h1 { margin: 8px 0 4px; font-size: 22px; letter-spacing: .02em; }
+.meta { margin: 0; color: var(--muted); font-size: 13px; }
+.topic { margin-top: 28px; }
+.topic h2 {
+  display: flex; align-items: baseline; gap: 8px;
+  margin: 0 0 12px; padding-bottom: 8px;
+  font-size: 17px; border-bottom: 1px solid var(--border);
+}
+.topic h2 .count { color: var(--muted); font-size: 13px; font-weight: 400; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+.card-head { display: flex; align-items: flex-start; gap: 10px; }
+.card-head .title {
+  flex: 1; min-width: 0;
+  color: var(--text); text-decoration: none;
+  font-size: 16px; font-weight: 600; line-height: 1.45;
+}
+.card-head .title:hover { color: var(--primary); }
+.score {
+  flex: none; font-size: 13px; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.score-high { background: var(--ok-tint); color: var(--ok-dark); }
+.score-mid  { background: var(--primary-tint); color: var(--primary-dark); }
+.score-low  { background: var(--warn-tint); color: var(--warn-dark); }
+.score-vlow { background: var(--bad-tint); color: var(--bad-dark); }
+.summary { margin: 10px 0 6px; font-size: 14px; }
+.why { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px; padding: 1px 8px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 999px;
+}
+.chip-nov-high   { background: var(--ok-tint); color: var(--ok-dark); border-color: transparent; }
+.chip-nov-medium { background: var(--primary-tint); color: var(--primary-dark); border-color: transparent; }
+.chip-src { border-style: dashed; }
+details.more-fold { margin-top: 4px; }
+details.more-fold > summary {
+  cursor: pointer; padding: 8px 4px;
+  color: var(--muted); font-size: 13px;
+  list-style: revert;
+}
+details.more-fold[open] > summary { color: var(--primary-dark); }
+footer { margin-top: 40px; }
+.usage { margin: 4px 0; color: var(--muted); font-size: 12px; }
+footer a { color: var(--primary-dark); }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page-head">
+  <h1>情报报告</h1>
+  <p class="meta">生成于 2027-01-02 11:46 · 共 36 条 · 5 个主题</p>
+</header>
+<main>
+<section class="topic">
+  <h2>ai-agent<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/jinjinov/how-i-test-one-blazor-app-on-android-ios-windows-and-macos-384l">How I test one Blazor app on Android, iOS, Windows and macOS</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/xhtml/google-indexed-1-page-of-my-site-bing-indexed-1240-2p8i">Google indexed 1 page of my site. Bing indexed 1,240.</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://dev.to/bytegenie/react-interview-questions-and-answers-2027-hooks-useeffect-re-renders-and-performance-369b">React Interview Questions and Answers (2027): Hooks, useEffect, Re-renders and P</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">devto</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>semiconductor<span class="count">3 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times">PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support">Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-ro</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">tomshardware</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.ithome.com/1/050/984.htm">无限套娃：玩家成功在《GTA 6》里玩上《GTA 6》，用的是杰森家的电视</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">ithome</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>finance-macro<span class="count">27 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969993893.html">外交部提醒中国公民暂勿前往伊朗</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html">Flights across the Middle East disrupted after U.S. and Israel resume Iran strik</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html">Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html">Domain experts: How industry experience can help you land your dream AI job</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">cnbc</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhhapc9669750.shtml">分析师称伊朗局势升级将令亚洲股市承压 美元可能走强</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/roll/2027-01-02/doc-inkhhapc9638610.shtml">2027元旦档票房破3亿！“电影+”解锁跨年新玩法</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/china/2027-01-02/doc-inkhfwfc9167398.shtml">外交部发言人就美国、以色列再次打击伊朗答记者问</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969994092.html">伊称至少6名儿童在美以本次军事行动中遇难</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969993961.html">美国驻卡塔尔大使馆遭无人机袭击</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  <details class="more-fold">
+    <summary>更多（18 条，单源限流折叠）</summary>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/china/2027-01-02/doc-inkhhapc9622073.shtml">外交部回应美以再次打击伊朗：立即停止军事行动 避免局面恶化</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkhfwfi4773210.shtml">2027年生猪供给有望收缩，猪价何时回升？</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/china/2027-01-02/doc-inkhfrxp0702484.shtml">西安国资，开始向太空“撒钱”</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/world/2027-01-02/doc-inkhfrxf9183131.shtml">不只是穆杰塔巴·哈梅内伊，美以还以哪些伊朗高层官员为目标？</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/world/2027-01-02/doc-inkhfrxi9763011.shtml">伊朗高层官员遭袭目标有哪些？</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/world/2027-01-02/doc-inkhfrxm4805726.shtml">遭美军巨型炸弹打击的岛屿，曾卷入过往美伊争端</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/world/2027-01-02/doc-inkhfmrp4919602.shtml">美国民主党称要阻止升级伊朗战争 有议员拟提案弹劾特朗普</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhfmrp4918894.shtml">分析师：亚洲股市将承压，美元或因伊朗局势走强</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/world/2027-01-02/doc-inkhfmrp4908328.shtml">伊朗议长称将对敌人及其盟友实施“毁灭性打击”</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfmrr0747240.shtml">4.2万户股民懵了！损失敞口或达5.3亿元，000797：子公司已报案</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">sina-roll</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969993773.html">国际原子能机构：伊朗通报伊斯法罕核设施遭袭</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969993391.html">伊朗方面消息称纳坦兹核设施再次遭袭</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969993298.html">伊媒：再击落一架以方无人机 一座炼油厂遭袭</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969993088.html">伊朗西南部阿巴丹炼油厂遭美以袭击</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969992964.html">伊朗卫生部官员：福尔多和纳坦兹设施未发生辐射污染</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969992819.html">欧洲多家航空公司暂停部分中东航班</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969992678.html">消息人士称伊朗伊斯兰革命卫队总司令瓦希迪很可能已身亡</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://finance.eastmoney.com/a/202701023969992535.html">外媒称伊朗修订军事打击目标清单</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">eastmoney</span>  </div>
+</article>
+  </details>
+</section>
+<section class="topic">
+  <h2>data-processing<span class="count">1 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/">4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">towardsdatascience</span>  </div>
+</article>
+</section>
+<section class="topic">
+  <h2>social-policy<span class="count">2 条</span></h2>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34840301">美联储2027年轮值票委名单更新，新晋票委的政策倾向如何？</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">thepaper</span>  </div>
+</article>
+<article class="card">
+  <div class="card-head"><a class="title" href="https://www.thepaper.cn/newsDetail_forward_34840282">云南昭通警方辟谣“欠薪杀人”：多人被行政处罚或批评教育</a>    <span class="score score-mid">50</span>
+  </div>
+  <div class="chips">
+    <span class="chip chip-nov-medium">中等</span>
+<span class="chip chip-src">thepaper</span>  </div>
+</article>
+</section>
+</main>
+<footer>
+  <p class="usage"><a href="index.html">← 返回报告列表</a></p>
+</footer>
+</div>
+</body>
+</html>
